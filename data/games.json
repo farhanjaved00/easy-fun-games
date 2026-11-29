@@ -20618,5 +20618,223 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-brainrot-mini-challenge",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/0vebeu4j60gmlg7lwbnozyelejdxjq84/",
+    "embedUrl": "https://html5.gamemonetize.co/0vebeu4j60gmlg7lwbnozyelejdxjq84/",
+    "slug": "brainrot-mini-challenge",
+    "name": "Brainrot Mini Challenge",
+    "mainKeyword": "brainrot",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Action",
+      "Puzzle",
+      "Stickman"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/brainrot-mini-challenge-c48ee192.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/brainrot-mini-challenge-c48ee192.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-11-29"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-11-29",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-11-29",
+    "publishedAt": "2026-11-29T03:21:33.162Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Take on brainrot minigames with brain teasers, shooting battles, stickman scenes, and casual puzzles.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Brainrot Mini Challenge free in your browser with brain teasers, shooting battles, stickman moments, and casual puzzle levels to clear.",
+      "about": "Brainrot Mini Challenge is a mixed collection of short minigames built around fast changes and silly surprises. One level may ask you to solve a brain teaser, while another puts you into a shooting battle, a stickman moment, or a calmer casual puzzle. The goal is simple: understand the challenge on the screen and clear it so you can move on to the next fresh level.\nRounds are easy to start because the game uses only a mouse click or a tap. The tricky part is that each level can feel different, so you have to notice what the game is asking before you act. Some parts test logic, some test timing, and some are made for quick arcade action. Brainrot Mini Challenge plays free in your browser, making it a good pick when you want a variety of short challenges without learning complex controls.",
+      "highlights": [
+        "A large mix of short brainrot minigames",
+        "Brain teasers, shooting battles, and casual puzzles",
+        "Stickman moments with silly challenge setups",
+        "Each level brings a different task",
+        "Simple click or tap controls"
+      ],
+      "goodFor": "This game is good for players who like quick changes and short challenges. It fits anyone who enjoys puzzles, arcade action, and simple one-button play.",
+      "howToPlay": "Click with the mouse or tap the screen to interact with each challenge. Watch what the current level asks you to do, then solve the puzzle, react to the action, or handle the shooting battle to keep going.",
+      "touchHint": "Tap the screen to play each mini challenge",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Look at the level first, because each challenge can work in a different way.",
+        "For brain teasers, slow down and check the screen before you click or tap.",
+        "In shooting battles, time your taps instead of clicking without a plan.",
+        "Be ready to switch between puzzle thinking and quick arcade reactions."
+      ],
+      "faq": [
+        {
+          "q": "Is Brainrot Mini Challenge free to play?",
+          "a": "Yes. Brainrot Mini Challenge is free to play in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Brainrot Mini Challenge on a phone or computer?",
+          "a": "Yes. You can play with a mouse click on a computer or tap the screen on a phone or tablet."
+        },
+        {
+          "q": "What is the goal in Brainrot Mini Challenge?",
+          "a": "The goal is to clear each mini challenge. Every level can ask for something different, from solving a brain teaser to reacting in a shooting battle."
+        },
+        {
+          "q": "What kinds of minigames are in Brainrot Mini Challenge?",
+          "a": "The game includes tricky brain teasers, shooting battles, stickman scenes, and relaxing casual puzzles."
+        },
+        {
+          "q": "Are the controls hard to learn?",
+          "a": "No. The game uses only mouse clicks or taps, so the challenge comes from reading each level and reacting well."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-bubble-shoot-merge-box-2048",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/itojgi1jp1w75wsxdje8tv1ndlm8a0mb/",
+    "embedUrl": "https://html5.gamemonetize.co/itojgi1jp1w75wsxdje8tv1ndlm8a0mb/",
+    "slug": "bubble-shoot-merge-box-2048",
+    "name": "Bubble Shoot Merge Box 2048",
+    "mainKeyword": "merge",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Merge",
+      "2048",
+      "Bubble Shooter",
+      "Shooting"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/bubble-shoot-merge-box-2048-065afd3e.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/bubble-shoot-merge-box-2048-065afd3e.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-11-29"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-11-29",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-11-29",
+    "publishedAt": "2026-11-29T03:22:34.748Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Aim and shoot numbered boxes, merge matching values, and push your score higher in a 2048 puzzle challenge.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Bubble Shoot Merge Box 2048 free in your browser. Aim, shoot, and merge matching numbered boxes in a colorful 2048 puzzle shooter game.",
+      "about": "Bubble Shoot Merge Box 2048 is a fast puzzle shooter built around numbers. You aim and fire numbered boxes, then merge boxes with the same value to make higher numbers and raise your score. The game mixes bubble-shooter aiming with 2048-style matching, so each shot asks for both accuracy and a little planning. Colorful graphics and smooth play keep the action easy to read while the challenge grows as you unlock new levels.\nEach round is about choosing where to shoot, placing matching numbers together, and setting up the next merge before the pace catches you. It is simple to start because you only click or tap, but higher scores need cleaner aim, faster decisions, and smarter merges. The progressive difficulty gives casual players a quick puzzle break and gives score chasers a reason to keep improving. You can play it free in the browser on desktop or mobile.",
+      "highlights": [
+        "Bubble shooting mixed with 2048 number merging",
+        "Identical numbered boxes combine into higher values",
+        "Progressive difficulty with new levels to unlock",
+        "Mouse click or tap controls",
+        "Colorful graphics and smooth play"
+      ],
+      "goodFor": "This game is good for players who like number puzzles with quick shooting action. It also fits anyone who wants simple controls but still wants to plan each move.",
+      "howToPlay": "Aim a numbered box and click or tap to shoot it into the play area. Match identical numbered boxes so they merge into higher values, then keep building larger numbers to raise your score and unlock new levels. A cleaner setup helps you keep scoring as the difficulty increases.",
+      "touchHint": "Tap to aim and shoot",
+      "keys": [
+        "Mouse: Click to play",
+        "Touch: Tap to play"
+      ],
+      "tips": [
+        "Aim carefully before each shot, because precision helps matching boxes meet.",
+        "Focus on identical numbered boxes first so you can create higher values faster.",
+        "Think one shot ahead and place boxes where they can set up another merge.",
+        "As the difficulty rises, slow down just enough to keep your shots clean."
+      ],
+      "faq": [
+        {
+          "q": "Is Bubble Shoot Merge Box 2048 free to play?",
+          "a": "Yes. You can play Bubble Shoot Merge Box 2048 for free in your browser."
+        },
+        {
+          "q": "Can I play Bubble Shoot Merge Box 2048 on a phone or computer?",
+          "a": "Yes. The game supports mouse clicks and taps, so it works for desktop and mobile browser play."
+        },
+        {
+          "q": "What is the goal in Bubble Shoot Merge Box 2048?",
+          "a": "Aim, shoot, and merge identical numbered boxes to make higher values. Keep merging to raise your score and unlock new levels."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "Use a mouse click or tap to play. The game is built around simple click-and-tap shooting controls."
+        },
+        {
+          "q": "Does Bubble Shoot Merge Box 2048 get harder?",
+          "a": "Yes. The game has progressive difficulty, so the challenge increases as you keep playing and unlock new levels."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

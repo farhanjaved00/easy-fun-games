@@ -426,6 +426,11 @@
       "slug": "fix-da-brainrot",
       "at": "2026-11-14"
     },
+    "69281": {
+      "status": "imported",
+      "slug": "bubble-shoot-merge-box-2048",
+      "at": "2026-11-29"
+    },
     "69442": {
       "status": "imported",
       "slug": "brainrot-tung-sahur-battle",
@@ -500,6 +505,11 @@
       "status": "imported",
       "slug": "merge-brainrot",
       "at": "2026-11-03"
+    },
+    "72228": {
+      "status": "imported",
+      "slug": "brainrot-mini-challenge",
+      "at": "2026-11-29"
     },
     "73380": {
       "status": "imported",
@@ -1260,6 +1270,16 @@
       "status": "imported",
       "slug": "2048-shoot-merge-number-3d",
       "at": "2026-11-28"
+    },
+    "https://html5.gamemonetize.co/0vebeu4j60gmlg7lwbnozyelejdxjq84/": {
+      "status": "imported",
+      "slug": "brainrot-mini-challenge",
+      "at": "2026-11-29"
+    },
+    "https://html5.gamemonetize.co/itojgi1jp1w75wsxdje8tv1ndlm8a0mb/": {
+      "status": "imported",
+      "slug": "bubble-shoot-merge-box-2048",
+      "at": "2026-11-29"
     }
   }
 }
