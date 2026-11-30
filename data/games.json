@@ -20836,5 +20836,215 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-merge-the-balls-2048-billiards",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/z3l5z7xhk5hy4vycxpyf9sw9uddweel0/",
+    "embedUrl": "https://html5.gamemonetize.co/z3l5z7xhk5hy4vycxpyf9sw9uddweel0/",
+    "slug": "merge-the-balls-2048-billiards",
+    "name": "Merge the Balls 2048: Billiards!",
+    "mainKeyword": "merge",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "2048",
+      "Ball",
+      "Brain"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/merge-the-balls-2048-billiards-5930e334.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/merge-the-balls-2048-billiards-5930e334.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-11-30"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-11-30",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-11-30",
+    "publishedAt": "2026-11-30T03:21:41.489Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Merge matching billiard balls by color and number, keep the pile under the white line, and chase a high score.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Merge the Balls 2048: Billiards! free in your browser. Connect balls with matching colors and numbers, avoid the white line, and chase a high score.",
+      "about": "Merge the Balls 2048: Billiards! is a 2D logic puzzle built around 2048-style merging. Balls fall onto the playfield, and each one has a color and a number. Your goal is to connect balls only when both details match. Every successful connection helps you build your score and keep the board under control. The rules are easy to understand, but the challenge grows as more balls appear.\nA round starts simple, with clear matches and plenty of space. Over time, the field becomes busier, and the balls pull toward each other. That attraction can help bring matching balls together, but it can also make the pile rise in a risky way. If any ball crosses the white line, the run ends and the game starts over. The fun comes from spotting safe merges, keeping space open, and trying to improve your leaderboard score. You can play it free in the browser.",
+      "highlights": [
+        "2048-style merging with balls",
+        "Match both color and number to connect balls",
+        "Balls are attracted to each other on the field",
+        "Cross the white line and the run restarts",
+        "Leaderboard score chasing"
+      ],
+      "goodFor": "Great for players who enjoy number puzzles, merging, and quick score-chasing rounds. It fits anyone who likes simple rules that get harder as the board fills up.",
+      "howToPlay": "Connect balls that have the same color and the same number to merge them and raise your score. Keep managing the growing pile as more balls appear. Do not let the balls cross the white line, or the game will restart.",
+      "touchHint": "Use mouse or keyboard controls shown in game",
+      "keys": [],
+      "tips": [
+        "Look for matches that share both color and number, not just one of them.",
+        "Keep the pile low so sudden ball movement does not push anything over the white line.",
+        "Clear easy matches early, before the field becomes crowded with extra balls.",
+        "Watch how balls pull toward each other and use that movement to set up nearby matches."
+      ],
+      "faq": [
+        {
+          "q": "Is Merge the Balls 2048: Billiards! free to play?",
+          "a": "Yes. You can play Merge the Balls 2048: Billiards! for free in your browser."
+        },
+        {
+          "q": "Can I play Merge the Balls 2048: Billiards! on a phone or computer?",
+          "a": "The game plays in the browser. Use the controls shown in the game on your device."
+        },
+        {
+          "q": "What is the goal in Merge the Balls 2048: Billiards!?",
+          "a": "The goal is to merge balls with the same color and number to get the highest score you can."
+        },
+        {
+          "q": "Why does the game restart?",
+          "a": "The game restarts when the balls cross the white line. Keep the pile below that line for as long as possible."
+        },
+        {
+          "q": "How do balls merge in Merge the Balls 2048: Billiards!?",
+          "a": "Balls connect only when they have both the same color and the same number. Matching just one part is not enough."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-cube-arena-2048-merge-numbers",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/83up5y2u78nvd5ngywugy6j4g3im4lda/",
+    "embedUrl": "https://html5.gamemonetize.co/83up5y2u78nvd5ngywugy6j4g3im4lda/",
+    "slug": "cube-arena-2048-merge-numbers",
+    "name": "Cube Arena 2048 Merge Numbers",
+    "mainKeyword": "merge",
+    "category": "io",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      ".Io",
+      "3D",
+      "Merge"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/cube-arena-2048-merge-numbers-981017cd.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/cube-arena-2048-merge-numbers-981017cd.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-11-30"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-11-30",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-11-30",
+    "publishedAt": "2026-11-30T03:22:44.225Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Slide around a 3D arena, collect number cubes, merge matching values, and eat smaller players to grow.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Cube Arena 2048 Merge Numbers free in your browser. Collect 3D number cubes, merge matching values, and eat smaller players to grow fast.",
+      "about": "Cube Arena 2048 Merge Numbers is a 3D arena game built around number merging. You slide through an open space as a moving chain of numbered cubes. The goal is to grow your total by collecting free cubes in the arena, then using matching numbers to make stronger blocks. When two cubes with the same value bump into each other, they merge into one cube worth the sum of both.\nThe game mixes simple movement with careful choices. You can eat other players when their number is smaller than yours, but larger numbers are a threat, so every chase has a risk. A good run often starts with grabbing loose cubes, lining up equal values, and waiting for a safe target. The fun comes from watching small numbers turn into bigger ones while you dodge danger in real time. Cube Arena 2048 Merge Numbers plays free in the browser.",
+      "highlights": [
+        "3D arena built around number merging",
+        "Collect loose cubes to grow your total",
+        "Matching values combine into a bigger cube",
+        "Eat players with smaller numbers than yours",
+        "Single-player arena action"
+      ],
+      "goodFor": "Great for players who like quick arena games with simple rules and number puzzles. It is also a good pick if you enjoy growing stronger by making smart merge choices.",
+      "howToPlay": "Slide around the arena and collect free number cubes to increase your size. Move matching cubes into each other so they merge into one cube with the combined value. Chase players with smaller numbers than yours, and stay away from bigger totals.",
+      "touchHint": "Slide around and steer toward number cubes",
+      "keys": [],
+      "tips": [
+        "Collect loose cubes first so your number grows before you chase rivals.",
+        "Try to bring equal-value cubes together quickly to free space and raise your total.",
+        "Check another player’s number before attacking; only smaller numbers are safe targets.",
+        "If a larger player is nearby, move away and focus on easy cubes until you grow."
+      ],
+      "faq": [
+        {
+          "q": "Is Cube Arena 2048 Merge Numbers free to play?",
+          "a": "Yes. You can play Cube Arena 2048 Merge Numbers for free in your browser."
+        },
+        {
+          "q": "Can I play Cube Arena 2048 Merge Numbers on a phone or computer?",
+          "a": "Yes. The game runs in the browser, so you can play on a computer or a phone if your device supports browser games."
+        },
+        {
+          "q": "What is the goal in Cube Arena 2048 Merge Numbers?",
+          "a": "Your goal is to grow your number by collecting cubes, merging matching values, and eating players with smaller numbers than yours."
+        },
+        {
+          "q": "How do merges work?",
+          "a": "When two cubes with the same number touch, they combine into one cube worth the sum of both cubes."
+        },
+        {
+          "q": "Can I eat every other player?",
+          "a": "No. You can eat players with smaller numbers than you. Bigger players should be avoided until your number grows."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

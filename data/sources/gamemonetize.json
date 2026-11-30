@@ -16,6 +16,11 @@
       "slug": "nooby-and-obby-2-player",
       "at": "2026-11-03"
     },
+    "50683": {
+      "status": "imported",
+      "slug": "cube-arena-2048-merge-numbers",
+      "at": "2026-11-30"
+    },
     "51807": {
       "status": "imported",
       "slug": "skibidi-toilet-parkour-run-2024",
@@ -125,6 +130,11 @@
       "status": "imported",
       "slug": "squid-sprunki-slither-game-2",
       "at": "2026-11-02"
+    },
+    "60785": {
+      "status": "imported",
+      "slug": "merge-the-balls-2048-billiards",
+      "at": "2026-11-30"
     },
     "60804": {
       "status": "imported",
@@ -1280,6 +1290,16 @@
       "status": "imported",
       "slug": "bubble-shoot-merge-box-2048",
       "at": "2026-11-29"
+    },
+    "https://html5.gamemonetize.co/z3l5z7xhk5hy4vycxpyf9sw9uddweel0/": {
+      "status": "imported",
+      "slug": "merge-the-balls-2048-billiards",
+      "at": "2026-11-30"
+    },
+    "https://html5.gamemonetize.co/83up5y2u78nvd5ngywugy6j4g3im4lda/": {
+      "status": "imported",
+      "slug": "cube-arena-2048-merge-numbers",
+      "at": "2026-11-30"
     }
   }
 }
