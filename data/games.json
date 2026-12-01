@@ -21046,5 +21046,217 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-merge-fruits-2048-new-in-2d",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/43d7snh2al6o822hutmpyb4ewxh6qvr8/",
+    "embedUrl": "https://html5.gamemonetize.co/43d7snh2al6o822hutmpyb4ewxh6qvr8/",
+    "slug": "merge-fruits-2048-new-in-2d",
+    "name": "Merge fruits: 2048 New in 2D!",
+    "mainKeyword": "merge",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "2048",
+      "Merge",
+      "Fruit"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/merge-fruits-2048-new-in-2d-505fa039.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/merge-fruits-2048-new-in-2d-505fa039.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-01"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-01",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-01",
+    "publishedAt": "2026-12-01T03:21:31.451Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Drop and merge matching fruits in a 2D 2048 puzzle, make watermelons, and score as many points as you can.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Merge fruits: 2048 New in 2D! free in your browser. Connect matching fruits in a falling puzzle zone to make watermelons and score points.",
+      "about": "Merge fruits: 2048 New in 2D! is a single-player fruit puzzle about matching the same fruits in a falling play zone. Fruits drop into the area, and matching fruits connect into bigger results. Your main goal is to keep merging until you reach a watermelon. A watermelon is the top target because connecting it makes it disappear and gives the most points. The game also has a leaderboard goal, so you can try to outscore friends or other players.\nA round starts simple, with easy matches and enough room to work. As time goes on, more fruits appear, so the play zone becomes harder to manage. The fun comes from setting up clean merges before the area gets crowded and chasing the biggest score possible. It is a calm 2048-style puzzle that you can play free in the browser, with quick rounds that are easy to restart and improve.",
+      "highlights": [
+        "2D fruit merging puzzle with 2048-style play",
+        "Matching fruits connect inside a falling play zone",
+        "Watermelon clears and gives the most points",
+        "Leaderboard scoring for score chasing",
+        "Easy at first, harder as more fruits appear"
+      ],
+      "goodFor": "This game is good for players who like relaxed puzzle rounds with a clear score goal. It fits fans of merging games who enjoy planning ahead as the play area fills up.",
+      "howToPlay": "Connect fruits of the same kind as they fall into the game zone. Keep making larger fruit merges until you create and connect a watermelon, which disappears and gives the highest point reward. Score as much as you can and aim for the leaderboard.",
+      "touchHint": "Use touch controls to connect matching fruits",
+      "keys": [],
+      "tips": [
+        "Keep the play zone organized early, while matching fruits are still easy to connect.",
+        "Focus on setting up same-fruit pairs instead of letting mixed fruits spread everywhere.",
+        "Work toward watermelon merges, since they give the most points and clear themselves.",
+        "As more fruits appear, choose merges that open space instead of only making small points."
+      ],
+      "faq": [
+        {
+          "q": "Is Merge fruits: 2048 New in 2D! free to play?",
+          "a": "Yes. You can play Merge fruits: 2048 New in 2D! for free in your browser."
+        },
+        {
+          "q": "Can I play Merge fruits: 2048 New in 2D! on a phone or computer?",
+          "a": "Yes. The game is listed for Android and also plays in the browser, so it is suited for mobile or computer play."
+        },
+        {
+          "q": "What is the goal in Merge fruits: 2048 New in 2D!?",
+          "a": "The goal is to connect matching fruits, earn points, and reach watermelon merges. Connecting a watermelon gives the most points and makes it disappear."
+        },
+        {
+          "q": "How do you score points?",
+          "a": "You score by connecting fruits of the same kind. The biggest reward comes from connecting a watermelon."
+        },
+        {
+          "q": "Does the game get harder?",
+          "a": "Yes. It starts easy, but over time more fruits appear in the play zone, making matches harder to manage."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-chain-cube-2048-3d-merge-game",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/jptdkpcppb6yxmfuvai88fs9l8fk3lrv/",
+    "embedUrl": "https://html5.gamemonetize.co/jptdkpcppb6yxmfuvai88fs9l8fk3lrv/",
+    "slug": "chain-cube-2048-3d-merge-game",
+    "name": "Chain Cube 2048 3D Merge Game",
+    "mainKeyword": "merge",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "2048",
+      "Merge",
+      "3D"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/chain-cube-2048-3d-merge-game-773570b0.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/chain-cube-2048-3d-merge-game-773570b0.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-01"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-01",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-01",
+    "publishedAt": "2026-12-01T03:22:28.373Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Launch numbered cubes, merge matching blocks, and keep the board under control as cubes bounce in 3D.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Chain Cube 2048 3D Merge Game free and combine 3D number cubes toward 2048 as missed blocks bounce around and change your next puzzle move.",
+      "about": "Chain Cube 2048 3D Merge Game is a number puzzle about joining cube blocks in a 3D play area. Your goal is to combine matching numbers and build toward 2048 cubes. The idea is simple, but the cubes do not just sit still. When a cube does not merge, it can bounce away and change the layout, so each move matters.\nA round is built around quick mouse clicks or taps. You send cubes into the area, look for matching number blocks, and try to keep making merges instead of filling the space with loose pieces. The fun comes from the mix of 2048 logic and bouncy 3D movement: a missed merge can push blocks around, but a good aim can set up the next match. It plays free in the browser, with simple controls that work well for short puzzle sessions.",
+      "highlights": [
+        "3D cube merging with 2048-style numbers",
+        "Cubes bounce when they do not merge",
+        "Simple mouse click or tap controls",
+        "Logic puzzle play with quick rounds"
+      ],
+      "goodFor": "Good for players who enjoy number puzzles, merge games, and simple logic challenges. It is also a nice pick when you want a quick browser puzzle with easy controls.",
+      "howToPlay": "Click or tap to play and send numbered cubes into the 3D area. Match cube number blocks so they merge, and avoid loose cubes bouncing around without combining. Keep merging to work toward 2048 cubes and the later number puzzle goal.",
+      "touchHint": "Tap to send cubes and make matches",
+      "keys": [
+        "Mouse click or tap: Play"
+      ],
+      "tips": [
+        "Aim for cubes with the same number instead of sending blocks into empty space.",
+        "Watch where a missed cube bounces, because it can change your next shot.",
+        "Keep similar numbers close so your next tap has a clear merge target.",
+        "Do not rush every move; a bad launch can leave extra blocks in the way."
+      ],
+      "faq": [
+        {
+          "q": "Is Chain Cube 2048 3D Merge Game free to play?",
+          "a": "Yes. You can play Chain Cube 2048 3D Merge Game free in your browser."
+        },
+        {
+          "q": "Can I play Chain Cube 2048 3D Merge Game on a phone or computer?",
+          "a": "Yes. The controls use mouse click or tap, so it works with a computer mouse or a touch screen."
+        },
+        {
+          "q": "What is the goal in Chain Cube 2048 3D Merge Game?",
+          "a": "The goal is to merge numbered cube blocks and build toward 2048 cubes. The game also points you toward completing 2248 number puzzles."
+        },
+        {
+          "q": "What happens if cubes do not merge?",
+          "a": "If cube number blocks fail to merge, they bounce off each other. That can make the layout harder to control."
+        },
+        {
+          "q": "How do I control Chain Cube 2048 3D Merge Game?",
+          "a": "Use a mouse click or tap to play. Focus each move on sending a cube toward a matching number block."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

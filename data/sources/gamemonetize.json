@@ -26,6 +26,11 @@
       "slug": "skibidi-toilet-parkour-run-2024",
       "at": "2026-11-10"
     },
+    "54222": {
+      "status": "imported",
+      "slug": "chain-cube-2048-3d-merge-game",
+      "at": "2026-12-01"
+    },
     "54279": {
       "status": "imported",
       "slug": "obby-vs-bacon-rainbow-parkour",
@@ -135,6 +140,11 @@
       "status": "imported",
       "slug": "merge-the-balls-2048-billiards",
       "at": "2026-11-30"
+    },
+    "60796": {
+      "status": "imported",
+      "slug": "merge-fruits-2048-new-in-2d",
+      "at": "2026-12-01"
     },
     "60804": {
       "status": "imported",
@@ -1300,6 +1310,16 @@
       "status": "imported",
       "slug": "cube-arena-2048-merge-numbers",
       "at": "2026-11-30"
+    },
+    "https://html5.gamemonetize.co/43d7snh2al6o822hutmpyb4ewxh6qvr8/": {
+      "status": "imported",
+      "slug": "merge-fruits-2048-new-in-2d",
+      "at": "2026-12-01"
+    },
+    "https://html5.gamemonetize.co/jptdkpcppb6yxmfuvai88fs9l8fk3lrv/": {
+      "status": "imported",
+      "slug": "chain-cube-2048-3d-merge-game",
+      "at": "2026-12-01"
     }
   }
 }
