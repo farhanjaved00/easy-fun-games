@@ -774,5 +774,13 @@
   "cube-arena-2048-merge-numbers": {
     "lastOk": "2026-12-01",
     "lastCheck": "2026-12-01"
+  },
+  "merge-fruits-2048-new-in-2d": {
+    "lastOk": "2026-12-01",
+    "lastCheck": "2026-12-01"
+  },
+  "chain-cube-2048-3d-merge-game": {
+    "lastOk": "2026-12-01",
+    "lastCheck": "2026-12-01"
   }
 }
