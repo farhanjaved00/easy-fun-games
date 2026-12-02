@@ -221,6 +221,11 @@
       "slug": "sprunki-incredibox-slide-puzzle",
       "at": "2026-11-15"
     },
+    "63287": {
+      "status": "imported",
+      "slug": "baby-noob-vs-baby-obby-horse",
+      "at": "2026-12-02"
+    },
     "63551": {
       "status": "imported",
       "slug": "2d-obby-rainbow-parkour",
@@ -595,6 +600,11 @@
       "status": "imported",
       "slug": "italian-brainrot-drag-merge-puzzle",
       "at": "2026-10-22"
+    },
+    "76201": {
+      "status": "imported",
+      "slug": "obby-chop-trees-in-the-forest",
+      "at": "2026-12-02"
     },
     "78866": {
       "status": "imported",
@@ -1320,6 +1330,16 @@
       "status": "imported",
       "slug": "chain-cube-2048-3d-merge-game",
       "at": "2026-12-01"
+    },
+    "https://html5.gamemonetize.co/dosj6eoesgvfrmsoxbkbglgg2uqr4ual/": {
+      "status": "imported",
+      "slug": "obby-chop-trees-in-the-forest",
+      "at": "2026-12-02"
+    },
+    "https://html5.gamemonetize.co/qoi0njrme4iwwxsawr338w1592i3loeu/": {
+      "status": "imported",
+      "slug": "baby-noob-vs-baby-obby-horse",
+      "at": "2026-12-02"
     }
   }
 }

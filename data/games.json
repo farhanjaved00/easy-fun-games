@@ -21258,5 +21258,226 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-chop-trees-in-the-forest",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/dosj6eoesgvfrmsoxbkbglgg2uqr4ual/",
+    "embedUrl": "https://html5.gamemonetize.co/dosj6eoesgvfrmsoxbkbglgg2uqr4ual/",
+    "slug": "obby-chop-trees-in-the-forest",
+    "name": "Obby: Chop Trees in the Forest",
+    "mainKeyword": "obby",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Collection",
+      "Cut",
+      "Forest"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-chop-trees-in-the-forest-7b804684.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-chop-trees-in-the-forest-7b804684.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-02"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-02",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-02",
+    "publishedAt": "2026-12-02T02:13:45.270Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Run through an endless forest, chop tougher trees, level up, and power up weapons in this 3D obby.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby: Chop Trees in the Forest free, chop tougher trees in an endless forest, earn XP, level up, and boost your weapon power with potions.",
+      "about": "Obby: Chop Trees in the Forest is a 3D arcade obby about getting stronger by cutting trees. You start in a lobby where you can prepare before entering the forest. Spend your resources on speed, strength, and XP potions, pick up bombs and dynamite, and open chests with different rarities for random weapons. When you are ready, use the portal to start your run in an endless forest.\nOnce inside, your job is simple: move forward, chop trees, and keep gaining power. Trees become harder to cut as you travel deeper, so strength matters more the longer you last. Each tree gives XP. Leveling up makes your weapon stronger, which helps you take down tougher trees and push farther into the forest. The fun comes from choosing how to prepare, when to use items, and how far you can go. You can play it free in your browser.",
+      "highlights": [
+        "Endless forest run with tougher trees as you go",
+        "XP from every tree you cut",
+        "Leveling up increases weapon power",
+        "Lobby upgrades include potions, bombs, and dynamite",
+        "Chests can give random powerful weapons"
+      ],
+      "goodFor": "Good for players who like simple 3D arcade runs with steady upgrades. It is also a good fit if you enjoy collecting power, opening chests, and trying to push farther each run.",
+      "howToPlay": "Prepare in the lobby, then enter the portal to reach the forest. Chop trees to earn XP, level up, and raise your weapon power. Keep moving deeper, but be ready for trees that need more strength to cut down.",
+      "touchHint": "Use the left joystick to move; swipe to look around",
+      "keys": [
+        "W: Move forward",
+        "A: Move left",
+        "S: Move backward",
+        "D: Move right",
+        "Right mouse button + mouse: Rotate camera"
+      ],
+      "tips": [
+        "Use the lobby before a run so you do not enter the forest underpowered.",
+        "If trees start taking too long to cut, build XP on easier trees before pushing farther.",
+        "Save bombs and dynamite for tougher trees deeper in the forest.",
+        "Rotate the camera often so you can line up your path and find the next tree faster."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby: Chop Trees in the Forest free to play?",
+          "a": "Yes. You can play Obby: Chop Trees in the Forest free in your browser."
+        },
+        {
+          "q": "Can I play Obby: Chop Trees in the Forest on a phone or computer?",
+          "a": "Yes. On PC, move with W, A, S, and D, and rotate the camera by holding the right mouse button. On mobile, use the bottom-left joystick to move and swipe to look around."
+        },
+        {
+          "q": "What is the goal in Obby: Chop Trees in the Forest?",
+          "a": "Enter the forest, cut trees, earn XP, and level up. Your weapon gets stronger as you level, helping you cut harder trees farther into the forest."
+        },
+        {
+          "q": "What can I do in the lobby?",
+          "a": "The lobby lets you prepare before a run. You can buy speed, strength, and XP potions, stock up on bombs and dynamite, and open chests for random weapons."
+        },
+        {
+          "q": "Do the trees get harder?",
+          "a": "Yes. The deeper you go into the endless forest, the tougher the trees become, so you need more strength and weapon power."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-baby-noob-vs-baby-obby-horse",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/qoi0njrme4iwwxsawr338w1592i3loeu/",
+    "embedUrl": "https://html5.gamemonetize.co/qoi0njrme4iwwxsawr338w1592i3loeu/",
+    "slug": "baby-noob-vs-baby-obby-horse",
+    "name": "Baby Noob vs Baby Obby Horse",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Animal",
+      "Block"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/baby-noob-vs-baby-obby-horse-1b3fb036.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/baby-noob-vs-baby-obby-horse-1b3fb036.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-02"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-02",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-02",
+    "publishedAt": "2026-12-02T02:14:53.276Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Guide two baby siblings through a forest obby, collect lollipops, throw bottles, and unlock the chest.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Baby Noob vs Baby Obby Horse free in your browser. Help two baby siblings clear 12 forest levels, find the key, and open the chest safely.",
+      "about": "Baby Noob vs Baby Obby Horse is a 2-player forest obby about two baby siblings on a shared treasure hunt. Their job is to find a key, reach the chest, and open it. The path is not safe. Animals block the way, so you need to stay alert and use bottles to fight them off. Along the route, you can also collect lollipops as you move through the forest. The simple goal makes each stage easy to understand, but the hazards still demand care.\nEach level is built around careful movement, teamwork, and timing. You can move with WASD and the arrow keys, use double jumps to clear gaps, and press P to throw a bottle when an animal gets in the way. There are 12 challenging levels, so the game keeps adding pressure as you search for the key and chest. It plays free in the browser with no download needed.",
+      "highlights": [
+        "2-player forest obby with two baby siblings",
+        "Find the key, then open the chest",
+        "Throw bottles to defeat forest animals",
+        "Collect lollipops along the path",
+        "12 challenging levels with double jump"
+      ],
+      "goodFor": "Good for players who like 2-player platform challenges with simple goals. It is also a good pick if you enjoy collecting items while avoiding enemies.",
+      "howToPlay": "Move through each forest level and look for the key first. After you have it, reach the chest and open it while avoiding or defeating animals with bottles. Collect lollipops when you can, but do not let them pull you into danger.",
+      "touchHint": "Use keyboard controls to move and throw",
+      "keys": [
+        "WASD: Move",
+        "Arrow keys: Move",
+        "P: Throw bottle"
+      ],
+      "tips": [
+        "Find the key before spending too much time near the chest.",
+        "Use the double jump to clear hard gaps and recover from short jumps.",
+        "Throw bottles before animals get too close so you have room to move.",
+        "Collect lollipops when the path is safe instead of rushing into enemies."
+      ],
+      "faq": [
+        {
+          "q": "Is Baby Noob vs Baby Obby Horse free to play?",
+          "a": "Yes. You can play Baby Noob vs Baby Obby Horse free in your browser."
+        },
+        {
+          "q": "Can I play Baby Noob vs Baby Obby Horse on a phone or computer?",
+          "a": "The given controls are keyboard controls, so it is best played on a computer. Use WASD, the arrow keys, and P to play."
+        },
+        {
+          "q": "What is the goal in Baby Noob vs Baby Obby Horse?",
+          "a": "You need to help the two baby siblings find the key in the forest. After that, bring the key to the chest and open it."
+        },
+        {
+          "q": "How many levels are in Baby Noob vs Baby Obby Horse?",
+          "a": "There are 12 different challenging levels to clear."
+        },
+        {
+          "q": "How do you defeat animals in the forest?",
+          "a": "Press P to throw bottles at the animals. Bottles are the weapon used to get past them safely."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
