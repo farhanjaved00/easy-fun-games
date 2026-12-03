@@ -36,6 +36,11 @@
       "slug": "obby-vs-bacon-rainbow-parkour",
       "at": "2026-11-11"
     },
+    "54575": {
+      "status": "imported",
+      "slug": "save-obby-and-noob-two-players",
+      "at": "2026-12-03"
+    },
     "54630": {
       "status": "imported",
       "slug": "sprunki-x-granny-incredibox",
@@ -535,6 +540,11 @@
       "status": "imported",
       "slug": "brainrot-mini-challenge",
       "at": "2026-11-29"
+    },
+    "73329": {
+      "status": "imported",
+      "slug": "obby-universe-mini-games-online",
+      "at": "2026-12-03"
     },
     "73380": {
       "status": "imported",
@@ -1340,6 +1350,16 @@
       "status": "imported",
       "slug": "baby-noob-vs-baby-obby-horse",
       "at": "2026-12-02"
+    },
+    "https://html5.gamemonetize.co/vnz4smmq3s8x3h944mjgruxn7kjde8gv/": {
+      "status": "imported",
+      "slug": "save-obby-and-noob-two-players",
+      "at": "2026-12-03"
+    },
+    "https://html5.gamemonetize.co/rigii51flinmiis7djlyliiwf3ggc9r1/": {
+      "status": "imported",
+      "slug": "obby-universe-mini-games-online",
+      "at": "2026-12-03"
     }
   }
 }

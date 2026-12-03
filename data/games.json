@@ -21479,5 +21479,223 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-save-obby-and-noob-two-players",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/vnz4smmq3s8x3h944mjgruxn7kjde8gv/",
+    "embedUrl": "https://html5.gamemonetize.co/vnz4smmq3s8x3h944mjgruxn7kjde8gv/",
+    "slug": "save-obby-and-noob-two-players",
+    "name": "Save Obby and Noob Two players",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Action",
+      "Adventure"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/save-obby-and-noob-two-players-561ecc5c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/save-obby-and-noob-two-players-561ecc5c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-03"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-03",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-03",
+    "publishedAt": "2026-12-03T03:21:35.074Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Help two jailed friends clear obby courses, grab money, find the key, and escape falling TNT.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Save Obby and Noob Two players free in your browser. Help two jailed friends find the key, collect money, and dodge falling TNT while escaping.",
+      "about": "Save Obby and Noob Two players is a 2D obby escape game set inside a jail. Two friends are trapped, and your job is to guide them through dangerous courses filled with obstacles. The main goal is to reach the key, use it to free your friend, and get out of prison. Along the way, you also need to collect the money placed through the course. Every move matters because the path is unsafe from the start.\nEach round is about careful movement, timing, and teamwork. Falling TNT can kill a player at any moment, so rushing through the arena is risky. You need to watch the course, move around hazards, and keep both players alive while working toward the key. One player moves with WASD, and the other uses the arrow keys, making it easy for two people to share one keyboard. Mobile touch controls are also available, and the game plays free in the browser.",
+      "highlights": [
+        "2-player obby escape with shared keyboard controls",
+        "Jail setting with a key needed to free your friend",
+        "Falling TNT creates constant danger from above",
+        "Collect money while moving through the course",
+        "Mobile touch controls are available"
+      ],
+      "goodFor": "Good for players who like short platform challenges with a friend. It suits anyone who enjoys dodging hazards, collecting items, and working together on one screen.",
+      "howToPlay": "Move both players through the jail course while avoiding obstacles and falling TNT. Collect the money, find the key, and use it to free your friend from prison without dying.",
+      "touchHint": "Use the on-screen touch controls",
+      "keys": [
+        "WASD: Move the Grey player",
+        "Arrow keys: Move the second player"
+      ],
+      "tips": [
+        "Watch the top of the screen so you can react before TNT lands.",
+        "Do not rush for the key if money is still on the path you can safely collect.",
+        "Keep each player clear of obstacles before moving the other one forward.",
+        "On one keyboard, give each player enough hand space to avoid pressing the wrong controls."
+      ],
+      "faq": [
+        {
+          "q": "Is Save Obby and Noob Two players free to play?",
+          "a": "Yes. You can play Save Obby and Noob Two players free in your browser."
+        },
+        {
+          "q": "Can I play Save Obby and Noob Two players on a phone or computer?",
+          "a": "Yes. On a computer, one player uses WASD and the other uses the arrow keys. On mobile, touch controls are available."
+        },
+        {
+          "q": "What is the goal in Save Obby and Noob Two players?",
+          "a": "Guide the two jailed friends through the obby, collect the money, find the key, and free your friend from prison."
+        },
+        {
+          "q": "What can kill you in the game?",
+          "a": "Falling TNT can kill you at any time. You also need to watch out for obstacles in the course."
+        },
+        {
+          "q": "Is Save Obby and Noob Two players a two-player game?",
+          "a": "Yes. It is made for two players, with separate controls for each character on the same keyboard."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-universe-mini-games-online",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/rigii51flinmiis7djlyliiwf3ggc9r1/",
+    "embedUrl": "https://html5.gamemonetize.co/rigii51flinmiis7djlyliiwf3ggc9r1/",
+    "slug": "obby-universe-mini-games-online",
+    "name": "Obby Universe: Mini Games Online",
+    "mainKeyword": "obby",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Obby",
+      "3D",
+      "Adventure",
+      "Arcade"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-universe-mini-games-online-d15bedc7.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-universe-mini-games-online-d15bedc7.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-03"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-03",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-03",
+    "publishedAt": "2026-12-03T03:22:41.362Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Run, jump, explore mini-games, dodge lava waves and traps, then build a city and customize your character.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Universe: Mini Games Online free in your browser. Jump through 3D obby mini-games, dodge lava waves, build a city, and adopt a pet.",
+      "about": "Obby Universe: Mini Games Online is a 3D obby adventure set in a world of mini-games, secrets, and playful challenges. Your goal is to move through tricky areas, escape lava waves, avoid evil traps, and explore fun places with parachute jumps and water slides. Between runs, you can build your own city, design a personal house to earn bonuses, choose from more than 150 character items, and adopt a pet that follows your style.\nA round is about movement, timing, and camera control. You walk through each area, turn the camera to line up the next jump, and leap across gaps while watching for hazards that can stop your run. The fun comes from mixing short obby challenges with exploration, building, and customization, so there is always another activity after a mini-game. Obby Universe: Mini Games Online plays free in your browser on computer or phone.",
+      "highlights": [
+        "3D obby mini-games with jumps, traps, and lava waves",
+        "Secrets to find while exploring the world",
+        "Parachute jumps and water slides",
+        "Build a city and design your own house for bonuses",
+        "150+ character items plus a pet to adopt"
+      ],
+      "goodFor": "This game is good for players who like 3D platforming, quick mini-games, and exploring for secrets. It also fits players who enjoy building, decorating, and customizing a character.",
+      "howToPlay": "Move through each mini-game, control the camera, and jump past hazards such as lava waves and traps. Explore the world to find secrets, try parachute jumps and water slides, then use building and customization features to earn bonuses and make the game your own.",
+      "touchHint": "Use joystick, drag right side, tap jump",
+      "keys": [
+        "WASD: Move",
+        "Hold right mouse button: Control camera",
+        "Spacebar: Jump"
+      ],
+      "tips": [
+        "Turn the camera before hard jumps so you can see the landing spot clearly.",
+        "Watch the lava waves before moving, then jump when the path is open.",
+        "Keep exploring off the main path to find secrets in the world.",
+        "Use your house and city building options to earn bonuses."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Universe: Mini Games Online free to play?",
+          "a": "Yes. You can play Obby Universe: Mini Games Online for free in your browser."
+        },
+        {
+          "q": "Can I play Obby Universe: Mini Games Online on a phone or computer?",
+          "a": "Yes. On computer, use WASD, the right mouse button, and Spacebar. On phone, use the left joystick, drag on the right side of the screen to control the camera, and tap the jump button."
+        },
+        {
+          "q": "What is the goal of Obby Universe: Mini Games Online?",
+          "a": "The goal is to complete obby mini-games by jumping, dodging traps, and escaping lava waves. You can also explore for secrets, build a city, design a house, customize your character, and adopt a pet."
+        },
+        {
+          "q": "How do I control the camera?",
+          "a": "On computer, hold the right mouse button to control the camera. On phone, press and drag your finger on the right side of the screen."
+        },
+        {
+          "q": "What can I customize in Obby Universe: Mini Games Online?",
+          "a": "You can choose from more than 150 items for your character. The game also lets you adopt a pet and design a personal house."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
