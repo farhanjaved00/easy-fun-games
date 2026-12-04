@@ -531,10 +531,20 @@
       "slug": "obby-fly-the-farthest-in-an-airplane",
       "at": "2026-11-04"
     },
+    "71765": {
+      "status": "imported",
+      "slug": "obby-training-on-the-train",
+      "at": "2026-12-04"
+    },
     "71799": {
       "status": "imported",
       "slug": "merge-brainrot",
       "at": "2026-11-03"
+    },
+    "71970": {
+      "status": "imported",
+      "slug": "halloween-sprunki-coloring-book",
+      "at": "2026-12-04"
     },
     "72228": {
       "status": "imported",
@@ -1360,6 +1370,16 @@
       "status": "imported",
       "slug": "obby-universe-mini-games-online",
       "at": "2026-12-03"
+    },
+    "https://html5.gamemonetize.co/cj8gu49uvklchegop2hoo07a5i8eu2ox/": {
+      "status": "imported",
+      "slug": "halloween-sprunki-coloring-book",
+      "at": "2026-12-04"
+    },
+    "https://html5.gamemonetize.co/7utob7srpu4s5n0nfijxya0lykl5ewb7/": {
+      "status": "imported",
+      "slug": "obby-training-on-the-train",
+      "at": "2026-12-04"
     }
   }
 }

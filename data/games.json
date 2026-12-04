@@ -21697,5 +21697,223 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-halloween-sprunki-coloring-book",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/cj8gu49uvklchegop2hoo07a5i8eu2ox/",
+    "embedUrl": "https://html5.gamemonetize.co/cj8gu49uvklchegop2hoo07a5i8eu2ox/",
+    "slug": "halloween-sprunki-coloring-book",
+    "name": "Halloween Sprunki Coloring Book",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Coloring",
+      "Halloween",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/halloween-sprunki-coloring-book-9e056058.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/halloween-sprunki-coloring-book-9e056058.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-04"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-04",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-04",
+    "publishedAt": "2026-12-04T03:21:39.804Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Color 12 Halloween Sprunki pictures with bright pens, different brush sizes, and a save option.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Halloween Sprunki Coloring Book free and color 12 spooky Sprunki pictures with 15 bright pens, size circles, and a save option in your browser.",
+      "about": "Halloween Sprunki Coloring Book is a simple coloring game with a spooky holiday theme. You get 12 different Sprunki pictures to fill in. The palette gives you 15 bright felt-tip pen colors, so each image can look bold, silly, or neat. A set of circles with different diameters sits on the left, letting you work with different mark sizes while you color. When you finish a picture, you can save the colored image.\nEach round is relaxed: choose a picture, pick a color, choose the size that fits the space, then click or tap to color. The fun comes from planning which colors go where and using smaller circles for tight spots while saving larger ones for open areas. It is easy to start, but clean coloring still takes care and patience. Halloween Sprunki Coloring Book plays free in the browser, with mouse controls on a computer and tap controls on a phone or tablet.",
+      "highlights": [
+        "12 Halloween Sprunki pictures to color",
+        "15 bright felt-tip pen colors",
+        "Circle size options on the left",
+        "Save your finished colored image",
+        "Mouse click or tap controls"
+      ],
+      "goodFor": "Good for players who like calm coloring games and Halloween themes. It also works well for anyone who wants a no-rush creative game with simple controls.",
+      "howToPlay": "Choose one of the 12 pictures, then pick a felt-tip pen color. Use the circles on the left to change the mark size, then click or tap the picture to color it. Finish the image your way and save it if you want to keep it.",
+      "touchHint": "Tap colors, sizes, and the picture to color",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Use a larger circle size for wide open spaces to fill them faster.",
+        "Switch to a smaller circle when coloring close to outlines or small details.",
+        "Pick your main colors before you start so the picture feels planned.",
+        "Save the finished image before moving on if you want to keep your work."
+      ],
+      "faq": [
+        {
+          "q": "Is Halloween Sprunki Coloring Book free to play?",
+          "a": "Yes. Halloween Sprunki Coloring Book plays free in your browser."
+        },
+        {
+          "q": "Can I play Halloween Sprunki Coloring Book on a phone or computer?",
+          "a": "Yes. You can play with mouse clicks on a computer or taps on a phone or tablet."
+        },
+        {
+          "q": "How many pictures are in Halloween Sprunki Coloring Book?",
+          "a": "There are 12 different Halloween Sprunki pictures to color."
+        },
+        {
+          "q": "How many colors can I use?",
+          "a": "You get 15 bright felt-tip pen colors to use on the pictures."
+        },
+        {
+          "q": "Can I save my colored picture?",
+          "a": "Yes. The game includes an option to save the colored image when you are done."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-training-on-the-train",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/7utob7srpu4s5n0nfijxya0lykl5ewb7/",
+    "embedUrl": "https://html5.gamemonetize.co/7utob7srpu4s5n0nfijxya0lykl5ewb7/",
+    "slug": "obby-training-on-the-train",
+    "name": "Obby: Training on the Train",
+    "mainKeyword": "obby",
+    "category": "racing",
+    "mature": false,
+    "tags": [
+      "Train",
+      "Racing",
+      "Obby",
+      "Arcade"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-training-on-the-train-d0089c86.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-training-on-the-train-d0089c86.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-04"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-04",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-04",
+    "publishedAt": "2026-12-04T03:22:51.844Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Drive trains, collect track energy, unlock stronger locomotives, and race for the fastest rail time.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby: Training on the Train free in your browser, collect track energy, unlock stronger locomotives, and chase faster leaderboard times.",
+      "about": "Obby: Training on the Train is a rail racing and training game where you build speed by collecting track energy. Your goal is to drive the train, gather energy on the route, and use it to unlock stronger locomotives. As you progress, you can open new routes and add special visual track effects that leave your own look on the rails. The train theme, arcade pace, and obby-style movement make each run feel active from the start.\nEach round is about moving cleanly, jumping when needed, and collecting enough energy to keep improving your train setup. Better locomotives help you push further, while new routes give you more to work toward. The game also includes a rebirth system, which lets you unlock new railroad eras and become stronger over time. Tournaments and leaderboards give you a reason to chase faster runs and cleaner movement. You can play it free in your browser on a computer or mobile device.",
+      "highlights": [
+        "Collect track energy to unlock trains",
+        "Open new routes as you progress",
+        "Stronger locomotives become available",
+        "Rebirth system with new railroad eras",
+        "Tournaments and leaderboards for fast drivers"
+      ],
+      "goodFor": "This game is good for players who like fast arcade racing with steady upgrades. It also fits players who enjoy obby-style movement and chasing better leaderboard times.",
+      "howToPlay": "Move along the route, collect track energy, and use it to unlock better locomotives and new routes. Keep improving your train through upgrades and rebirths, then try tournaments and leaderboards to test your speed.",
+      "touchHint": "Use the virtual joystick to move",
+      "keys": [
+        "WASD: Move",
+        "Spacebar: Jump",
+        "Virtual joystick: Move on mobile"
+      ],
+      "tips": [
+        "Collect as much track energy as you can before spending it on unlocks.",
+        "Upgrade to stronger locomotives when available to improve your progress.",
+        "Use rebirths to open new railroad eras and build long-term strength.",
+        "Learn each route before pushing for tournament and leaderboard times."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby: Training on the Train free to play?",
+          "a": "Yes. Obby: Training on the Train is free to play in your browser."
+        },
+        {
+          "q": "Can I play Obby: Training on the Train on a phone or computer?",
+          "a": "Yes. On a computer, use WASD to move and Spacebar to jump. On a mobile device, use the virtual joystick to move."
+        },
+        {
+          "q": "What is the goal of Obby: Training on the Train?",
+          "a": "The goal is to collect track energy, unlock stronger trains, build new routes, and become faster over time."
+        },
+        {
+          "q": "What does the rebirth system do?",
+          "a": "Rebirths let you unlock new railroad eras and become stronger as you continue progressing."
+        },
+        {
+          "q": "Does Obby: Training on the Train have leaderboards?",
+          "a": "Yes. The game includes tournaments and leaderboards where you can aim to be one of the fastest train drivers."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
