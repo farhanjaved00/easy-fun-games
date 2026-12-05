@@ -21915,5 +21915,225 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-working-as-a-firefighter",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/r75ajpg21deomfxjm7sj3nqvlnhxhui8/",
+    "embedUrl": "https://html5.gamemonetize.co/r75ajpg21deomfxjm7sj3nqvlnhxhui8/",
+    "slug": "obby-working-as-a-firefighter",
+    "name": "Obby: Working as a Firefighter",
+    "mainKeyword": "obby",
+    "category": "simulator",
+    "mature": false,
+    "tags": [
+      "3D",
+      "Action",
+      "Obby",
+      "Simulator"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-working-as-a-firefighter-38307645.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-working-as-a-firefighter-38307645.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-05"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-05",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-05",
+    "publishedAt": "2026-12-05T03:21:38.376Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Run through burning streets, jump past danger, and put out fires as a firefighter in a 3D obby challenge.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby: Working as a Firefighter free in your browser. Run through burning streets, jump past danger, and put out fires with a water gun.",
+      "about": "Obby: Working as a Firefighter is a 3D action simulator where you play as a firefighter trying to save a city from spreading flames. The setting is a city under fire, with people and buildings in danger. Your goal is to move through the burning streets, aim your water gun, and put out fires before they destroy everything around you. It is an obby-style challenge, so movement, jumping, and quick reactions matter.\nA round is about getting to the fire fast, staying accurate with your water shots, and keeping control as the pressure rises. Each stage becomes tougher because the fire spreads faster and the time gets shorter. That makes every second important, especially when you need to run, jump, and aim without wasting movement. You can set records, share results with friends, and play free in the browser on a computer or mobile device.",
+      "highlights": [
+        "3D firefighter action in a burning city",
+        "Put out flames with a water gun",
+        "Stages get harder as fire spreads faster",
+        "Time gets shorter with each challenge",
+        "Move on PC or with a mobile joystick"
+      ],
+      "goodFor": "This game is good for players who like fast obby movement, quick reactions, and rescue challenges. It also fits players who enjoy simple 3D action with clear goals.",
+      "howToPlay": "Move through the burning streets and reach the fires as quickly as you can. Aim your water gun at the flames and extinguish them before the fire spreads too far or time runs out. Jump when needed to keep moving through the challenge.",
+      "touchHint": "Use the left joystick to move",
+      "keys": [
+        "WASD: Move",
+        "Arrow keys: Move",
+        "Left mouse button: Extinguish fire with water gun",
+        "Spacebar: Jump"
+      ],
+      "tips": [
+        "Aim before spraying so your water shots hit the fire instead of wasting time.",
+        "Keep moving toward the next flame because later stages give you less time.",
+        "Use jumps to stay on course when the obby path slows you down.",
+        "On PC, use WASD or the arrow keys based on which feels easier for quick turns."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby: Working as a Firefighter free to play?",
+          "a": "Yes. You can play Obby: Working as a Firefighter free in your browser."
+        },
+        {
+          "q": "Can I play Obby: Working as a Firefighter on a phone or computer?",
+          "a": "Yes. On a computer, you can move with WASD or the arrow keys, jump with Spacebar, and use the left mouse button for the water gun. On mobile, use the virtual joystick on the left to move."
+        },
+        {
+          "q": "What is the goal in Obby: Working as a Firefighter?",
+          "a": "Your goal is to save the city by putting out fires with a water gun. You need to protect people and buildings before the flames spread too far."
+        },
+        {
+          "q": "Does Obby: Working as a Firefighter get harder?",
+          "a": "Yes. Each stage becomes more difficult because the fire spreads faster and the time limit gets shorter."
+        },
+        {
+          "q": "What controls do I use on PC?",
+          "a": "Use WASD or the arrow keys to move, Spacebar to jump, and the left mouse button to extinguish fire with the water gun."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-super-sprunki-adventure-game",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/yh0n2bobl4i5wdm0z43l7rhow2nk62qy/",
+    "embedUrl": "https://html5.gamemonetize.co/yh0n2bobl4i5wdm0z43l7rhow2nk62qy/",
+    "slug": "super-sprunki-adventure-game",
+    "name": "super sprunki adventure game",
+    "mainKeyword": "sprunki",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Sprunki",
+      "Jungle Adventure",
+      "Classic Run",
+      "Boss Fights"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/super-sprunki-adventure-game-2219ec93.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/super-sprunki-adventure-game-2219ec93.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-05"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-05",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-05",
+    "publishedAt": "2026-12-05T03:22:55.654Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Help Bobby run through a mysterious jungle, jump past obstacles, get past monsters, and rescue the Princess.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play super sprunki adventure game free and help Bobby run through a mysterious jungle with 240+ levels, monsters, obstacles, and boss fights.",
+      "about": "In super sprunki adventure game, Bobby heads into a mysterious jungle after the Princess is kidnapped. The world he knows has been left empty, and the goal is simple: keep moving, get through the danger, and reach the final destination to save her. The game uses a modern high-resolution look with a classic run-game feel, so the focus stays on timing, jumps, enemies, and forward progress. The jungle setting gives each run a clear rescue mission rather than just a race to the end.\nPlay is built around short, clear actions. Click or tap to play, help Bobby jump over obstacles, avoid or get past evil monsters, and survive tougher boss fights along the way. There are more than 240 levels, which gives the adventure a lot of room to test your timing. It plays free in the browser, so you can start a stage quickly and keep trying until the jungle route feels safer.",
+      "highlights": [
+        "More than 240 jungle levels",
+        "Bobby runs to rescue the kidnapped Princess",
+        "Obstacles, evil monsters, and boss fights",
+        "High-resolution art with a classic run-game feel",
+        "Mouse click or tap controls"
+      ],
+      "goodFor": "Good for players who enjoy simple tap controls, jungle adventure, and long level lists. It is also a good pick if you like timing jumps and working through boss fights.",
+      "howToPlay": "Click or tap to play and guide Bobby through each jungle level. Jump over obstacles, get past evil monsters, and keep going toward the final destination. Clear levels and boss fights to move closer to rescuing the Princess.",
+      "touchHint": "Tap the screen to play",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Watch the space between obstacles before you tap, so Bobby does not land in the next danger spot.",
+        "Keep your focus on the path ahead because jungle levels can place obstacles and monsters close together.",
+        "Treat boss fights differently from normal running sections; watch first, then choose your moment to move.",
+        "With more than 240 levels, use early stages to get comfortable with jump timing before tougher sections."
+      ],
+      "faq": [
+        {
+          "q": "Is super sprunki adventure game free to play?",
+          "a": "Yes. You can play it free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play super sprunki adventure game on a phone or computer?",
+          "a": "Yes. The listed control is mouse click or tap, so you can play with a computer mouse or a touch screen."
+        },
+        {
+          "q": "What is the goal in super sprunki adventure game?",
+          "a": "Help Bobby travel through the mysterious jungle and reach the final destination to rescue the kidnapped Princess."
+        },
+        {
+          "q": "How many levels are in super sprunki adventure game?",
+          "a": "The game has more than 240 levels."
+        },
+        {
+          "q": "Does super sprunki adventure game have boss fights?",
+          "a": "Yes. The adventure includes challenging boss fights along with obstacles and evil monsters."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

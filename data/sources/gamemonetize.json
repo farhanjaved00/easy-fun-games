@@ -401,6 +401,11 @@
       "slug": "la-casa-de-tung-tung-sahur",
       "at": "2026-11-13"
     },
+    "67825": {
+      "status": "imported",
+      "slug": "super-sprunki-adventure-game",
+      "at": "2026-12-05"
+    },
     "67879": {
       "status": "imported",
       "slug": "italian-brainrot-puzzle",
@@ -515,6 +520,11 @@
       "status": "imported",
       "slug": "brainrot-garden-merge-cats",
       "at": "2026-10-25"
+    },
+    "70945": {
+      "status": "imported",
+      "slug": "obby-working-as-a-firefighter",
+      "at": "2026-12-05"
     },
     "70979": {
       "status": "imported",
@@ -1380,6 +1390,16 @@
       "status": "imported",
       "slug": "obby-training-on-the-train",
       "at": "2026-12-04"
+    },
+    "https://html5.gamemonetize.co/r75ajpg21deomfxjm7sj3nqvlnhxhui8/": {
+      "status": "imported",
+      "slug": "obby-working-as-a-firefighter",
+      "at": "2026-12-05"
+    },
+    "https://html5.gamemonetize.co/yh0n2bobl4i5wdm0z43l7rhow2nk62qy/": {
+      "status": "imported",
+      "slug": "super-sprunki-adventure-game",
+      "at": "2026-12-05"
     }
   }
 }
