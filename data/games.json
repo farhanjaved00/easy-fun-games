@@ -22135,5 +22135,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-sprunki-coloring-book-game",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/umrs4vdt8gz4rhymu497kualnt1lg474/",
+    "embedUrl": "https://html5.gamemonetize.co/umrs4vdt8gz4rhymu497kualnt1lg474/",
+    "slug": "sprunki-coloring-book-game",
+    "name": "Sprunki Coloring Book game",
+    "mainKeyword": "sprunki",
+    "category": "kids",
+    "mature": false,
+    "tags": [
+      "Color",
+      "Coloring",
+      "Sprunki",
+      "Casual"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-coloring-book-game-3dd8d79d.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-coloring-book-game-3dd8d79d.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-06"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-06",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-06",
+    "publishedAt": "2026-12-06T03:21:48.585Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Color Sprunki characters and scenes with simple click or tap controls in a calm creative coloring game.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Coloring Book game free in your browser and color more than 10 Sprunki character designs with simple click, tap, or touchpad controls.",
+      "about": "Sprunki Coloring Book game is a relaxed coloring activity built around Sprunki characters and scenes. It gives players more than 10 character designs to fill with color, using a clean interface that is easy to understand. The pictures are high-quality and focused on Sprunki designs, so the main goal is creative play rather than speed or challenge. Kids and adults can use it as a quiet way to make each picture look different.\nEach round starts with a picture to color. Click with a mouse, use a touchpad, or tap the screen to play, then keep adding color until the image feels finished. The controls are simple, so you can focus on choosing colors, filling the character artwork, and trying a different look each time. Because it runs free in the browser, it is easy to open for a short creative break or a longer coloring session with Sprunki designs too.",
+      "highlights": [
+        "More than 10 Sprunki character designs to color",
+        "Simple mouse, touchpad, or tap controls",
+        "Relaxed coloring with no fast action",
+        "High-quality Sprunki character images"
+      ],
+      "goodFor": "Good for players who enjoy calm creative games and simple controls. It also fits anyone who wants a short coloring break without a timer.",
+      "howToPlay": "Choose a Sprunki character or scene, then click or tap to color it. Keep filling in the picture until you are happy with the finished design. Take your time and try different color ideas.",
+      "touchHint": "Tap the screen to choose and color",
+      "keys": [
+        "Mouse: Click to play",
+        "Touchpad: Tap to play"
+      ],
+      "tips": [
+        "Try several Sprunki pictures, since there are more than 10 character designs.",
+        "Click or tap carefully on the part of the picture you want to color.",
+        "Start with large parts of the image, then finish the smaller details.",
+        "Use each new picture as a chance to test a different color style."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Coloring Book game free to play?",
+          "a": "Yes. Sprunki Coloring Book game plays free in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Coloring Book game on a phone or computer?",
+          "a": "Yes. You can tap on a phone or use a mouse or touchpad on a computer."
+        },
+        {
+          "q": "What do you do in Sprunki Coloring Book game?",
+          "a": "You color Sprunki characters and scenes. The goal is to finish each picture in your own style."
+        },
+        {
+          "q": "How many Sprunki pictures are in the game?",
+          "a": "The game includes more than 10 Sprunki character designs to color."
+        },
+        {
+          "q": "What are the controls for Sprunki Coloring Book game?",
+          "a": "Use a mouse click, touchpad, or tap controls to play."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-shooter-2025",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/163y2l4xw9wyfkxxsyk33dkmzilk6coz/",
+    "embedUrl": "https://html5.gamemonetize.co/163y2l4xw9wyfkxxsyk33dkmzilk6coz/",
+    "slug": "sprunki-shooter-2025",
+    "name": "Sprunki Shooter 2025",
+    "mainKeyword": "sprunki",
+    "category": "shooter",
+    "mature": false,
+    "tags": [
+      "Shooting",
+      "Gun",
+      "3D",
+      "Mobile"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-shooter-2025-93549f40.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-shooter-2025-93549f40.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-06"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-06",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-06",
+    "publishedAt": "2026-12-06T03:22:42.813Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Move through colorful levels, shoot enemies, collect every diamond, and unlock each exit door to win.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Shooter 2025 free in your browser. Move through colorful 3D levels, collect every diamond, shoot enemies, and unlock exit doors.",
+      "about": "Sprunki Shooter 2025 is a colorful 3D shooter where you move through level-based stages and fight your way toward the exit. Each level has scattered diamonds, obstacles, and dangerous enemies. Your main job is not just to survive, but to clear the path, collect every diamond, and open the exit door so you can finish the stage.\nA round is about moving carefully, aiming well, and checking the level for anything you missed. Enemies can block your route, so you can avoid them when possible or shoot them before they stop your progress. The tricky part is that the exit only matters after you have collected all the diamonds, so rushing straight to the door will not be enough. Sprunki Shooter 2025 plays free in the browser, making it easy to start a quick shooting challenge on a computer or mobile device.",
+      "highlights": [
+        "Colorful 3D shooting levels",
+        "Collect all diamonds to unlock the exit",
+        "Enemies and obstacles block your path",
+        "Arrow key movement with mouse shooting",
+        "Playable free in the browser"
+      ],
+      "goodFor": "Sprunki Shooter 2025 is good for players who like simple shooter levels with clear goals. It fits quick sessions where you want to move, aim, collect, and finish a stage.",
+      "howToPlay": "Use the arrow keys to move through the level and the mouse to shoot. Collect every scattered diamond, deal with enemies, and reach the exit door once it is unlocked. Complete each level by making it to the exit after clearing the required diamonds.",
+      "touchHint": "Use touch controls to move, aim, and shoot",
+      "keys": [
+        "Arrow keys: Move",
+        "Mouse: Shoot"
+      ],
+      "tips": [
+        "Collect diamonds as you explore instead of leaving them all for the end.",
+        "Clear enemies near narrow paths before you try to pass through.",
+        "Do not run straight to the exit; it unlocks only after all diamonds are collected.",
+        "Use movement while shooting so enemies have a harder time stopping you."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Shooter 2025 free to play?",
+          "a": "Yes. Sprunki Shooter 2025 is free to play in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Shooter 2025 on a phone or computer?",
+          "a": "Yes. The game is listed for mobile play and also works in the browser on a computer. On computer, use the arrow keys and mouse."
+        },
+        {
+          "q": "What is the goal in Sprunki Shooter 2025?",
+          "a": "Your goal is to collect all scattered diamonds, unlock the exit door, and reach it to complete the level."
+        },
+        {
+          "q": "What are the controls for Sprunki Shooter 2025?",
+          "a": "Use the arrow keys to move and the mouse to shoot."
+        },
+        {
+          "q": "Do I have to defeat every enemy?",
+          "a": "The game asks you to avoid or eliminate dangerous enemies while collecting diamonds and reaching the exit. If an enemy blocks your route, shooting it can make the path safer."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

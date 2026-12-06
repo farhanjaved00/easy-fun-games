@@ -231,6 +231,11 @@
       "slug": "baby-noob-vs-baby-obby-horse",
       "at": "2026-12-02"
     },
+    "63474": {
+      "status": "imported",
+      "slug": "sprunki-shooter-2025",
+      "at": "2026-12-06"
+    },
     "63551": {
       "status": "imported",
       "slug": "2d-obby-rainbow-parkour",
@@ -265,6 +270,11 @@
       "status": "imported",
       "slug": "tung-tung-sahur-hidden-bedug",
       "at": "2026-11-05"
+    },
+    "65023": {
+      "status": "imported",
+      "slug": "sprunki-coloring-book-game",
+      "at": "2026-12-06"
     },
     "65050": {
       "status": "imported",
@@ -1400,6 +1410,16 @@
       "status": "imported",
       "slug": "super-sprunki-adventure-game",
       "at": "2026-12-05"
+    },
+    "https://html5.gamemonetize.co/umrs4vdt8gz4rhymu497kualnt1lg474/": {
+      "status": "imported",
+      "slug": "sprunki-coloring-book-game",
+      "at": "2026-12-06"
+    },
+    "https://html5.gamemonetize.co/163y2l4xw9wyfkxxsyk33dkmzilk6coz/": {
+      "status": "imported",
+      "slug": "sprunki-shooter-2025",
+      "at": "2026-12-06"
     }
   }
 }
