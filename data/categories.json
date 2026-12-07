@@ -421,5 +421,38 @@
     "auto": true,
     "createdAt": "2026-10-28",
     "model": "gpt-5.5"
+  },
+  {
+    "slug": "coloring",
+    "name": "Coloring",
+    "emoji": "🎨",
+    "colors": [
+      "#3DA9FC",
+      "#1FA3A3"
+    ],
+    "intro": "Coloring games let you fill line art with colors, patterns, and simple tools. They are free in the browser, and each page becomes your own design.",
+    "about": [
+      "Most coloring games show a 2D picture with blank spaces and a palette beside it. You pick a color, then click or tap an area to fill it. Some games add brushes, stickers, undo buttons, or themed pages with animals, food, fantasy scenes, or cute characters.",
+      "They are easy for kids, teens, and adults who want a calm break. There is usually no timer, so you can try bold colors, neat shading, or simple paint-by-number choices at your own pace. Many players use them to relax, practice color matching, or make a picture to save."
+    ],
+    "why": [
+      "Calm play with no rush",
+      "Easy clicks or taps",
+      "Lots of color choices"
+    ],
+    "faq": [
+      {
+        "q": "Can I save my finished coloring page?",
+        "a": "Many coloring games include a save, download, or print button. If not, you can often take a screenshot of your finished design."
+      }
+    ],
+    "controls": [
+      "Mouse: Pick colors and fill areas",
+      "Tap: Select and color",
+      "Undo button: Fix mistakes"
+    ],
+    "auto": true,
+    "createdAt": "2026-12-07",
+    "model": "gpt-5.5"
   }
 ]

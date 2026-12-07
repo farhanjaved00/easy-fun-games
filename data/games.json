@@ -22352,5 +22352,221 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-ratomilton-meets-sprunki-adventure",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/sgcaghenx2qmonq523wsiqcn2bd6bmkx/",
+    "embedUrl": "https://html5.gamemonetize.co/sgcaghenx2qmonq523wsiqcn2bd6bmkx/",
+    "slug": "ratomilton-meets-sprunki-adventure",
+    "name": "Ratomilton Meets Sprunki Adventure",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Mouse",
+      "Physics",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/ratomilton-meets-sprunki-adventure-396abc1d.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/ratomilton-meets-sprunki-adventure-396abc1d.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-07"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-07",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-07",
+    "publishedAt": "2026-12-07T03:21:35.956Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Use mouse-controlled physics and gravity to guide Rato Milton through obstacles to reach Sprunki.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Ratomilton Meets Sprunki Adventure free in your browser. Use physics, gravity, platforms, and objects to guide Rato Milton safely to Sprunki.",
+      "about": "Ratomilton Meets Sprunki Adventure is a physics puzzle game about helping Rato Milton reach his friend Sprunki. Sprunki does not move, so the whole plan depends on what you do with the level around Rato Milton. Each stage places him in a fixed starting spot with obstacles, platforms, and interactive objects nearby. Your goal is to use those objects to get him moving in the right direction.\nA round is about setting up motion, then letting physics and gravity do the work. You use the mouse to interact with the scene, adjust the path, and create a way for Rato Milton to travel toward Sprunki. The tricky part is that Rato Milton cannot simply walk there, so every object can matter. It is fun for players who like small logic problems, cause-and-effect puzzles, and browser games that are easy to start. You can play it free in the browser.",
+      "highlights": [
+        "Physics-based puzzle gameplay",
+        "Guide Rato Milton to his friend Sprunki",
+        "Sprunki stays still and waits to be reached",
+        "Use obstacles, platforms, and objects",
+        "Mouse-only controls"
+      ],
+      "goodFor": "This game is good for players who enjoy physics puzzles and planning with simple controls. It fits quick play sessions because the goal is clear in every level: reach Sprunki.",
+      "howToPlay": "Use the mouse to interact with objects in the level. Set Rato Milton in motion by changing the environment, then rely on physics and gravity to carry him to Sprunki. Clear the level by getting Rato Milton to his friend.",
+      "touchHint": "Use the mouse to interact with the level",
+      "keys": [
+        "Mouse: Control the game"
+      ],
+      "tips": [
+        "Look at Sprunki’s position first so you know where Rato Milton needs to end up.",
+        "Think about gravity before moving an object, since falling and rolling can decide the route.",
+        "Use platforms as guides, not just barriers, to shape Rato Milton’s path.",
+        "If Rato Milton misses Sprunki, adjust the objects that affected his first movement."
+      ],
+      "faq": [
+        {
+          "q": "Is Ratomilton Meets Sprunki Adventure free to play?",
+          "a": "Yes. You can play Ratomilton Meets Sprunki Adventure free in your browser."
+        },
+        {
+          "q": "Can I play Ratomilton Meets Sprunki Adventure on a phone or computer?",
+          "a": "The game uses mouse-only controls, so it is best suited for a computer with a mouse or trackpad."
+        },
+        {
+          "q": "What is the goal in Ratomilton Meets Sprunki Adventure?",
+          "a": "Your goal is to guide Rato Milton to Sprunki. Sprunki stays still, so you must use the objects and layout of each level to move Rato Milton."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "The game is controlled with the mouse only. Use it to interact with the level and set up the physics-based movement."
+        },
+        {
+          "q": "What kind of puzzle game is this?",
+          "a": "It is a physics puzzle game. Obstacles, platforms, interactive objects, and gravity are used to help Rato Milton reach Sprunki."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-coloring-music-anime",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/4t70s6t5fxdgbgt03ml4j8huupcy6twm/",
+    "embedUrl": "https://html5.gamemonetize.co/4t70s6t5fxdgbgt03ml4j8huupcy6twm/",
+    "slug": "sprunki-coloring-music-anime",
+    "name": "Sprunki Coloring Music Anime",
+    "mainKeyword": "sprunki",
+    "category": "coloring",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Anime",
+      "Sprunki",
+      "2D"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-coloring-music-anime-4e6823b2.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-coloring-music-anime-4e6823b2.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-07"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-07",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-07",
+    "publishedAt": "2026-12-07T03:23:00.194Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Color Sprunki-themed anime pages with simple click or tap controls and create bright 2D designs.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Coloring Music Anime free in your browser and color Sprunki-themed 2D anime pages with simple mouse click or tap controls and relaxing play.",
+      "about": "Sprunki Coloring Music Anime is a relaxed 2D coloring game built around Sprunki-themed anime designs. Instead of racing, fighting, or solving a timed challenge, you focus on bringing character pages to life with color. The game is made for creative play, so the goal is simple: choose how each picture should look, fill the shapes, and build a finished design in your own style. It is easy to start because the whole game uses click or tap controls.\nA round feels calm and simple. Pick a coloring page, interact with the picture, and add color to the Sprunki design until it looks the way you want. The fun comes from trying bold color choices, making small parts stand out, and changing a blank page into a bright finished image. It can also be tricky when you want neat details, especially on smaller areas. Sprunki Coloring Music Anime plays free in the browser, so you can start coloring without learning complex rules or controls.",
+      "highlights": [
+        "Sprunki-themed coloring page collection",
+        "2D anime-style designs",
+        "Simple mouse click or tap play",
+        "Relaxing creative gameplay in the browser"
+      ],
+      "goodFor": "This game is good for players who enjoy calm, creative activities and anime-style art. It also suits anyone who wants a simple browser game with no complicated controls.",
+      "howToPlay": "Click or tap to interact with the coloring page and add color to the Sprunki design. There is no race or combat; the goal is to finish each picture in a style you like.",
+      "touchHint": "Tap the page to color and interact",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Start with the biggest parts of the design so the picture takes shape quickly.",
+        "Use bright colors to match the playful Sprunki theme.",
+        "Save small details for last so they stand out against the larger colored areas.",
+        "On a phone or tablet, tap carefully when working near thin lines or small shapes."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Coloring Music Anime free to play?",
+          "a": "Yes. You can play Sprunki Coloring Music Anime free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Sprunki Coloring Music Anime on a phone or computer?",
+          "a": "Yes. The controls support mouse clicks and taps, so it works for computer play and touch-screen play."
+        },
+        {
+          "q": "What do you do in Sprunki Coloring Music Anime?",
+          "a": "You color Sprunki-themed 2D anime pages. The goal is to create a finished picture using the colors and style you like."
+        },
+        {
+          "q": "What are the controls for Sprunki Coloring Music Anime?",
+          "a": "Use a mouse click on a computer or tap on a touch screen to play."
+        },
+        {
+          "q": "Is Sprunki Coloring Music Anime a timed game?",
+          "a": "No time limit is described. The game is presented as a relaxed coloring experience, so you can focus on creating your picture."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
