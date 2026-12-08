@@ -76,6 +76,11 @@
       "slug": "sprunki-incredibox-only-up",
       "at": "2026-11-18"
     },
+    "59840": {
+      "status": "imported",
+      "slug": "sprunki-escape-3d",
+      "at": "2026-12-08"
+    },
     "60069": {
       "status": "imported",
       "slug": "sprunki-escape-incredibox-2025",
@@ -140,6 +145,11 @@
       "status": "imported",
       "slug": "squid-sprunki-slither-game-2",
       "at": "2026-11-02"
+    },
+    "60539": {
+      "status": "imported",
+      "slug": "sprunki-3d-shooter",
+      "at": "2026-12-08"
     },
     "60785": {
       "status": "imported",
@@ -1440,6 +1450,16 @@
       "status": "imported",
       "slug": "sprunki-coloring-music-anime",
       "at": "2026-12-07"
+    },
+    "https://html5.gamemonetize.co/0rhnpvrwrmjevwvwf9ui223sfj9fikvc/": {
+      "status": "imported",
+      "slug": "sprunki-3d-shooter",
+      "at": "2026-12-08"
+    },
+    "https://html5.gamemonetize.co/4smrtwpkxaisb3cywlk7nw583013pmu1/": {
+      "status": "imported",
+      "slug": "sprunki-escape-3d",
+      "at": "2026-12-08"
     }
   }
 }

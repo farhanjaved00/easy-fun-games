@@ -22568,5 +22568,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-sprunki-3d-shooter",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/0rhnpvrwrmjevwvwf9ui223sfj9fikvc/",
+    "embedUrl": "https://html5.gamemonetize.co/0rhnpvrwrmjevwvwf9ui223sfj9fikvc/",
+    "slug": "sprunki-3d-shooter",
+    "name": "Sprunki 3D Shooter",
+    "mainKeyword": "sprunki",
+    "category": "shooter",
+    "mature": false,
+    "tags": [
+      "Shooting",
+      "First Person Shooter",
+      "Gun",
+      "Weapons"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-3d-shooter-df8fb7e8.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-3d-shooter-df8fb7e8.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-08"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-08",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-08",
+    "publishedAt": "2026-12-08T03:21:54.072Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Move through a 3D battlefield, shoot endless Sprunkies, collect ammo, and survive as long as you can.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki 3D Shooter free in your browser, fight endless Sprunkie waves, shoot with the mouse, and search the 3D battlefield for ammo pickups.",
+      "about": "Sprunki 3D Shooter is a first-person shooting game set on a 3D battlefield filled with Sprunkies. Your goal is simple: stay alive for as long as possible while waves keep coming at you. You move with WASD, aim with the mouse, and fire with a left mouse click. Ammo matters from the start, because running out can leave you with no easy way to stop the next rush. To keep going, you need to watch your supply and search for rounds scattered around the field.\nA round is all about movement, aim, and survival. The Sprunkies do not stop, so standing still can quickly make the fight harder and give you less room to react. You need to shoot threats, shift position, and grab ammo before your weapon runs dry. The fun comes from trying to hold your ground a little longer each time as the chaos builds. Sprunki 3D Shooter plays free in the browser, with quick controls that are easy to learn.",
+      "highlights": [
+        "Endless waves of Sprunkies to outlast",
+        "3D first-person shooting",
+        "Scattered ammo to find on the battlefield",
+        "Simple WASD and mouse controls"
+      ],
+      "goodFor": "This game is a good pick for players who like fast shooting games with a survival goal. It suits anyone who enjoys quick rounds, simple controls, and constant pressure.",
+      "howToPlay": "Move around the battlefield with WASD and use the mouse to aim. Left click to shoot the Sprunkies, then search the area for scattered ammo when your supply gets low. The goal is to survive the endless waves for as long as you can.",
+      "touchHint": "Use WASD to move and left mouse click to shoot",
+      "keys": [
+        "WASD: Move",
+        "Left mouse click: Shoot"
+      ],
+      "tips": [
+        "Keep moving while you shoot so the Sprunkies have a harder time closing in.",
+        "Do not ignore ammo pickups; scattered rounds keep the fight going.",
+        "Create space before you run low on ammo so you can search safely.",
+        "Aim before clicking to avoid wasting shots when ammo is limited."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki 3D Shooter free to play?",
+          "a": "Yes. Sprunki 3D Shooter is free to play in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Sprunki 3D Shooter on a phone or computer?",
+          "a": "The listed controls use WASD and left mouse click, so it is best suited for a computer with a keyboard and mouse."
+        },
+        {
+          "q": "What is the goal in Sprunki 3D Shooter?",
+          "a": "Your goal is to survive endless waves of Sprunkies for as long as you can. Keep shooting, keep moving, and collect ammo around the battlefield."
+        },
+        {
+          "q": "What are the controls for Sprunki 3D Shooter?",
+          "a": "Use WASD to move. Use the left mouse click to shoot."
+        },
+        {
+          "q": "How do I get more ammo in Sprunki 3D Shooter?",
+          "a": "Search the battlefield for scattered rounds. Picking them up helps you keep fighting when your ammo starts to run low."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-escape-3d",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/4smrtwpkxaisb3cywlk7nw583013pmu1/",
+    "embedUrl": "https://html5.gamemonetize.co/4smrtwpkxaisb3cywlk7nw583013pmu1/",
+    "slug": "sprunki-escape-3d",
+    "name": "SPRUNKI ESCAPE 3D",
+    "mainKeyword": "sprunki",
+    "category": "adventure",
+    "mature": true,
+    "tags": [
+      "Cartoon",
+      "Escape",
+      "Horror",
+      "Survival"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-escape-3d-d82abeb7.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-escape-3d-d82abeb7.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-08"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-08",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-08",
+    "publishedAt": "2026-12-08T03:23:04.659Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Move through a 3D horror escape in first person, use WASD and the mouse, and try to survive.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play SPRUNKI ESCAPE 3D free in your browser. Move with WASD, look around with the mouse, and try to survive a cartoon 3D horror escape game.",
+      "about": "SPRUNKI ESCAPE 3D is a first-person 3D escape game with a cartoon horror style. You move through a scary survival setting, look around from your character’s view, and try to get away. The main goal is clear: keep moving, stay alert, and find your way out. The close camera makes each turn feel more tense, because you only see what you point toward. Because the game is marked as mature horror content, it is not a good pick for young children.\nA play session is easy to start but tense to play. WASD moves your character, and the mouse controls where you look, so your view and movement matter at the same time. The challenge comes from exploring carefully while reacting fast when the horror pressure rises. If you like escape games that feel close-up and uneasy, this is a simple browser game you can play free without installing anything.",
+      "highlights": [
+        "First-person 3D escape gameplay",
+        "Cartoon horror style",
+        "Survival-focused adventure",
+        "WASD movement and mouse look",
+        "Free to play in the browser"
+      ],
+      "goodFor": "SPRUNKI ESCAPE 3D is for players who like tense escape games with a first-person view. It is better for older players who are comfortable with mature horror content.",
+      "howToPlay": "Move with WASD and use the mouse to look around. Explore the 3D horror area, stay aware of what is around you, and work toward escaping while surviving the danger.",
+      "touchHint": "Use a keyboard and mouse for best control",
+      "keys": [
+        "WASD: Move",
+        "Mouse: Look around"
+      ],
+      "tips": [
+        "Move and look at the same time so you do not lose track of your path.",
+        "Use the mouse to check corners and open areas before rushing forward.",
+        "Keep your movement simple when you feel lost: stop, look around, then choose a direction.",
+        "Pay attention to the escape goal instead of wandering without a plan."
+      ],
+      "faq": [
+        {
+          "q": "Is SPRUNKI ESCAPE 3D free to play?",
+          "a": "Yes. SPRUNKI ESCAPE 3D plays free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play SPRUNKI ESCAPE 3D on a phone or computer?",
+          "a": "The listed controls are WASD and mouse look, so it is best played on a computer with a keyboard and mouse."
+        },
+        {
+          "q": "What is the goal in SPRUNKI ESCAPE 3D?",
+          "a": "Your goal is to survive the horror setting and escape. Move through the 3D area while staying alert to what is around you."
+        },
+        {
+          "q": "What are the controls for SPRUNKI ESCAPE 3D?",
+          "a": "Use WASD to move and the mouse to look around. The game uses a first-person view, so mouse control is important."
+        },
+        {
+          "q": "Is SPRUNKI ESCAPE 3D scary?",
+          "a": "Yes. It has horror and survival themes, and it is marked as mature content, so it is not recommended for young children."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
