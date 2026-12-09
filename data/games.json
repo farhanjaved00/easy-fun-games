@@ -22785,5 +22785,224 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-climb-and-jump-tower",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/yhbdv0mw8rybnzzke2mcu32sjd6xvtgu/",
+    "embedUrl": "https://html5.gamemonetize.co/yhbdv0mw8rybnzzke2mcu32sjd6xvtgu/",
+    "slug": "obby-climb-and-jump-tower",
+    "name": "Obby Climb and Jump Tower",
+    "mainKeyword": "obby",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Adventure",
+      "3D",
+      "Jump",
+      "Obby"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-climb-and-jump-tower-0089ed30.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-climb-and-jump-tower-0089ed30.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-09"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-09",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-09",
+    "publishedAt": "2026-12-09T03:21:43.790Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Climb a 3D obby tower by jumping across platforms, clearing obstacles, using wings, and collecting pets.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Climb and Jump Tower free in your browser. Jump across 3D platforms, use wings, collect pets, and climb toward the top without falling.",
+      "about": "Obby Climb and Jump Tower is a 3D adventure game about reaching the top of a tall obstacle tower. You move through an obby course filled with platforms, gaps, climbs, and hazards that test your timing. The goal is simple: keep going upward without falling. Along the way, you can use wings for an advantage and discover different pets as you climb. Each level adds new challenges, so the tower keeps asking for better jumps and cleaner movement.\nEach run is built around careful movement and steady platforming. You hop from platform to platform, climb higher, and face obstacles that become more challenging as you move through the levels. The fun comes from judging distance, staying calm near edges, and pushing a little farther after each fall. Small mistakes can send you down, but quick restarts make it easy to try again. It plays free in the browser on both computer and mobile, with keyboard controls on PC and touch controls on phones and tablets.",
+      "highlights": [
+        "3D obby tower with climbing and jumping challenges",
+        "Levels bring tougher obstacles as you climb higher",
+        "Wings can help you gain an advantage",
+        "Different pets to collect and discover",
+        "Playable on both PC and mobile"
+      ],
+      "goodFor": "Good for players who like obstacle courses, platform jumping, and short retry-friendly challenges. It is also a nice pick if you enjoy climbing higher step by step and improving your timing.",
+      "howToPlay": "Move through the tower, jump between platforms, and avoid falling as you climb. Reach higher parts of the course by clearing each obstacle in your path. Use wings when they can give you an advantage, and collect pets as you progress.",
+      "touchHint": "Use touch controls to move, jump, and climb",
+      "keys": [
+        "WASD: Move",
+        "Space: Jump",
+        "Touch controls: Move and jump"
+      ],
+      "tips": [
+        "Pause for a moment before tight jumps so you can line up the landing.",
+        "Aim for the center of each platform instead of landing near the edge.",
+        "Use your wings when a jump or climb gives you little room for error.",
+        "Expect later levels to be harder, so slow down when new obstacle shapes appear."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Climb and Jump Tower free to play?",
+          "a": "Yes. Obby Climb and Jump Tower plays free in your browser."
+        },
+        {
+          "q": "Can I play Obby Climb and Jump Tower on a phone or computer?",
+          "a": "Yes. The game works on both mobile and PC. Use touch controls on mobile, or WASD and Space on a computer."
+        },
+        {
+          "q": "What is the goal in Obby Climb and Jump Tower?",
+          "a": "Your goal is to climb as high as possible and reach the top of the tower without falling. You do this by jumping, climbing, and moving through obstacle levels."
+        },
+        {
+          "q": "What are the controls for Obby Climb and Jump Tower?",
+          "a": "On PC, use WASD to move and Space to jump. On mobile, use the on-screen touch controls."
+        },
+        {
+          "q": "What can I collect in Obby Climb and Jump Tower?",
+          "a": "You can discover different pets while climbing. The game also includes wings that can help you gain an advantage during the tower climb."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-noob-vs-obby-two-player",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/jwh0jlov1vfgjg8lzicg4yjlyvn6kdw5/",
+    "embedUrl": "https://html5.gamemonetize.co/jwh0jlov1vfgjg8lzicg4yjlyvn6kdw5/",
+    "slug": "noob-vs-obby-two-player",
+    "name": "Noob vs Obby Two Player",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "2 Player",
+      "Action",
+      "Adventure",
+      "Arena"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/noob-vs-obby-two-player-3dad81ff.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/noob-vs-obby-two-player-3dad81ff.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-09"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-09",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-09",
+    "publishedAt": "2026-12-09T03:22:52.199Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Pick Noob or Obby, fight a friend in a 2-player arena, and use weapons to eliminate your rival.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Noob vs Obby Two Player free in your browser. Pick Noob or Obby, share one device, and battle with bombs, guns, and stones in an arena.",
+      "about": "Noob vs Obby Two Player is a local 2-player action game about a head-to-head fight between Noob and Obby. Each player chooses a side, then tries to win the battle against the other player. The fight uses simple 2D, block-style visuals and an arena setup. Your goal is clear: defeat your friend before they defeat you. The match is built for direct competition, so every move matters when both players are close together.\nA round is all about movement, aim, and timing. Player 1 uses the WASD side of the keyboard and Player 2 uses the arrow keys, so both players can share one computer. Bombs, guns, and stones are part of the fight, giving each duel a fast arcade feel. The tricky part is avoiding your opponent while finding chances to strike back. It is easy to start, but the winner is usually the player who moves better under pressure. Noob vs Obby Two Player plays free in the browser, and mobile play is also available.",
+      "highlights": [
+        "Local 2-player battle on one device",
+        "Play as Noob or Obby",
+        "Use bombs, guns, and stones",
+        "2D block-style arena action",
+        "Mobile play is available"
+      ],
+      "goodFor": "Great for players who want a quick head-to-head battle with a friend. It works well if you like simple controls, direct fights, and fast rematches.",
+      "howToPlay": "Choose your side, then move around the arena and attack the other player. Use your weapons to hit your opponent while avoiding their attacks. Win the round by eliminating the rival player first.",
+      "touchHint": "Use the on-screen mobile controls",
+      "keys": [
+        "WASD: Move Player 1",
+        "S: Shoot for Player 1",
+        "Arrow keys: Move Player 2",
+        "Down Arrow: Shoot for Player 2"
+      ],
+      "tips": [
+        "Keep moving so your friend has a harder time lining up shots.",
+        "Learn your side of the keyboard before the fight starts to avoid pressing the wrong keys.",
+        "Attack after your opponent moves into a bad spot, then back away quickly.",
+        "Use the different weapons in the battle instead of relying on only one attack style."
+      ],
+      "faq": [
+        {
+          "q": "Is Noob vs Obby Two Player free to play?",
+          "a": "Yes. Noob vs Obby Two Player is free to play in your browser."
+        },
+        {
+          "q": "Can I play Noob vs Obby Two Player on a phone or computer?",
+          "a": "Yes. You can play on a computer with the keyboard, and mobile play is available with touch controls."
+        },
+        {
+          "q": "What is the goal in Noob vs Obby Two Player?",
+          "a": "The goal is to defeat the other player. You win by eliminating your opponent before they eliminate you."
+        },
+        {
+          "q": "What are the controls for Noob vs Obby Two Player?",
+          "a": "Player 1 moves with WASD and shoots with S. Player 2 moves with the arrow keys and shoots with the Down Arrow key."
+        },
+        {
+          "q": "What weapons can you use in Noob vs Obby Two Player?",
+          "a": "The battle includes bombs, guns, and stones. Use them to attack your opponent and try to win the fight."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

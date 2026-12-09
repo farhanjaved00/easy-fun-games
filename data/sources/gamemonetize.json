@@ -51,6 +51,11 @@
       "slug": "obby-and-noob-barry-prison",
       "at": "2026-11-27"
     },
+    "54955": {
+      "status": "imported",
+      "slug": "noob-vs-obby-two-player",
+      "at": "2026-12-09"
+    },
     "57199": {
       "status": "imported",
       "slug": "skateboard-obby-2-player",
@@ -700,6 +705,11 @@
       "status": "imported",
       "slug": "obby-rainbow-parkour-two-player",
       "at": "2026-11-10"
+    },
+    "83736": {
+      "status": "imported",
+      "slug": "obby-climb-and-jump-tower",
+      "at": "2026-12-09"
     },
     "86069": {
       "status": "imported",
@@ -1460,6 +1470,16 @@
       "status": "imported",
       "slug": "sprunki-escape-3d",
       "at": "2026-12-08"
+    },
+    "https://html5.gamemonetize.co/yhbdv0mw8rybnzzke2mcu32sjd6xvtgu/": {
+      "status": "imported",
+      "slug": "obby-climb-and-jump-tower",
+      "at": "2026-12-09"
+    },
+    "https://html5.gamemonetize.co/jwh0jlov1vfgjg8lzicg4yjlyvn6kdw5/": {
+      "status": "imported",
+      "slug": "noob-vs-obby-two-player",
+      "at": "2026-12-09"
     }
   }
 }
