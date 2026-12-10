@@ -1,10 +1,20 @@
 {
   "source": "GameMonetize_Sorted_By_Traffic_Opportunity.csv",
   "games": {
+    "46967": {
+      "status": "imported",
+      "slug": "skibidi-toilet-io-dop-dop-yes-yes",
+      "at": "2026-12-10"
+    },
     "47500": {
       "status": "imported",
       "slug": "skibidi-toilet-jigsaw-puzzle-2",
       "at": "2026-11-19"
+    },
+    "47533": {
+      "status": "imported",
+      "slug": "super-spy-mario-vs-skibidi-toilet",
+      "at": "2026-12-10"
     },
     "47860": {
       "status": "imported",
@@ -1480,6 +1490,16 @@
       "status": "imported",
       "slug": "noob-vs-obby-two-player",
       "at": "2026-12-09"
+    },
+    "https://html5.gamemonetize.co/qmge8jsxyuoxtxsuwtizlhyilhp6ogfb/": {
+      "status": "imported",
+      "slug": "super-spy-mario-vs-skibidi-toilet",
+      "at": "2026-12-10"
+    },
+    "https://html5.gamemonetize.co/obbpn7enkbxnl39fy12itcid6bc3vo75/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-io-dop-dop-yes-yes",
+      "at": "2026-12-10"
     }
   }
 }

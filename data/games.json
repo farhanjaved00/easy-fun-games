@@ -23004,5 +23004,227 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-super-spy-mario-vs-skibidi-toilet",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/qmge8jsxyuoxtxsuwtizlhyilhp6ogfb/",
+    "embedUrl": "https://html5.gamemonetize.co/qmge8jsxyuoxtxsuwtizlhyilhp6ogfb/",
+    "slug": "super-spy-mario-vs-skibidi-toilet",
+    "name": "Super Spy Mario VS Skibidi Toilet",
+    "mainKeyword": "skibidi",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Adventure",
+      "3D",
+      "Arcade",
+      "Stealth"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/super-spy-mario-vs-skibidi-toilet-e62d90e6.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/super-spy-mario-vs-skibidi-toilet-e62d90e6.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-10"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-10",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-10",
+    "publishedAt": "2026-12-10T03:21:42.922Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Sneak through 2.5D levels, attack skibidi enemies from behind, and avoid getting caught by patrols.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Super Spy Mario VS Skibidi Toilet free in your browser. Sneak through 2.5D levels, pan the camera, and attack skibidi enemies from behind.",
+      "about": "Super Spy Mario VS Skibidi Toilet is a 2.5D action and stealth adventure where you play as a super spy facing skibidi toilet enemies. Each level uses its own map design, so the safe route, enemy positions, and best timing can change from stage to stage. Your goal is to survive the hurdles, stay out of reach, move into a good position, and take down enemies from behind before they catch you.\nA round is about careful movement, not charging forward. You move left and right, jump or move up and down, pan the camera to read the area, and choose when to attack with Z or X. The fun comes from watching the enemy AI, finding the blind side, and using each unique map plan. Because direct contact is dangerous, small moves and camera checks matter more than speed. It plays free in the browser on computer or mobile with on-screen buttons.",
+      "highlights": [
+        "2.5D action with stealth movement",
+        "Attack skibidi enemies from behind",
+        "Each level has its own map strategy",
+        "Camera pan controls for checking the area",
+        "Playable on computer and mobile"
+      ],
+      "goodFor": "Good for players who like stealth action with simple controls and short tactical choices. It is a good fit if you enjoy planning a safe path instead of rushing into enemies.",
+      "howToPlay": "Move through each level while avoiding enemy attention and hazards. Use the camera pan to check the area, then get behind skibidi enemies and attack with Z or X. Keep moving carefully so they do not catch you.",
+      "touchHint": "Use the on-screen buttons to move and attack",
+      "keys": [
+        "Left Arrow: Move left",
+        "Right Arrow: Move right",
+        "Up Arrow: Jump or move up",
+        "Down Arrow: Move down",
+        "WASD: Pan the camera",
+        "Z/X: Attack"
+      ],
+      "tips": [
+        "Try to reach enemies from behind before attacking; that is the safest way to clear them.",
+        "Pan the camera before moving into a new area so you can spot danger early.",
+        "Do not use the same route in every level, because each map is designed differently.",
+        "Use jump and up/down movement to get around hurdles without rushing into enemies."
+      ],
+      "faq": [
+        {
+          "q": "Is Super Spy Mario VS Skibidi Toilet free to play?",
+          "a": "Yes. You can play Super Spy Mario VS Skibidi Toilet for free in your browser."
+        },
+        {
+          "q": "Can I play Super Spy Mario VS Skibidi Toilet on a phone or computer?",
+          "a": "Yes. On a computer, use the keyboard controls. On mobile, use the in-game buttons on the screen."
+        },
+        {
+          "q": "What is the goal of Super Spy Mario VS Skibidi Toilet?",
+          "a": "Your goal is to survive each level, avoid being caught, and attack skibidi toilet enemies from behind."
+        },
+        {
+          "q": "What are the controls for Super Spy Mario VS Skibidi Toilet?",
+          "a": "Use the arrow keys to move, jump, or move up and down. Use WASD to pan the camera, and press Z or X to attack."
+        },
+        {
+          "q": "Are the levels the same in Super Spy Mario VS Skibidi Toilet?",
+          "a": "No. Each level has its own map design, so you need to choose a strategy that fits the layout."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-skibidi-toilet-io-dop-dop-yes-yes",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/obbpn7enkbxnl39fy12itcid6bc3vo75/",
+    "embedUrl": "https://html5.gamemonetize.co/obbpn7enkbxnl39fy12itcid6bc3vo75/",
+    "slug": "skibidi-toilet-io-dop-dop-yes-yes",
+    "name": "Skibidi Toilet IO (Dop Dop Yes Yes)",
+    "mainKeyword": "skibidi",
+    "category": "io",
+    "mature": false,
+    "tags": [
+      "Io",
+      "2 Player",
+      "3D",
+      "Action"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-io-dop-dop-yes-yes-777eb255.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-io-dop-dop-yes-yes-777eb255.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-10"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-10",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-10",
+    "publishedAt": "2026-12-10T03:22:59.060Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 60,
+    "description": "Choose a toilet-head, collect paper for power, and shove rivals out of a busy 3D arena with two-player controls.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet IO (Dop Dop Yes Yes) free and collect toilet paper to power up before pushing rival toilet-heads from the busy 3D arena.",
+      "about": "Skibidi Toilet IO (Dop Dop Yes Yes) is a 3D arena action game about toilet-heads in a crowded colosseum. You pick a head, roll into the arena, and hunt for toilet paper. Each roll of paper boosts your power, which matters because the main goal is to shove other toilets out before they do the same to you. The arena stays busy, so a clear path can turn risky fast.\nA round is simple to understand but tense near the edges. Move around, grab paper when you can, watch for surprise hits, and choose when to ram. The two-player controls let players fight each other or work together on the same device, with separate controls on desktop and touch sides on mobile. Because everyone is trying to push, position and timing matter as much as raw power. It plays free in the browser, so you can start without downloading anything.",
+      "highlights": [
+        "Choose your own toilet-head",
+        "Collect toilet paper to gain power",
+        "Push rival toilets out of the arena",
+        "Two-player play with duel or ally options",
+        "Desktop and mobile controls"
+      ],
+      "goodFor": "Great for players who like silly 3D arena action, quick bumps, and close calls near the edge. It also fits friends who want to share one device in two-player play.",
+      "howToPlay": "Choose a head, move through the arena, and collect toilet paper to raise your power. Use that power to ram other toilets and push them out while avoiding their attacks. In two-player, decide if you want to work together or battle each other.",
+      "touchHint": "Use left side for P1 analog, right side for P2",
+      "keys": [
+        "WASD: Move Player 1",
+        "ZQSD: Move Player 1",
+        "Arrow keys: Move Player 2",
+        "UJHK: Move Player 2"
+      ],
+      "tips": [
+        "Grab toilet paper early so your pushes have more power.",
+        "Stay away from the arena edge; a single hit there can knock you out.",
+        "Keep moving while collecting paper so surprise attacks are harder to land.",
+        "If playing two-player, agree first whether you are teaming up or dueling."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet IO (Dop Dop Yes Yes) free to play?",
+          "a": "Yes. You can play it free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Skibidi Toilet IO (Dop Dop Yes Yes) on a phone or computer?",
+          "a": "Yes. On desktop, Player 1 uses WASD or ZQSD and Player 2 uses Arrow Keys or UJHK. On mobile, use the left side of the screen for Player 1 and the right side for Player 2."
+        },
+        {
+          "q": "What is the goal in Skibidi Toilet IO (Dop Dop Yes Yes)?",
+          "a": "Collect toilet paper to grow stronger, then push other toilet-heads out of the arena. Try to stay in the arena while avoiding unexpected attacks."
+        },
+        {
+          "q": "Does Skibidi Toilet IO (Dop Dop Yes Yes) have two-player controls?",
+          "a": "Yes. Two players can share controls, either fighting each other or working together."
+        },
+        {
+          "q": "How do I get more power in Skibidi Toilet IO (Dop Dop Yes Yes)?",
+          "a": "Pick up toilet paper around the arena. More power helps when you ram and push other toilets."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
