@@ -71,6 +71,11 @@
       "slug": "skateboard-obby-2-player",
       "at": "2026-11-26"
     },
+    "57287": {
+      "status": "imported",
+      "slug": "obby-skate-forever-parkour",
+      "at": "2026-12-11"
+    },
     "58099": {
       "status": "imported",
       "slug": "horror-ban-ban-1-2-player-parkour",
@@ -165,6 +170,11 @@
       "status": "imported",
       "slug": "sprunki-3d-shooter",
       "at": "2026-12-08"
+    },
+    "60588": {
+      "status": "imported",
+      "slug": "squid-sprunki-tap-game-2",
+      "at": "2026-12-11"
     },
     "60785": {
       "status": "imported",
@@ -1500,6 +1510,16 @@
       "status": "imported",
       "slug": "skibidi-toilet-io-dop-dop-yes-yes",
       "at": "2026-12-10"
+    },
+    "https://html5.gamemonetize.co/minjhmyzxksi0d55nkz5aji28cv5va3c/": {
+      "status": "imported",
+      "slug": "squid-sprunki-tap-game-2",
+      "at": "2026-12-11"
+    },
+    "https://html5.gamemonetize.co/17zhjad19qrb0ao3mj1dkzlusgq94i5m/": {
+      "status": "imported",
+      "slug": "obby-skate-forever-parkour",
+      "at": "2026-12-11"
     }
   }
 }

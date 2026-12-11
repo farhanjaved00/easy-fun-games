@@ -23226,5 +23226,218 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-squid-sprunki-tap-game-2",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/minjhmyzxksi0d55nkz5aji28cv5va3c/",
+    "embedUrl": "https://html5.gamemonetize.co/minjhmyzxksi0d55nkz5aji28cv5va3c/",
+    "slug": "squid-sprunki-tap-game-2",
+    "name": "Squid Sprunki Tap Game 2",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Bottle",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/squid-sprunki-tap-game-2-1b30b6e4.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/squid-sprunki-tap-game-2-1b30b6e4.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-11"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-11",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-11",
+    "publishedAt": "2026-12-11T03:21:40.916Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Tap Squid Soldier bottles, find every Sprunki head, and clear each simple puzzle level with the mouse.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Squid Sprunki Tap Game 2 free in your browser. Tap Squid Soldier bottles and collect every Sprunki head to win each puzzle level today.",
+      "about": "Squid Sprunki Tap Game 2 is a simple sprunki puzzle tap game built around Squid Soldier bottles and Sprunki heads. Your goal is clear: tap the bottles and get every Sprunki head needed to finish the level. The game uses mouse-only controls, so there are no extra keys to learn. Each level is about noticing the bottle targets, clicking them, and making sure no Sprunki head is left behind.\nA round plays quickly. You choose a Squid Soldier bottle, click it, then keep going until you have collected all the Sprunki heads for that level. The fun comes from its clean one-action play: it is easy to understand, but you still need to be careful and complete the full set before the level is won. Squid Sprunki Tap Game 2 plays free in the browser, making it a good pick when you want a short puzzle game with simple controls.",
+      "highlights": [
+        "Tap Squid Soldier bottles with the mouse",
+        "Collect every Sprunki head to win the level",
+        "Simple mouse-only puzzle controls",
+        "Sprunki theme with bottle targets"
+      ],
+      "goodFor": "This game is good for players who like quick puzzle rounds with simple clicking. It also fits anyone who wants a sprunki game that is easy to start and focused on one clear goal.",
+      "howToPlay": "Click Squid Soldier bottles with the mouse. Keep tapping bottle targets until you get all Sprunki heads required for the level. You win when every Sprunki head has been collected.",
+      "touchHint": "Click bottles with the mouse",
+      "keys": [
+        "Mouse: Tap Squid Soldier bottles"
+      ],
+      "tips": [
+        "Click each Squid Soldier bottle you see so you do not leave a target unchecked.",
+        "If the level is not won yet, look for any bottle you may have missed.",
+        "Track your clicks so you do not keep tapping the same bottle while others remain.",
+        "Focus on collecting all Sprunki heads, not just tapping quickly."
+      ],
+      "faq": [
+        {
+          "q": "Is Squid Sprunki Tap Game 2 free to play?",
+          "a": "Yes. Squid Sprunki Tap Game 2 plays free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Squid Sprunki Tap Game 2 on a phone or computer?",
+          "a": "The game uses mouse-only controls, so it is made for computer play. Use the mouse to tap the Squid Soldier bottles."
+        },
+        {
+          "q": "What is the goal in Squid Sprunki Tap Game 2?",
+          "a": "The goal is to tap Squid Soldier bottles and get all Sprunki heads. Once every required Sprunki head is collected, you win the level."
+        },
+        {
+          "q": "What are the controls for Squid Sprunki Tap Game 2?",
+          "a": "The controls are mouse only. Click the bottle targets to play."
+        },
+        {
+          "q": "Is Squid Sprunki Tap Game 2 a puzzle game?",
+          "a": "Yes. It is a simple puzzle tap game where you clear levels by finding and collecting all Sprunki heads."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-skate-forever-parkour",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/17zhjad19qrb0ao3mj1dkzlusgq94i5m/",
+    "embedUrl": "https://html5.gamemonetize.co/17zhjad19qrb0ao3mj1dkzlusgq94i5m/",
+    "slug": "obby-skate-forever-parkour",
+    "name": "Obby Skate Forever Parkour",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Adventure",
+      "Block"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-skate-forever-parkour-d2f65a91.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-skate-forever-parkour-d2f65a91.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-11"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-11",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-11",
+    "publishedAt": "2026-12-11T03:22:42.488Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Skate through risky obby courses, grab every coin, and reach the finish without falling off.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Skate Forever Parkour free in your browser. Skate across rooftops and construction blocks, collect every coin, and reach the finish.",
+      "about": "Obby Skate Forever Parkour is a block-style obby adventure about skating across dangerous places. Obby is learning to handle a skateboard while moving over rooftops and construction blocks. The goal is simple: collect all the coins and make it to the finish line at the end of the level. The hard part is staying on the course, because the path is high, risky, and easy to fall from if you move carelessly.\nEach run is about balance, timing, and clean movement. You guide the Grey player with WASD on a computer, or use touch controls on mobile. Move from platform to platform, pick up coins, and avoid slipping off the edge while crossing rooftops and block structures. It is fun because every coin pulls you toward danger, and every risky move has to be lined up well. You can play it free in your browser.",
+      "highlights": [
+        "Skate through dangerous obby-style courses",
+        "Collect all coins before reaching the finish",
+        "Rooftop and construction block setting",
+        "WASD controls for the Grey player",
+        "Mobile touch controls are available"
+      ],
+      "goodFor": "Good for players who like obby challenges, skating movement, and coin collecting. It suits quick runs where careful control matters more than speed.",
+      "howToPlay": "Move the Grey player across the course and collect every coin you can find. Stay on the rooftops and construction blocks, then reach the finish line at the end of the level without falling off.",
+      "touchHint": "Use on-screen touch controls to move",
+      "keys": [
+        "WASD: Move the Grey player"
+      ],
+      "tips": [
+        "Line up your movement before crossing narrow rooftop paths.",
+        "Collect coins carefully instead of rushing straight to the finish.",
+        "Slow down near edges so you do not slide or steer off the course.",
+        "On construction blocks, move in short bursts to stay in control."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Skate Forever Parkour free to play?",
+          "a": "Yes. You can play Obby Skate Forever Parkour free in your browser."
+        },
+        {
+          "q": "Can I play Obby Skate Forever Parkour on a phone or computer?",
+          "a": "Yes. On a computer, the Grey player uses WASD. On mobile, touch controls are available."
+        },
+        {
+          "q": "What is the goal in Obby Skate Forever Parkour?",
+          "a": "Collect all the coins and reach the finish line at the end of the level. You also need to avoid falling off the dangerous course."
+        },
+        {
+          "q": "What controls does Obby Skate Forever Parkour use?",
+          "a": "The Grey player moves with the WASD keys on a keyboard. Mobile gameplay uses touch controls."
+        },
+        {
+          "q": "Where does Obby Skate Forever Parkour take place?",
+          "a": "The course is set across risky areas such as building rooftops and construction blocks."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
