@@ -23439,5 +23439,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-skyblock-parkour-easy-obby",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/hdoly8bhxjovlea78vo07du3vovrnz49/",
+    "embedUrl": "https://html5.gamemonetize.co/hdoly8bhxjovlea78vo07du3vovrnz49/",
+    "slug": "skyblock-parkour-easy-obby",
+    "name": "Skyblock Parkour Easy Obby",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Platform",
+      "Obby"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skyblock-parkour-easy-obby-591668f4.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skyblock-parkour-easy-obby-591668f4.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-12"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-12",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-12",
+    "publishedAt": "2026-12-12T03:21:31.222Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Guide Obby and his girlfriend through a skyblock obstacle course without letting either one fall behind.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skyblock Parkour Easy Obby free and guide Obby and his girlfriend past spikes and moving obstacles to the finish in a skyblock obby course.",
+      "about": "Skyblock Parkour Easy Obby is a 2D platform adventure set on a floating skyblock course. You guide Obby and his girlfriend through a path that looks simple at first, but becomes tricky because both characters must survive. The main goal is to get both of them to the finish line safely. They cannot separate from each other, so you need to move with care and keep them close while crossing each part of the course.\nEach run is about timing, teamwork, and careful movement. Obby moves with the Arrow Keys, while his girlfriend moves with WASD, so two players can share the same keyboard and control one character each. The course has spiked traps on the ground and moving obstacles that rise and fall, which makes rushing risky. Watch the pattern, move both characters forward, and keep them together until the finish. Skyblock Parkour Easy Obby plays free in the browser on desktop and mobile.",
+      "highlights": [
+        "2D skyblock obstacle course",
+        "Control Obby and his girlfriend together",
+        "Spiked traps on the ground",
+        "Moving obstacles that rise and fall",
+        "Playable on mobile and desktop"
+      ],
+      "goodFor": "This game is good for players who like obby platforming with careful timing. It also suits two players who want to share one keyboard and coordinate every move.",
+      "howToPlay": "Move Obby and his girlfriend through the skyblock course and guide both of them to the finish line. Avoid spikes and moving obstacles, and do not let the two characters get separated.",
+      "touchHint": "Use the on-screen mobile controls",
+      "keys": [
+        "Arrow Keys: Move Obby",
+        "WASD: Move the girlfriend"
+      ],
+      "tips": [
+        "Move both characters a little at a time so they do not get too far apart.",
+        "Pause before spikes and wait for a safe path instead of rushing through.",
+        "Watch the up-and-down obstacles for a moment before crossing them.",
+        "If playing alone, focus on matching both characters’ positions after each jump."
+      ],
+      "faq": [
+        {
+          "q": "Is Skyblock Parkour Easy Obby free to play?",
+          "a": "Yes. Skyblock Parkour Easy Obby is free to play in your browser."
+        },
+        {
+          "q": "Can I play Skyblock Parkour Easy Obby on a phone or computer?",
+          "a": "Yes. The game supports both mobile and desktop play."
+        },
+        {
+          "q": "What is the goal in Skyblock Parkour Easy Obby?",
+          "a": "You need to help Obby and his girlfriend reach the finish line safely. Both characters must stay together and avoid the obstacles."
+        },
+        {
+          "q": "What are the controls for Skyblock Parkour Easy Obby?",
+          "a": "Use the Arrow Keys to move Obby. Use WASD to move his girlfriend."
+        },
+        {
+          "q": "What obstacles are in Skyblock Parkour Easy Obby?",
+          "a": "The course includes spiked traps on the ground and moving obstacles that go up and down."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-easy-coloring-sprunki-time",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/omcneftg3kdg2t7fh36e2452dgkqk99v/",
+    "embedUrl": "https://html5.gamemonetize.co/omcneftg3kdg2t7fh36e2452dgkqk99v/",
+    "slug": "easy-coloring-sprunki-time",
+    "name": "Easy Coloring Sprunki Time",
+    "mainKeyword": "sprunki",
+    "category": "coloring",
+    "mature": false,
+    "tags": [
+      "Coloring",
+      "Cartoon",
+      "Painting",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/easy-coloring-sprunki-time-278591fc.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/easy-coloring-sprunki-time-278591fc.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-12"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-12",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-12",
+    "publishedAt": "2026-12-12T03:22:35.193Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Color Sprunki with bright shades, fun patterns, and creative combinations at your own relaxed pace.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Easy Coloring Sprunki Time free in your browser and color an adorable Sprunki character with bright shades, fun patterns, and no timer.",
+      "about": "Easy Coloring Sprunki Time is a relaxed coloring game about turning an adorable Sprunki character into your own bright picture. You use the mouse to choose colors and decorate the character with a wide palette of vivid shades. The game also includes fun patterns and magical color combinations, so the focus is on playful creativity instead of solving a hard challenge. It is simple to understand from the first click, with a friendly cartoon style and a calm setup for anyone who likes painting games.\nA round is simple and calm. Click to play, pick the look you want, and keep adding color until Sprunki feels finished to you. There is no timer, no rush, and no score pressure, which makes it easy to test bold shades, softer designs, or playful pattern choices. The fun comes from seeing the character change as you make each color decision. Easy Coloring Sprunki Time plays free in the browser, so you can start coloring right away with just your mouse.",
+      "highlights": [
+        "Color an adorable Sprunki character",
+        "Wide palette of bright shades",
+        "Fun patterns and magical combinations",
+        "No time limit or rush",
+        "Simple mouse controls"
+      ],
+      "goodFor": "This game is a good fit for players who enjoy calm coloring, cartoon art, and creative play. It is also nice for anyone who wants a no-pressure browser game.",
+      "howToPlay": "Use the mouse to play and select the colors, patterns, or combinations you want to use. Click with the left mouse button to apply your choices and bring Sprunki to life. There is no timer, so keep coloring until you like the final picture.",
+      "touchHint": "Use the mouse to choose and color",
+      "keys": [
+        "Mouse: Play",
+        "Left mouse button: Click to color"
+      ],
+      "tips": [
+        "Try bright shades first if you want Sprunki to stand out clearly.",
+        "Use patterns to add variety instead of coloring everything the same way.",
+        "Take advantage of the no-time-limit play and test unusual color combinations.",
+        "Click carefully when choosing colors so you apply the look you actually want."
+      ],
+      "faq": [
+        {
+          "q": "Is Easy Coloring Sprunki Time free to play?",
+          "a": "Yes. Easy Coloring Sprunki Time is free to play in your browser."
+        },
+        {
+          "q": "Can I play Easy Coloring Sprunki Time on a phone or computer?",
+          "a": "The listed control is mouse, so it is a natural fit for playing on a computer. Use your mouse and left click to choose and color."
+        },
+        {
+          "q": "What do you do in Easy Coloring Sprunki Time?",
+          "a": "You color an adorable Sprunki character using bright shades, fun patterns, and creative combinations."
+        },
+        {
+          "q": "Is there a time limit in Easy Coloring Sprunki Time?",
+          "a": "No. There is no time limit, so you can color slowly and choose your design at your own pace."
+        },
+        {
+          "q": "What are the controls for Easy Coloring Sprunki Time?",
+          "a": "Use the mouse to play. Click the left mouse button to make selections and color Sprunki."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
