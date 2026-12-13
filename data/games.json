@@ -23656,5 +23656,220 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-bts-sprunki-valentine-coloring",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/fegagjg69hi8mpv846xele2hy5ytmomw/",
+    "embedUrl": "https://html5.gamemonetize.co/fegagjg69hi8mpv846xele2hy5ytmomw/",
+    "slug": "bts-sprunki-valentine-coloring",
+    "name": "BTS Sprunki Valentine Coloring",
+    "mainKeyword": "sprunki",
+    "category": "coloring",
+    "mature": false,
+    "tags": [
+      "Sprunki",
+      "Coloring",
+      "Kids"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/bts-sprunki-valentine-coloring-fa3dbe7c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/bts-sprunki-valentine-coloring-fa3dbe7c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-13"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-13",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-13",
+    "publishedAt": "2026-12-13T03:21:36.098Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Color four Sprunki Valentine pictures with your mouse and make each kid-friendly scene bright and fun.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play BTS Sprunki Valentine Coloring free in your browser and use the mouse to color four Valentine Sprunki pictures in a calm kids art game.",
+      "about": "BTS Sprunki Valentine Coloring is a simple online coloring game made for kids. It centers on Sprunki-themed Valentine pictures, giving you four different images to color. The goal is creative rather than competitive: pick a picture, add colors, and turn the blank scene into your own bright artwork. It is calm, easy to understand, and built around a relaxed art activity where players can enjoy color choices at their own pace. The Valentine theme gives each image a sweet, playful feel.\nA round is all about choosing one of the four images and using the mouse to play. You can take your time with each picture and try different color ideas until it feels complete. The fun comes from making every image look a little different, especially with the Valentine theme and vibrant colors. There is no timer or score mentioned, so the focus stays on relaxing and being creative. BTS Sprunki Valentine Coloring plays free in the browser, so you can start coloring without learning complex rules.",
+      "highlights": [
+        "Four different images to color",
+        "Sprunki Valentine theme",
+        "Kid-friendly coloring play",
+        "Relaxing mouse controls",
+        "Free browser game"
+      ],
+      "goodFor": "This game is good for players who enjoy calm coloring activities and simple creative games. It also fits kids who want a no-pressure art break with easy mouse controls.",
+      "howToPlay": "Choose one of the four pictures and use the mouse to color it. Keep adding colors until the image looks the way you want, then try another picture and make a new design.",
+      "touchHint": "Use the mouse to choose and color",
+      "keys": [
+        "Mouse: Play"
+      ],
+      "tips": [
+        "Try all four pictures so each one gets its own color style.",
+        "Use bright colors if you want the Valentine pictures to stand out.",
+        "Take your time; the game is meant to be relaxing, not rushed.",
+        "Move the mouse carefully when coloring small parts of a picture."
+      ],
+      "faq": [
+        {
+          "q": "Is BTS Sprunki Valentine Coloring free to play?",
+          "a": "Yes. BTS Sprunki Valentine Coloring is free to play in your browser."
+        },
+        {
+          "q": "Can I play BTS Sprunki Valentine Coloring on a phone or computer?",
+          "a": "It plays in the browser. The listed control is mouse to play, so a computer with a mouse or trackpad is the clearest setup."
+        },
+        {
+          "q": "What is the goal of BTS Sprunki Valentine Coloring?",
+          "a": "The goal is to color the Sprunki Valentine pictures and make each one look bright and creative. There is no complex rule set to learn."
+        },
+        {
+          "q": "How many pictures are in BTS Sprunki Valentine Coloring?",
+          "a": "There are four unique images to color."
+        },
+        {
+          "q": "What are the controls for BTS Sprunki Valentine Coloring?",
+          "a": "Use the mouse to play and color the pictures."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-bts-sprunki-coloring-book",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/mchfzh9g182yybyhfi41zrvr9v1zyu90/",
+    "embedUrl": "https://html5.gamemonetize.co/mchfzh9g182yybyhfi41zrvr9v1zyu90/",
+    "slug": "bts-sprunki-coloring-book",
+    "name": "BTS Sprunki Coloring Book",
+    "mainKeyword": "sprunki",
+    "category": "coloring",
+    "mature": false,
+    "tags": [
+      "Cartoon",
+      "Coloring",
+      "Educational",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/bts-sprunki-coloring-book-2d7e27b0.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/bts-sprunki-coloring-book-2d7e27b0.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-13"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-13",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-13",
+    "publishedAt": "2026-12-13T03:22:36.617Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Color four hand-drawn Sprunki pictures by choosing colors and filling each scene your own way.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play BTS Sprunki Coloring Book free in your browser and color four hand-drawn Sprunki pictures with simple mouse controls and your own colors.",
+      "about": "BTS Sprunki Coloring Book is a simple creative coloring game with a Sprunki theme. You choose from four hand-drawn pictures, each showing playful characters and scenes. The goal is not to race or beat a timer. It is to pick colors you like and turn each black-and-white drawing into a bright finished picture. You can mix and match colors however you want, so every picture can look different each time you play.\nA round is easy to understand. Select an image, choose a color, then use the mouse to color the parts of the picture. The fun comes from trying different color ideas and deciding how each character or scene should look. It is a calm game, but it still gives you choices on every picture. BTS Sprunki Coloring Book plays free in the browser, with simple mouse controls that make it quick to start coloring.",
+      "highlights": [
+        "Four hand-drawn Sprunki pictures to color",
+        "Cartoon characters and playful scenes",
+        "Pick and mix colors however you like",
+        "Simple mouse controls",
+        "Creative, educational coloring play"
+      ],
+      "goodFor": "Good for players who enjoy calm, creative games and cartoon coloring. It is also a nice pick for anyone who wants a simple art activity with no time pressure.",
+      "howToPlay": "Choose one of the four pictures, then pick the colors you want to use. Click with the mouse to color the drawing and build your own version of the scene. There is no race to win, so focus on finishing a picture you like.",
+      "touchHint": "Use your mouse to pick colors and color",
+      "keys": [
+        "Mouse: Play"
+      ],
+      "tips": [
+        "Start with the biggest areas first so the picture quickly gets a clear color theme.",
+        "Use different colors on nearby parts to make characters and details easier to see.",
+        "Try coloring the same picture again with a new palette for a different look.",
+        "Look over the whole scene before you start so you can plan which colors go where."
+      ],
+      "faq": [
+        {
+          "q": "Is BTS Sprunki Coloring Book free to play?",
+          "a": "Yes. BTS Sprunki Coloring Book is free to play in your browser."
+        },
+        {
+          "q": "Can I play BTS Sprunki Coloring Book on a phone or computer?",
+          "a": "The listed control is mouse, so a computer is the clearest way to play. Use your mouse to choose colors and color the picture."
+        },
+        {
+          "q": "How many pictures are in BTS Sprunki Coloring Book?",
+          "a": "There are four hand-drawn images to choose from. Each one features fun Sprunki characters and scenes."
+        },
+        {
+          "q": "What is the goal of BTS Sprunki Coloring Book?",
+          "a": "The goal is to color each picture however you like. You pick the colors, mix them in your own way, and finish the scene with your own style."
+        },
+        {
+          "q": "What are the controls for BTS Sprunki Coloring Book?",
+          "a": "Use the mouse to play. Click to choose and apply colors while you work on the picture."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

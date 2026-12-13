@@ -86,6 +86,11 @@
       "slug": "horror-ban-ban-1-2-player-parkour",
       "at": "2026-11-18"
     },
+    "58662": {
+      "status": "imported",
+      "slug": "bts-sprunki-coloring-book",
+      "at": "2026-12-13"
+    },
     "59486": {
       "status": "imported",
       "slug": "sprunki-castle-panic-skibidi-toilet",
@@ -270,6 +275,11 @@
       "status": "imported",
       "slug": "ratomilton-meets-sprunki-adventure",
       "at": "2026-12-07"
+    },
+    "62158": {
+      "status": "imported",
+      "slug": "bts-sprunki-valentine-coloring",
+      "at": "2026-12-13"
     },
     "62408": {
       "status": "imported",
@@ -1540,6 +1550,16 @@
       "status": "imported",
       "slug": "easy-coloring-sprunki-time",
       "at": "2026-12-12"
+    },
+    "https://html5.gamemonetize.co/fegagjg69hi8mpv846xele2hy5ytmomw/": {
+      "status": "imported",
+      "slug": "bts-sprunki-valentine-coloring",
+      "at": "2026-12-13"
+    },
+    "https://html5.gamemonetize.co/mchfzh9g182yybyhfi41zrvr9v1zyu90/": {
+      "status": "imported",
+      "slug": "bts-sprunki-coloring-book",
+      "at": "2026-12-13"
     }
   }
 }
