@@ -23871,5 +23871,217 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-backrooms-skibidi-toilet-terrors-huggy-wuggy",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/gmn0diubd9ri1edhf530a0gtrzk7wkgx/",
+    "embedUrl": "https://html5.gamemonetize.co/gmn0diubd9ri1edhf530a0gtrzk7wkgx/",
+    "slug": "backrooms-skibidi-toilet-terrors-huggy-wuggy",
+    "name": "Backrooms Skibidi Toilet Terrors Huggy Wuggy",
+    "mainKeyword": "skibidi",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Skibidi",
+      "Skibidi Toilet",
+      "Terror"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/backrooms-skibidi-toilet-terrors-huggy-wuggy-92a545ec.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/backrooms-skibidi-toilet-terrors-huggy-wuggy-92a545ec.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-14"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-14",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-14",
+    "publishedAt": "2026-12-14T03:21:40.334Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Move through the Backrooms, run from spooky Skibidi Toilet terrors, and grab the coin to clear your goal.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Backrooms Skibidi Toilet Terrors Huggy Wuggy free in your browser, move with WASD through the Backrooms, and run to grab the coin fast.",
+      "about": "Backrooms Skibidi Toilet Terrors Huggy Wuggy is an arcade action terror game set in the Backrooms. The goal is not complicated: move through the space, run when you need to, and grab the coin. The theme centers on Skibidi Toilet terrors, giving a tense feel without adding a long rule list. Because the objective is clear, you can start playing quickly and focus on finding the cleanest route to the coin.\nEach round is about movement and nerve. You control your character with WASD, look for the coin, and keep moving through the strange Backrooms setting. The tricky part is staying focused while the terror theme pushes you to rush. Small changes in direction can matter when you are trying to line up the path to the coin. Backrooms Skibidi Toilet Terrors Huggy Wuggy plays free in the browser, so it is easy to load a run and try again.",
+      "highlights": [
+        "Action terror arcade gameplay",
+        "Backrooms setting with a spooky tone",
+        "Run and grab the coin",
+        "Simple WASD movement"
+      ],
+      "goodFor": "This game is good for players who like short arcade goals with a scary theme. It is easy to start because the only listed control is movement.",
+      "howToPlay": "Use WASD to move through the Backrooms. Run toward the coin and grab it while handling the pressure from the terror theme. Your main goal is to reach the coin.",
+      "touchHint": "Use WASD on a keyboard",
+      "keys": [
+        "WASD: Move"
+      ],
+      "tips": [
+        "Keep moving so you do not lose time while searching for the coin.",
+        "Use small WASD taps when you need more careful movement.",
+        "Focus on the coin first instead of wandering around the Backrooms.",
+        "If the spooky theme makes you rush, slow your movement and line up your path."
+      ],
+      "faq": [
+        {
+          "q": "Is Backrooms Skibidi Toilet Terrors Huggy Wuggy free to play?",
+          "a": "Yes. You can play Backrooms Skibidi Toilet Terrors Huggy Wuggy free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Backrooms Skibidi Toilet Terrors Huggy Wuggy on a phone or computer?",
+          "a": "The listed control is WASD movement, so it is made for keyboard play on a computer. Phone play is not listed in the controls."
+        },
+        {
+          "q": "What is the goal in Backrooms Skibidi Toilet Terrors Huggy Wuggy?",
+          "a": "Your goal is to run through the Backrooms and grab the coin."
+        },
+        {
+          "q": "What are the controls for Backrooms Skibidi Toilet Terrors Huggy Wuggy?",
+          "a": "Use WASD to move."
+        },
+        {
+          "q": "Is Backrooms Skibidi Toilet Terrors Huggy Wuggy a scary game?",
+          "a": "It is described as an action terror game, so it has a spooky tone. The listed goal is still simple: run and grab the coin."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-skibidi-toilet-escape-hotel-escape-horror",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/qpv8fvxine4ajfgt77hjntrrxr0whfl9/",
+    "embedUrl": "https://html5.gamemonetize.co/qpv8fvxine4ajfgt77hjntrrxr0whfl9/",
+    "slug": "skibidi-toilet-escape-hotel-escape-horror",
+    "name": "Skibidi Toilet Escape Hotel Escape Horror",
+    "mainKeyword": "skibidi",
+    "category": "puzzle",
+    "mature": true,
+    "tags": [
+      "Puzzle",
+      "Adventure",
+      "Horror",
+      "Skibidi"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-escape-hotel-escape-horror-6c50485c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-escape-hotel-escape-horror-6c50485c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-14"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-14",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-14",
+    "publishedAt": "2026-12-14T03:22:47.208Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Press doors, solve the hotel escape path, and move room to room in a 2D skibidi horror puzzle.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet Escape Hotel Escape Horror free in your browser, press doors to reach the next room, and solve a tense 2D hotel escape path.",
+      "about": "Skibidi Toilet Escape Hotel Escape Horror is a single-player 2D puzzle adventure set around a creepy hotel escape. The goal is to get from one room to the next and keep working your way through the hotel. The main thing you do is press doors, then see if that choice lets you enter the next room. The game uses a skibidi horror theme, so the mood is tense and not meant for young children.\nA round is built on simple decisions. You look for doors, press them, and try to make progress through the hotel. The controls are easy to learn, but the horror setting makes each room change feel more stressful. The 2D style keeps the action clear, while the door-to-door escape setup gives you a direct goal at all times. Skibidi Toilet Escape Hotel Escape Horror plays free in the browser, so you can start quickly on a computer or use taps on a phone.",
+      "highlights": [
+        "Horror-themed hotel escape setting",
+        "Single-player 2D puzzle adventure",
+        "Press doors to reach the next room",
+        "Simple controls for browser play"
+      ],
+      "goodFor": "This game is good for players who like short horror puzzle adventures with simple controls. It fits players who enjoy tense escape games built around finding the next room.",
+      "howToPlay": "Press doors to try to move into the next room of the hotel. Keep checking door choices and continue forward until you make progress through the escape path.",
+      "touchHint": "Tap or click doors to move rooms",
+      "keys": [
+        "Press doors: Try to enter the next room"
+      ],
+      "tips": [
+        "Focus on the doors first, because door presses are how you advance.",
+        "If one door does not move you forward, try another door in the room.",
+        "Pause after each door press so you can see whether the room changes.",
+        "Keep your goal simple: reach the next room instead of rushing around."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet Escape Hotel Escape Horror free to play?",
+          "a": "Yes. You can play it free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Skibidi Toilet Escape Hotel Escape Horror on a phone or computer?",
+          "a": "Yes. The game uses simple door pressing, so you can play by tapping on a phone or clicking on a computer."
+        },
+        {
+          "q": "What is the goal of Skibidi Toilet Escape Hotel Escape Horror?",
+          "a": "Your goal is to escape the hotel by getting into the next room. You do this by pressing doors and looking for the way forward."
+        },
+        {
+          "q": "What kind of game is Skibidi Toilet Escape Hotel Escape Horror?",
+          "a": "It is a single-player 2D puzzle adventure with a horror theme."
+        },
+        {
+          "q": "Is Skibidi Toilet Escape Hotel Escape Horror scary?",
+          "a": "Yes. It has a horror theme and may feel intense, so it is not a game for young children."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

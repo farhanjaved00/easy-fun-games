@@ -21,6 +21,11 @@
       "slug": "skibidi-toilet-moto-bike-racing-2",
       "at": "2026-11-23"
     },
+    "48421": {
+      "status": "imported",
+      "slug": "skibidi-toilet-escape-hotel-escape-horror",
+      "at": "2026-12-14"
+    },
     "48443": {
       "status": "imported",
       "slug": "nooby-and-obby-2-player",
@@ -35,6 +40,11 @@
       "status": "imported",
       "slug": "skibidi-toilet-parkour-run-2024",
       "at": "2026-11-10"
+    },
+    "52257": {
+      "status": "imported",
+      "slug": "backrooms-skibidi-toilet-terrors-huggy-wuggy",
+      "at": "2026-12-14"
     },
     "54222": {
       "status": "imported",
@@ -1560,6 +1570,16 @@
       "status": "imported",
       "slug": "bts-sprunki-coloring-book",
       "at": "2026-12-13"
+    },
+    "https://html5.gamemonetize.co/gmn0diubd9ri1edhf530a0gtrzk7wkgx/": {
+      "status": "imported",
+      "slug": "backrooms-skibidi-toilet-terrors-huggy-wuggy",
+      "at": "2026-12-14"
+    },
+    "https://html5.gamemonetize.co/qpv8fvxine4ajfgt77hjntrrxr0whfl9/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-escape-hotel-escape-horror",
+      "at": "2026-12-14"
     }
   }
 }
