@@ -1,6 +1,11 @@
 {
   "source": "GameMonetize_Sorted_By_Traffic_Opportunity.csv",
   "games": {
+    "24071": {
+      "status": "imported",
+      "slug": "idle-zoo-tycoon-3d-animal-park-game",
+      "at": "2026-12-15"
+    },
     "46967": {
       "status": "imported",
       "slug": "skibidi-toilet-io-dop-dop-yes-yes",
@@ -150,6 +155,11 @@
       "status": "imported",
       "slug": "sprunki-backroom-terrors-skibidi-toilet",
       "at": "2026-10-28"
+    },
+    "60222": {
+      "status": "imported",
+      "slug": "squid-sprunki-game-2",
+      "at": "2026-12-15"
     },
     "60238": {
       "status": "imported",
@@ -1580,6 +1590,16 @@
       "status": "imported",
       "slug": "skibidi-toilet-escape-hotel-escape-horror",
       "at": "2026-12-14"
+    },
+    "https://html5.gamemonetize.co/1m1vf4hbo6z8zj6r2anj1wlkf675cul7/": {
+      "status": "imported",
+      "slug": "squid-sprunki-game-2",
+      "at": "2026-12-15"
+    },
+    "https://html5.gamemonetize.co/l0upy7qoc8itkioawxvm2zdc6r4gq0dj/": {
+      "status": "imported",
+      "slug": "idle-zoo-tycoon-3d-animal-park-game",
+      "at": "2026-12-15"
     }
   }
 }

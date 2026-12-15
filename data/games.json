@@ -24083,5 +24083,219 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-squid-sprunki-game-2",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/1m1vf4hbo6z8zj6r2anj1wlkf675cul7/",
+    "embedUrl": "https://html5.gamemonetize.co/1m1vf4hbo6z8zj6r2anj1wlkf675cul7/",
+    "slug": "squid-sprunki-game-2",
+    "name": "Squid Sprunki Game 2",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Action",
+      "Sprunki",
+      "Battlegrounds"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/squid-sprunki-game-2-9a40be43.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/squid-sprunki-game-2-9a40be43.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-15"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-15",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-15",
+    "publishedAt": "2026-12-15T01:29:06.587Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Survive dangerous mini-game rooms, collect money, and upgrade beds in this sprunki puzzle action game.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Squid Sprunki Game 2 free in your browser. Survive dangerous mini-game rooms, collect money, and upgrade your bed and your friend’s bed.",
+      "about": "Squid Sprunki Game 2 is a one-player puzzle action game set inside dangerous challenge rooms. You guide a sprunki character through survival mini-games where the main goal is to stay alive, earn money, and become the winner. The room is more than a waiting area. It has beds that can be improved with the money you collect, including your own bed and your friend’s bed.\nA round is built around simple mouse or tap play. You enter risky rooms, complete the squid mini-games, and grab money when you can. The tricky part is that every reward matters, but survival comes first. Money lets you work on upgrades, while each completed mini-game moves you closer to winning. The controls are easy to understand, so the challenge comes from handling the rooms and making smart use of what you earn. You can play it free in the browser with no download needed.",
+      "highlights": [
+        "One-player sprunki puzzle action gameplay",
+        "Dangerous rooms with survival mini-games",
+        "Collect money as you play",
+        "Upgrade your bed and your friend’s bed",
+        "Mouse and tap controls"
+      ],
+      "goodFor": "This game is a good fit for players who like short survival challenges with simple controls. It also suits players who enjoy collecting money and spending it on upgrades between tense moments.",
+      "howToPlay": "Use the mouse or tap to play through each dangerous room. Complete the mini-games, collect money, and spend it to upgrade your bed and your friend’s bed. Survive all the challenges to become the winner.",
+      "touchHint": "Tap to choose and play",
+      "keys": [
+        "Mouse: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Collect money whenever you have a safe chance, since upgrades need it.",
+        "Do not rush into the next danger if you can finish the current task safely.",
+        "Upgrade both your bed and your friend’s bed as you earn enough money.",
+        "Focus on surviving each mini-game first; money only helps if you make it through."
+      ],
+      "faq": [
+        {
+          "q": "Is Squid Sprunki Game 2 free to play?",
+          "a": "Yes. Squid Sprunki Game 2 plays free in your browser."
+        },
+        {
+          "q": "Can I play Squid Sprunki Game 2 on a phone or computer?",
+          "a": "Yes. You can use a mouse on a computer or tap the screen on a phone or tablet."
+        },
+        {
+          "q": "What is the goal in Squid Sprunki Game 2?",
+          "a": "Your goal is to survive dangerous rooms, finish the mini-games, collect money, and become the winner."
+        },
+        {
+          "q": "What can I upgrade in Squid Sprunki Game 2?",
+          "a": "You can use collected money to upgrade your bed and your friend’s bed in the room."
+        },
+        {
+          "q": "What are the controls for Squid Sprunki Game 2?",
+          "a": "The controls are simple: use the mouse or tap to play."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-idle-zoo-tycoon-3d-animal-park-game",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/l0upy7qoc8itkioawxvm2zdc6r4gq0dj/",
+    "embedUrl": "https://html5.gamemonetize.co/l0upy7qoc8itkioawxvm2zdc6r4gq0dj/",
+    "slug": "idle-zoo-tycoon-3d-animal-park-game",
+    "name": "Idle Zoo Tycoon 3D - Animal Park Game",
+    "mainKeyword": "tycoon",
+    "category": "idle",
+    "mature": false,
+    "tags": [
+      "Tycoon",
+      "3D",
+      "Animal",
+      "Adventure"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/idle-zoo-tycoon-3d-animal-park-game-2fa7a985.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/idle-zoo-tycoon-3d-animal-park-game-2fa7a985.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-15"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-15",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-15",
+    "publishedAt": "2026-12-15T01:30:11.810Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Restore old zoos, upgrade habitats, research animals, and grow a 3D safari park into a busy resort.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Idle Zoo Tycoon 3D - Animal Park Game free and restore old zoos, upgrade habitats, and research animals for new park levels in a bright safari park.",
+      "about": "Idle Zoo Tycoon 3D - Animal Park Game is a 3D tycoon game about rebuilding old zoos and turning them into busy animal parks. The setting is a bright safari-style resort filled with wild animals from faraway jungles. Your job is to restore habitats, keep animals safely in their enclosures, and grow the park by earning cash. As you improve the zoo, you can add creatures such as lions, elephants, and bears, then open new areas like the Arctic Park.\nA play session is about smart upgrades. Restored habitats create income, and that income can be used to improve enclosures and items in the administrative building. Research matters too, because new animals must be researched before you can build them in the next level. The tricky part is keeping visitors moving through the lines, since customers may leave if things slow down. You can play it free in your browser.",
+      "highlights": [
+        "Restore old zoos and rebuild animal habitats",
+        "Earn income from habitats and spend it on upgrades",
+        "Research new animals for the next level",
+        "Add lions, elephants, bears, and more",
+        "Unlock park expansions such as Arctic Park"
+      ],
+      "goodFor": "This game is good for players who enjoy tycoon progress, animal parks, and steady upgrade choices. It suits anyone who likes earning income, improving a place, and unlocking new things over time.",
+      "howToPlay": "Restore habitats so they generate income, then spend that income on habitat upgrades and items in the administrative building. Research new animals so they can be built in the next level, and keep visitor lines moving so customers do not leave.",
+      "touchHint": "Use your mouse to select zoo upgrades",
+      "keys": [],
+      "tips": [
+        "Restore habitats early, because they are the main source of income.",
+        "Upgrade the administrative building to grow your income faster.",
+        "Research animals before moving on so you can build them in the next level.",
+        "Watch the visitor lines and improve flow before customers leave the park."
+      ],
+      "faq": [
+        {
+          "q": "Is Idle Zoo Tycoon 3D - Animal Park Game free to play?",
+          "a": "Yes. You can play Idle Zoo Tycoon 3D - Animal Park Game free in your browser."
+        },
+        {
+          "q": "Can I play Idle Zoo Tycoon 3D - Animal Park Game on a computer?",
+          "a": "Yes. It plays in the browser on a computer. Use your mouse to choose upgrades, habitats, and research options."
+        },
+        {
+          "q": "What is the goal of Idle Zoo Tycoon 3D - Animal Park Game?",
+          "a": "The goal is to restore old zoos, earn income from habitats, upgrade the park, and unlock more animals and areas."
+        },
+        {
+          "q": "What animals can I add to the zoo?",
+          "a": "The game mentions wild animals such as lions, elephants, and bears, with more animals available through research and progress."
+        },
+        {
+          "q": "How do I unlock new animals?",
+          "a": "Research new animals first. Once researched, they can be built in the next level."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
