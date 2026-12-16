@@ -24297,5 +24297,225 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-1-double-jump",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/leq21bg4jnulanqjqs9usx3cnia6l8f9/",
+    "embedUrl": "https://html5.gamemonetize.co/leq21bg4jnulanqjqs9usx3cnia6l8f9/",
+    "slug": "obby-1-double-jump",
+    "name": "Obby +1 Double Jump",
+    "mainKeyword": "obby",
+    "category": "io",
+    "mature": false,
+    "tags": [
+      "Multiplayer",
+      "Platform",
+      "Obstacle",
+      "Arcade"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-1-double-jump-83ffbb0d.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-1-double-jump-83ffbb0d.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-16"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-16",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-16",
+    "publishedAt": "2026-12-16T02:16:11.032Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Run, jump, dash, and earn Wins across floating obby stages while racing others and unlocking trails and skins.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby +1 Double Jump free in your browser. Race others through 10+ floating obby stages, earn Wins, unlock Double Jump, trails, and skins.",
+      "about": "Obby +1 Double Jump is a fast platform obby where you cross floating platforms, race other players, and try to reach the end of each stage. The goal is simple: keep moving, make clean jumps, and finish stages to earn Wins. There are 10+ stages to clear, with obstacle layouts that test your timing and control. Wins help you unlock custom trails and skins, including Tung-Tung-Tung Sahur.\nEach run is about balance. You can push for speed to stay ahead of others, but a missed jump can slow you down fast. You walk with WASD, jump with Space, and hold the right mouse button to look around, so camera control matters on narrow platforms. Clicking or jumping gives XP, and leveling up unlocks Double Jump. Obby +1 Double Jump plays free in the browser, making it easy to start a quick run and keep improving.",
+      "highlights": [
+        "Race other players through floating obby stages",
+        "10+ stages with platform challenges",
+        "Earn Wins by reaching the end of each stage",
+        "Click or jump to gain XP and level up",
+        "Unlock Double Jump, custom trails, and skins"
+      ],
+      "goodFor": "This game is good for players who like quick platform runs, obstacle courses, and racing other players. It also fits anyone who enjoys unlocking movement upgrades and cosmetic rewards over time.",
+      "howToPlay": "Use WASD to walk, Space to jump, and hold the right mouse button to move the camera. Cross the floating platforms and reach the end of the stage to earn Wins. Click or jump to gain XP, level up, and unlock Double Jump.",
+      "touchHint": "Use WASD, Space, and right mouse to control the camera",
+      "keys": [
+        "WASD: Walk",
+        "Space: Jump",
+        "Right mouse button: Look around",
+        "Click: Gain XP"
+      ],
+      "tips": [
+        "Set your camera before a jump so you can see the next platform clearly.",
+        "Do not rush every gap on a new stage; learn the spacing before racing at full speed.",
+        "Click or keep jumping to build XP when you want to level up toward Double Jump.",
+        "Focus on finishing stages when you want Wins for trails and skins."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby +1 Double Jump free to play?",
+          "a": "Yes. Obby +1 Double Jump is free to play in your browser."
+        },
+        {
+          "q": "Can I play Obby +1 Double Jump on a phone or computer?",
+          "a": "The listed controls are for computer play: WASD, Space, right mouse button, and click. If you play on a phone, use any touch controls shown by your browser version."
+        },
+        {
+          "q": "How do you earn Wins in Obby +1 Double Jump?",
+          "a": "Navigate the floating platforms and reach the end of a stage. Finishing a stage earns Wins."
+        },
+        {
+          "q": "How do you unlock Double Jump?",
+          "a": "Click or jump to gain XP. Leveling up unlocks Double Jump."
+        },
+        {
+          "q": "How many stages are in Obby +1 Double Jump?",
+          "a": "The game has 10+ stages. Each one is an obby platform challenge where you try to reach the end."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-30-color-rush",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/dcdoe6b5ajfv2f1r1cefnv6paq6ole25/",
+    "embedUrl": "https://html5.gamemonetize.co/dcdoe6b5ajfv2f1r1cefnv6paq6ole25/",
+    "slug": "obby-30-color-rush",
+    "name": "Obby 30: Color Rush",
+    "mainKeyword": "obby",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "3D",
+      "Arcade",
+      "Avoid",
+      "Jumping"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-30-color-rush-3e88e617.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-30-color-rush-3e88e617.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-16"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-16",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-16",
+    "publishedAt": "2026-12-16T02:17:26.682Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Run, jump, and dodge through 30 colorful 3D obby levels while collecting stars and racing the clock.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby 30: Color Rush free in your browser. Run through 30 colorful 3D obby levels, collect stars, and race against time with precise jumps.",
+      "about": "Obby 30: Color Rush is a 3D arcade platformer about careful movement, clean jumps, and fast reactions. You start in easier green zones and work toward tougher red trials, with 30 levels built around platforms, traps, speed, and reflex puzzles. The goal is simple: reach the end of each course, improve your time, and collect the in-game stars if you want a fuller challenge.\nEach level asks you to read the path, line up your camera, then move and jump with precision. Some sections test patience, while others push you to keep a quick pace without rushing into a mistake. The star system gives you more to do after a basic finish, and the timed runs make clean routes feel rewarding. It is easy to understand, but later red trials can demand steady hands and sharp timing. Obby 30: Color Rush plays free in the browser, so you can start a level and try again right away.",
+      "highlights": [
+        "30 3D obby levels from green zones to red trials",
+        "Stars to collect for an extra challenge",
+        "Timed runs for players who want faster clears",
+        "Platforming built around traps, speed, and reflex puzzles"
+      ],
+      "goodFor": "Good for players who enjoy 3D obstacle courses, precise jumps, and short retry-friendly challenges. It also fits anyone who likes collecting stars after reaching the finish.",
+      "howToPlay": "Move through each level, avoid the traps, and jump across platforms until you reach the end. Collect stars when you can, then replay levels to improve your time and take cleaner routes.",
+      "touchHint": "Use WASD, mouse camera, and Spacebar",
+      "keys": [
+        "WASD: Move",
+        "Hold right mouse button + move mouse: Control camera",
+        "Spacebar: Jump"
+      ],
+      "tips": [
+        "Set the camera before important jumps so you can see the landing spot clearly.",
+        "Use the green zones to learn your jump timing before the harder red trials.",
+        "If a star is placed on a risky path, finish the route once, then come back for it.",
+        "For timed runs, choose clean landings over rushed jumps that force you to recover."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby 30: Color Rush free to play?",
+          "a": "Yes. Obby 30: Color Rush is free to play in your browser on EasyGameFun."
+        },
+        {
+          "q": "How many levels are in Obby 30: Color Rush?",
+          "a": "There are 30 levels. They start with easier green zones and build toward tougher red trials."
+        },
+        {
+          "q": "Can I play Obby 30: Color Rush on a computer?",
+          "a": "Yes. The listed controls are for computer: use WASD to move, hold the right mouse button to move the camera, and press Spacebar to jump."
+        },
+        {
+          "q": "What is the goal in Obby 30: Color Rush?",
+          "a": "Reach the end of each 3D obstacle course. You can also collect in-game stars and race against time for a harder challenge."
+        },
+        {
+          "q": "What makes the later levels harder?",
+          "a": "The later red trials focus more on patience, precision, speed, and reflex puzzles. Clean camera control and careful jump timing matter more as you progress."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

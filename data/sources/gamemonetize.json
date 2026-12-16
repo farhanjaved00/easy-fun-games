@@ -756,6 +756,11 @@
       "slug": "brainrot-castle-siege",
       "at": "2026-11-13"
     },
+    "81366": {
+      "status": "imported",
+      "slug": "obby-30-color-rush",
+      "at": "2026-12-16"
+    },
     "81940": {
       "status": "imported",
       "slug": "brainrot-box-champion",
@@ -770,6 +775,11 @@
       "status": "imported",
       "slug": "obby-climb-and-jump-tower",
       "at": "2026-12-09"
+    },
+    "84929": {
+      "status": "imported",
+      "slug": "obby-1-double-jump",
+      "at": "2026-12-16"
     },
     "86069": {
       "status": "imported",
@@ -1600,6 +1610,16 @@
       "status": "imported",
       "slug": "idle-zoo-tycoon-3d-animal-park-game",
       "at": "2026-12-15"
+    },
+    "https://html5.gamemonetize.co/leq21bg4jnulanqjqs9usx3cnia6l8f9/": {
+      "status": "imported",
+      "slug": "obby-1-double-jump",
+      "at": "2026-12-16"
+    },
+    "https://html5.gamemonetize.co/dcdoe6b5ajfv2f1r1cefnv6paq6ole25/": {
+      "status": "imported",
+      "slug": "obby-30-color-rush",
+      "at": "2026-12-16"
     }
   }
 }
