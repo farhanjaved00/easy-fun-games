@@ -126,6 +126,11 @@
       "slug": "sprunki-escape-3d",
       "at": "2026-12-08"
     },
+    "60019": {
+      "status": "imported",
+      "slug": "sprunki-memory-card-match",
+      "at": "2026-12-17"
+    },
     "60069": {
       "status": "imported",
       "slug": "sprunki-escape-incredibox-2025",
@@ -410,6 +415,11 @@
       "status": "imported",
       "slug": "tung-tung-sahur-big-stick",
       "at": "2026-11-08"
+    },
+    "66069": {
+      "status": "imported",
+      "slug": "sprunki-policeman-for-kids",
+      "at": "2026-12-17"
     },
     "66080": {
       "status": "imported",
@@ -1620,6 +1630,16 @@
       "status": "imported",
       "slug": "obby-30-color-rush",
       "at": "2026-12-16"
+    },
+    "https://html5.gamemonetize.co/21rjkb6uu8e7mczvgtmeinc8ilep87ns/": {
+      "status": "imported",
+      "slug": "sprunki-policeman-for-kids",
+      "at": "2026-12-17"
+    },
+    "https://html5.gamemonetize.co/ymgg28zbc635e5dgw11yv7huzy6p7t6p/": {
+      "status": "imported",
+      "slug": "sprunki-memory-card-match",
+      "at": "2026-12-17"
     }
   }
 }

@@ -24517,5 +24517,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-sprunki-policeman-for-kids",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/21rjkb6uu8e7mczvgtmeinc8ilep87ns/",
+    "embedUrl": "https://html5.gamemonetize.co/21rjkb6uu8e7mczvgtmeinc8ilep87ns/",
+    "slug": "sprunki-policeman-for-kids",
+    "name": "Sprunki Policeman For Kids",
+    "mainKeyword": "sprunki",
+    "category": "kids",
+    "mature": false,
+    "tags": [
+      "Kids",
+      "Police",
+      "Sprunki",
+      "Hypercasual"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-policeman-for-kids-e3162c0c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-policeman-for-kids-e3162c0c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-17"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-17",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-17",
+    "publishedAt": "2026-12-17T03:21:32.256Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Control police officer Sprunki through kid-friendly tasks, like checking airport luggage for dangerous items.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Policeman For Kids free in your browser. Control police officer Sprunki and check airport luggage for dangerous items in kid-friendly levels.",
+      "about": "Sprunki Policeman For Kids is a casual, kid-friendly game collection built around Sprunki in a police officer role. Your job is to guide the police officer Sprunki through a different task in each level. One scene places Sprunki at an airport as a security guard, where passengers’ luggage must be checked so dangerous items do not get through. The theme is simple, clear, and focused on light police duties rather than mature content.\nEach round gives you a small task to complete with a mouse click or a tap. The challenge comes from paying attention to what the scene asks you to do, then choosing the right action at the right time. In the airport luggage check, that means looking for dangerous items instead of letting every bag pass. It is easy to start, but each level can ask for a new kind of task, so you need to stay alert. You can play it free in the browser.",
+      "highlights": [
+        "Police officer Sprunki theme",
+        "Different task in each level",
+        "Airport security scene with luggage checks",
+        "Simple mouse click or tap controls"
+      ],
+      "goodFor": "This game is good for players who want simple, kid-friendly tasks with a police theme. It suits anyone who likes quick browser rounds that are easy to control.",
+      "howToPlay": "Click or tap to control police officer Sprunki and complete the task shown in the level. In the airport scene, check passenger luggage and stop dangerous items from getting through. Pay attention because each level can ask you to do something different.",
+      "touchHint": "Tap the screen to play",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "In the airport scene, check each piece of luggage before letting it pass.",
+        "Look for dangerous items instead of clearing bags too quickly.",
+        "Treat each level as a new task, since the goal can change from scene to scene.",
+        "Use single, careful clicks or taps so you choose the action you mean."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Policeman For Kids free to play?",
+          "a": "Yes. You can play Sprunki Policeman For Kids free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Sprunki Policeman For Kids on a phone or computer?",
+          "a": "Yes. On a computer, use a mouse click. On a touch screen, tap to play."
+        },
+        {
+          "q": "What do you do in Sprunki Policeman For Kids?",
+          "a": "You control police officer Sprunki and complete different tasks in each level. One task has you work as an airport security guard checking passenger luggage."
+        },
+        {
+          "q": "What are the controls for Sprunki Policeman For Kids?",
+          "a": "The controls are simple: click with the mouse or tap the screen to play."
+        },
+        {
+          "q": "Does Sprunki Policeman For Kids have levels?",
+          "a": "Yes. The game uses levels with different tasks for Sprunki to complete."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-memory-card-match",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/ymgg28zbc635e5dgw11yv7huzy6p7t6p/",
+    "embedUrl": "https://html5.gamemonetize.co/ymgg28zbc635e5dgw11yv7huzy6p7t6p/",
+    "slug": "sprunki-memory-card-match",
+    "name": "Sprunki Memory Card Match",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Brain",
+      "Card",
+      "Memory"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-memory-card-match-9ac0c134.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-memory-card-match-9ac0c134.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-17"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-17",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-17",
+    "publishedAt": "2026-12-17T03:22:38.790Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 59,
+    "description": "Flip cards to find matching Sprunki characters, scenes, and surprises in a simple memory puzzle.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Memory Card Match free in your browser and flip cards to match Sprunki characters, scenes, and surprises with a click or tap today.",
+      "about": "Sprunki Memory Card Match is a simple card-flipping puzzle built around memory and matching. Your goal is to reveal hidden cards and find pairs that belong together. The cards show Sprunki characters, scenes, and small surprises, so each turn gives you a new clue to remember. It is easy to understand, but it asks you to stay focused as more cards are flipped and hidden again. Each correct pair helps you feel closer to clearing the board.\nA round is all about careful choices. Click or tap a card to turn it over, then pick another card and try to make a match. If the cards do not match, remember where each one was so you can use that information later. The fun comes from spotting patterns, testing your memory, and improving with each flip. You can play by yourself or compare memory skills with friends. Sprunki Memory Card Match plays free in the browser, with no special controls to learn.",
+      "highlights": [
+        "Match hidden Sprunki cards by memory",
+        "Cards show characters, scenes, and surprises",
+        "Simple mouse click or tap controls",
+        "Good brain puzzle for kids and adults",
+        "Play alone or compare memory with friends"
+      ],
+      "goodFor": "This game is good for players who enjoy calm puzzle games and memory challenges. It is also a nice pick if you want quick, easy-to-learn rounds with simple card matching.",
+      "howToPlay": "Click or tap a card to flip it and see what is hidden. Flip a second card and try to find its match. Keep remembering card positions until you match the Sprunki characters, scenes, and surprises.",
+      "touchHint": "Tap a card to flip it",
+      "keys": [
+        "Mouse click: Flip a card",
+        "Tap: Flip a card"
+      ],
+      "tips": [
+        "Look at each revealed card for a moment before choosing the next one.",
+        "Try to remember both the picture and the card position after a miss.",
+        "When you find one half of a pair, return to it as soon as you spot the match.",
+        "Clear the cards you know first so fewer unknown cards remain."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Memory Card Match free to play?",
+          "a": "Yes. Sprunki Memory Card Match is free to play in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Memory Card Match on a phone or computer?",
+          "a": "Yes. Use a mouse click on a computer or tap the cards on a phone or tablet."
+        },
+        {
+          "q": "What is the goal of Sprunki Memory Card Match?",
+          "a": "The goal is to flip hidden cards and find matching pairs. The cards include Sprunki characters, scenes, and surprises."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "Click or tap a card to flip it. Then choose another card and try to make a match."
+        },
+        {
+          "q": "Can I play Sprunki Memory Card Match with friends?",
+          "a": "You can challenge yourself or compare with friends to see who has the sharper memory. The core play is still simple card matching."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
