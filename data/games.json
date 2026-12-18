@@ -24734,5 +24734,220 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-skibidi-toilet-match-up-2",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/2k8gxec90xjwkd2o2d9mpchaxu57kutr/",
+    "embedUrl": "https://html5.gamemonetize.co/2k8gxec90xjwkd2o2d9mpchaxu57kutr/",
+    "slug": "skibidi-toilet-match-up-2",
+    "name": "Skibidi Toilet Match Up 2",
+    "mainKeyword": "skibidi",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Matching",
+      "Memory",
+      "Skibidi"
+    ],
+    "developer": "",
+    "orientation": "portrait",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-match-up-2-244af897.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-match-up-2-244af897.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-18"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-18",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-18",
+    "publishedAt": "2026-12-18T03:22:04.487Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Flip Skibidi-themed cards, remember each picture, and match identical pairs until the board is clear.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet Match Up 2 free in your browser. Flip Skibidi cards, match identical pairs, clear the board, and try many levels as you play.",
+      "about": "Skibidi Toilet Match Up 2 is a memory puzzle game about matching hidden cards with Skibidi-themed pictures. Your goal is to look closely, remember what you uncover, and find two identical cards to remove them from the board. Each cleared board leads into more challenging levels, so the game rewards focus, recall, and careful picks instead of fast reactions. The rules are simple, but every new card you reveal gives you more details to hold in your mind.\nA round starts with a set of face-down cards. Tap or click one card, then choose a second card and check if the pictures match. Correct pairs disappear, while wrong picks still help because they reveal card positions you can use on later turns. The fun comes from building a mental map as the board changes and the levels ask more from your memory. Keep playing until the full board is clear, then move on and try the next challenge. You can play it free in the browser with touch or mouse controls.",
+      "highlights": [
+        "Memory card matching with Skibidi-themed pictures",
+        "Tap or click two cards to test a pair",
+        "Matched identical cards are removed from the board",
+        "Many challenging levels to clear"
+      ],
+      "goodFor": "Great for players who like calm memory puzzles and simple matching rules. It is easy to start, but later boards can test how well you remember card positions.",
+      "howToPlay": "Tap or click a card to flip it, then choose a second card. If the two cards are identical, they are cleared from the board. Keep matching pairs until every card is gone to finish the level.",
+      "touchHint": "Tap two cards to flip and match them",
+      "keys": [
+        "Tap or click: Flip two identical cards"
+      ],
+      "tips": [
+        "Pause for a moment after every flip so you can remember the picture and its place.",
+        "When two cards do not match, use that mistake to learn both positions for later.",
+        "Match a pair as soon as you are sure where both identical cards are.",
+        "Try to clear known pairs first so the board has fewer cards to track."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet Match Up 2 free to play?",
+          "a": "Yes. You can play Skibidi Toilet Match Up 2 free in your browser."
+        },
+        {
+          "q": "Can I play Skibidi Toilet Match Up 2 on a phone or computer?",
+          "a": "Yes. Tap cards on a phone or tablet, or click cards with a mouse on a computer."
+        },
+        {
+          "q": "What is the goal in Skibidi Toilet Match Up 2?",
+          "a": "The goal is to find identical card pairs and clear every card from the board."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "Tap or click one card, then tap or click a second card. If the two cards match, they are removed."
+        },
+        {
+          "q": "Does Skibidi Toilet Match Up 2 have levels?",
+          "a": "Yes. The game includes many challenging levels where you keep clearing boards by matching pairs."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-stickman-hero-skibidi-tower-defense",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/2684x8cvwav4br4ro0g9la54rqdsgt7b/",
+    "embedUrl": "https://html5.gamemonetize.co/2684x8cvwav4br4ro0g9la54rqdsgt7b/",
+    "slug": "stickman-hero-skibidi-tower-defense",
+    "name": "Stickman Hero Skibidi Tower Defense",
+    "mainKeyword": "skibidi",
+    "category": "strategy",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Defense",
+      "Army",
+      "Fight"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/stickman-hero-skibidi-tower-defense-8fc4f861.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/stickman-hero-skibidi-tower-defense-8fc4f861.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-18"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-18",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-18",
+    "publishedAt": "2026-12-18T03:23:09.584Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Build towers, guide your stickman hero, and stop waves of Skibidi invaders in a defense puzzle.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Stickman Hero Skibidi Tower Defense free in your browser. Build towers, move your hero, and stop waves of Skibidi invaders with smart clicks.",
+      "about": "Stickman Hero Skibidi Tower Defense is a casual defense puzzle where a stickman hero stands against waves of Skibidi invaders. Your goal is to stop the Skibidi army before it breaks through. To do that, you build powerful towers, guide the hero, and use each move to make your defense stronger. The focus is on smart choices, careful timing, and knowing when to prepare for harder enemies.\nA round is about reading the next threat and choosing the right action with a click or tap. Towers help hold the line, while the hero can be moved wisely to boost his power. You can also grow his numbers so he can take on stronger enemies. The tricky part is planning ahead instead of waiting until the wave is already too close. You can play it free in your browser on a computer or touch screen.",
+      "highlights": [
+        "Tower defense puzzle with Skibidi enemy waves",
+        "Build powerful towers to stop the army",
+        "Move the stickman hero to increase his power",
+        "Grow your numbers to fight stronger enemies"
+      ],
+      "goodFor": "Great for players who like defense games with simple controls and strategic choices. It fits short sessions because every click or tap helps shape your next stand.",
+      "howToPlay": "Click or tap to build towers, move the stickman hero, and make choices during each wave. Use towers to stop the Skibidi army while moving the hero wisely to increase his power. Grow your numbers so you can attack stronger enemies and survive later waves.",
+      "touchHint": "Tap to play and make choices",
+      "keys": [
+        "Mouse: Click to play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Build towers early so your defense is ready before the next wave reaches you.",
+        "Move the hero when it helps his power, especially before stronger enemies arrive.",
+        "Grow your numbers before tough fights so the hero can hit harder as the battle builds.",
+        "Use each action for a clear job: towers for defense, movement for power, and numbers for strength."
+      ],
+      "faq": [
+        {
+          "q": "Is Stickman Hero Skibidi Tower Defense free to play?",
+          "a": "Yes. You can play Stickman Hero Skibidi Tower Defense for free in your browser."
+        },
+        {
+          "q": "Can I play Stickman Hero Skibidi Tower Defense on a phone or computer?",
+          "a": "Yes. The controls are mouse click or tap, so it works with a computer mouse or a touch screen."
+        },
+        {
+          "q": "What is the goal of Stickman Hero Skibidi Tower Defense?",
+          "a": "Your goal is to stop waves of Skibidi invaders. Build towers, move the stickman hero, and grow his numbers to fight stronger enemies."
+        },
+        {
+          "q": "How do I control the game?",
+          "a": "Use a mouse click or tap to play. Those actions are used to make your tower defense choices."
+        },
+        {
+          "q": "What makes the game tricky?",
+          "a": "Later enemies are stronger, so you need to plan before they arrive. Smart tower building, hero movement, and number growth all matter."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

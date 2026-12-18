@@ -26,6 +26,11 @@
       "slug": "skibidi-toilet-moto-bike-racing-2",
       "at": "2026-11-23"
     },
+    "48419": {
+      "status": "imported",
+      "slug": "skibidi-toilet-match-up-2",
+      "at": "2026-12-18"
+    },
     "48421": {
       "status": "imported",
       "slug": "skibidi-toilet-escape-hotel-escape-horror",
@@ -380,6 +385,11 @@
       "status": "imported",
       "slug": "italian-brainrot-jigsaw",
       "at": "2026-10-31"
+    },
+    "65639": {
+      "status": "imported",
+      "slug": "stickman-hero-skibidi-tower-defense",
+      "at": "2026-12-18"
     },
     "65846": {
       "status": "imported",
@@ -1640,6 +1650,16 @@
       "status": "imported",
       "slug": "sprunki-memory-card-match",
       "at": "2026-12-17"
+    },
+    "https://html5.gamemonetize.co/2k8gxec90xjwkd2o2d9mpchaxu57kutr/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-match-up-2",
+      "at": "2026-12-18"
+    },
+    "https://html5.gamemonetize.co/2684x8cvwav4br4ro0g9la54rqdsgt7b/": {
+      "status": "imported",
+      "slug": "stickman-hero-skibidi-tower-defense",
+      "at": "2026-12-18"
     }
   }
 }
