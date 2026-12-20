@@ -24949,5 +24949,224 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-tung-tung-super-sahur",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/9qhkcbj9l8glrzox8fjdyqnnifybia7m/",
+    "embedUrl": "https://html5.gamemonetize.co/9qhkcbj9l8glrzox8fjdyqnnifybia7m/",
+    "slug": "tung-tung-super-sahur",
+    "name": "Tung Tung Super Sahur",
+    "mainKeyword": "tung tung",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Adventure",
+      "Action",
+      "Arcade",
+      "Platform"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/tung-tung-super-sahur-07d4e44a.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/tung-tung-super-sahur-07d4e44a.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-20"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-20",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-20",
+    "publishedAt": "2026-12-20T03:21:49.602Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Guide a little hero through fantasy platform levels, collecting coins and rescuing the princess.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Tung Tung Super Sahur free in your browser. Collect coins, use power-ups, defeat enemies, and reach castles to rescue the princess in a fantasy world.",
+      "about": "Tung Tung Super Sahur is a platform adventure game set in a fantasy world. You play as a little hero on a mission to rescue the princess. The journey runs through many levels, with coins to pick up, enemies to defeat, power-ups to use, and obstacles that get in your way. Each stage pushes you toward a castle, so the adventure always has a clear target: survive the path and keep the rescue moving.\nA round is about safe movement and timing. You choose when to go after coins, when to deal with an enemy, and when a power-up can help you pass a harder section. The tricky part is balancing rewards with progress, because reaching the castle matters more than grabbing every coin. The controls are keyboard based, which keeps the focus on clean platform movement. Tung Tung Super Sahur plays free in the browser, so you can start a run from the game page.",
+      "highlights": [
+        "Fantasy platform adventure with a rescue mission",
+        "Collect coins while traveling through many levels",
+        "Use power-ups to help clear tough spots",
+        "Defeat enemies and overcome obstacles",
+        "Reach castles as you progress"
+      ],
+      "goodFor": "This game is good for players who enjoy classic platform adventures with coins, enemies, and clear goals. It fits quick play sessions but also gives you a longer rescue mission to work through.",
+      "howToPlay": "Guide the hero through each level and keep moving toward the castle. Collect coins when you can, use power-ups to handle danger, and defeat enemies that stand in your way. Clear levels by reaching the castle and continuing the rescue mission.",
+      "touchHint": "Use a keyboard to control the hero",
+      "keys": [
+        "Keyboard: Control the hero"
+      ],
+      "tips": [
+        "Watch enemy movement before you rush forward so you do not run into danger.",
+        "Collect coins when the path is safe, but do not risk a run for every coin.",
+        "Use power-ups when enemies or obstacles are blocking your progress.",
+        "Keep your focus on reaching the castle; coins are helpful, but the exit is the goal."
+      ],
+      "faq": [
+        {
+          "q": "Is Tung Tung Super Sahur free to play?",
+          "a": "Yes. Tung Tung Super Sahur plays free in your browser."
+        },
+        {
+          "q": "Can I play Tung Tung Super Sahur on a phone or computer?",
+          "a": "The game is browser-based and uses keyboard controls, so it is best played on a computer with a keyboard."
+        },
+        {
+          "q": "What is the goal in Tung Tung Super Sahur?",
+          "a": "Your goal is to help the little hero rescue the princess. To do that, travel through levels, defeat enemies, and reach each castle."
+        },
+        {
+          "q": "What do you collect in Tung Tung Super Sahur?",
+          "a": "You collect coins during the levels. You can also use power-ups to help you get through harder parts."
+        },
+        {
+          "q": "What kind of game is Tung Tung Super Sahur?",
+          "a": "It is a platform adventure game with arcade action. You move through fantasy levels, avoid obstacles, fight enemies, and work toward a rescue."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-skibidi-toilet-vs-cameraman-sniper",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/z92hff1p2awvhpj88z86fox8arex1a95/",
+    "embedUrl": "https://html5.gamemonetize.co/z92hff1p2awvhpj88z86fox8arex1a95/",
+    "slug": "skibidi-toilet-vs-cameraman-sniper",
+    "name": "Skibidi Toilet vs Cameraman Sniper",
+    "mainKeyword": "skibidi",
+    "category": "shooter",
+    "mature": false,
+    "tags": [
+      "Shooting",
+      "Sniper",
+      "Battle",
+      "Enemy"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-vs-cameraman-sniper-385a0658.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-vs-cameraman-sniper-385a0658.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-20"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-20",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-20",
+    "publishedAt": "2026-12-20T03:22:51.208Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Watch the red light round, spot the moving cameraman, and take the correct sniper shot for points.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet vs Cameraman Sniper free in your browser. Spot the cameraman moving on red light and fire the correct sniper shot for points.",
+      "about": "Skibidi Toilet vs Cameraman Sniper is a 3D browser shooting game set inside a red light, green light challenge. Camera men are trying to survive while a toilet man calls the rules. Your job is not to run with them. You watch from a sniper view and look for the cameraman who moves when the red light is active. Pick the right target and shoot to earn extra points.\nEach round is about careful spotting and clean aim. You need to notice movement, zoom in, and avoid hitting the wrong player. The fun comes from the mix of quick reactions and patience, because a rushed shot can miss the target you meant to hit. The goal is to build the highest score you can and compare it with friends. It plays free in the browser, with mouse aiming, zoom, and shooting controls.",
+      "highlights": [
+        "3D sniper shooting with a red light, green light rule",
+        "Find the cameraman who moves at the wrong time",
+        "Correct shots give additional points",
+        "Mouse aiming with zoom and fire controls",
+        "Score-chasing play you can compare with friends"
+      ],
+      "goodFor": "Good for players who like sniper aiming, spotting mistakes, and short score runs. It fits anyone who enjoys action games that reward patience as much as speed.",
+      "howToPlay": "Watch the camera men during the red light, green light game. When a cameraman moves on red light, aim your sniper at the correct player, zoom if needed, and fire to earn points. Keep choosing the right target to push your score higher.",
+      "touchHint": "Use mouse to aim, zoom, and fire",
+      "keys": [
+        "L: Lock or unlock the mouse",
+        "Mouse: Move the sniper aim",
+        "Right click: Zoom",
+        "Left click: Fire",
+        "Mouse wheel: Zoom in or out"
+      ],
+      "tips": [
+        "Do not shoot as soon as the scene changes; first confirm who is moving on red light.",
+        "Use zoom before firing when several camera men are close together.",
+        "Keep your aim steady on the suspected mover, then fire only when you are sure.",
+        "Use the mouse wheel to adjust zoom so the target is clear but still easy to track."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet vs Cameraman Sniper free to play?",
+          "a": "Yes. You can play Skibidi Toilet vs Cameraman Sniper free in your browser."
+        },
+        {
+          "q": "Can I play Skibidi Toilet vs Cameraman Sniper on a phone or computer?",
+          "a": "The game runs in the browser, and the listed controls use a mouse plus the L key. A computer is the clearest way to play because aiming, zooming, and firing are mouse-based."
+        },
+        {
+          "q": "What is the goal of Skibidi Toilet vs Cameraman Sniper?",
+          "a": "Your goal is to watch the red light, green light round and shoot the cameraman who moves during red light. Correct shots earn additional points."
+        },
+        {
+          "q": "What are the controls for Skibidi Toilet vs Cameraman Sniper?",
+          "a": "Move the sniper aim with the mouse. Use right click to zoom, left click to fire, the mouse wheel to zoom in or out, and L to lock or unlock the mouse."
+        },
+        {
+          "q": "How do I get a higher score?",
+          "a": "Focus on identifying the right moving cameraman before you shoot. Correct hits give extra points, so careful target choice matters more than firing quickly."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

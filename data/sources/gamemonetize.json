@@ -56,6 +56,11 @@
       "slug": "backrooms-skibidi-toilet-terrors-huggy-wuggy",
       "at": "2026-12-14"
     },
+    "52261": {
+      "status": "imported",
+      "slug": "skibidi-toilet-vs-cameraman-sniper",
+      "at": "2026-12-20"
+    },
     "54222": {
       "status": "imported",
       "slug": "chain-cube-2048-3d-merge-game",
@@ -380,6 +385,11 @@
       "status": "imported",
       "slug": "tung-tung-sahur-coloring-book",
       "at": "2026-10-29"
+    },
+    "65421": {
+      "status": "imported",
+      "slug": "tung-tung-super-sahur",
+      "at": "2026-12-20"
     },
     "65432": {
       "status": "imported",
@@ -1660,6 +1670,16 @@
       "status": "imported",
       "slug": "stickman-hero-skibidi-tower-defense",
       "at": "2026-12-18"
+    },
+    "https://html5.gamemonetize.co/9qhkcbj9l8glrzox8fjdyqnnifybia7m/": {
+      "status": "imported",
+      "slug": "tung-tung-super-sahur",
+      "at": "2026-12-20"
+    },
+    "https://html5.gamemonetize.co/z92hff1p2awvhpj88z86fox8arex1a95/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-vs-cameraman-sniper",
+      "at": "2026-12-20"
     }
   }
 }
