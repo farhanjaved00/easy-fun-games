@@ -25168,5 +25168,226 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-skibidi-toilet-fps-shooting-survival",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/eoeo4gswxn1whp6mkold64qn6dunff5w/",
+    "embedUrl": "https://html5.gamemonetize.co/eoeo4gswxn1whp6mkold64qn6dunff5w/",
+    "slug": "skibidi-toilet-fps-shooting-survival",
+    "name": "Skibidi Toilet FPS Shooting Survival",
+    "mainKeyword": "skibidi",
+    "category": "shooter",
+    "mature": false,
+    "tags": [
+      "Shooting",
+      "Shooter",
+      "Skibidi",
+      "WebGL"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-fps-shooting-survival-42212f5c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-fps-shooting-survival-42212f5c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-21"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-21",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-21",
+    "publishedAt": "2026-12-21T03:21:52.358Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Fight through a strange toilet battleground, aim carefully, and survive waves of enemies in first-person view.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet FPS Shooting Survival free in your browser, walk with WASD, aim with the mouse, and survive a strange toilet battleground.",
+      "about": "Skibidi Toilet FPS Shooting Survival is a first-person shooting game with a strange and funny setup. You are dropped into a world where toilets are part of the battlefield, and your job is to stay alive while fighting enemies. The game uses a skibidi theme and turns a simple arena fight into something odd, loud, and unexpected. It focuses on fast movement, steady aiming, and survival under pressure.\nEach round is about moving, aiming, and reacting before enemies overwhelm you. Use WASD to walk around the battleground, aim with the mouse, shoot with the left mouse button, and aim more carefully with the right mouse button. The tricky part is keeping control while the action stays fast, because standing still makes it easier to get caught. The fun comes from the unusual setting, the direct shooting controls, and the constant need to survive. You can play it free in the browser with no extra setup needed.",
+      "highlights": [
+        "First-person shooting with mouse aim",
+        "Strange toilet-themed battleground",
+        "Survival action against enemies",
+        "WASD movement and mouse controls",
+        "Runs in the browser with WebGL"
+      ],
+      "goodFor": "This game is good for players who like quick first-person shooting and survival pressure. It also fits players who enjoy a weird, funny setting with simple controls.",
+      "howToPlay": "Move around the arena with WASD and keep enemies in view. Aim with the mouse, shoot with the left mouse button, and use the right mouse button when you need steadier aim. Stay alive by moving often and taking shots before enemies close in.",
+      "touchHint": "Use WASD and mouse on a computer",
+      "keys": [
+        "WASD: Walk",
+        "Left Mouse Button: Shoot",
+        "Right Mouse Button: Aim",
+        "Mouse: Look and aim"
+      ],
+      "tips": [
+        "Keep moving while you shoot so enemies have a harder time surrounding you.",
+        "Use right mouse aim when you need a more careful shot instead of firing too fast.",
+        "Turn with the mouse often so enemies do not catch you from the side or behind.",
+        "Do not stand in one place on the toilet battleground; reposition after each fight."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet FPS Shooting Survival free to play?",
+          "a": "Yes. You can play Skibidi Toilet FPS Shooting Survival free in your browser."
+        },
+        {
+          "q": "Can I play Skibidi Toilet FPS Shooting Survival on a phone or computer?",
+          "a": "The listed controls are WASD and mouse, so a computer is the clearest way to play. It runs in the browser using WebGL."
+        },
+        {
+          "q": "What is the goal of Skibidi Toilet FPS Shooting Survival?",
+          "a": "Your goal is to survive while fighting enemies in a strange toilet-themed battleground. Move, aim, shoot, and avoid getting overwhelmed."
+        },
+        {
+          "q": "What are the controls for Skibidi Toilet FPS Shooting Survival?",
+          "a": "Use WASD to walk, move the mouse to aim, left click to shoot, and right click to aim more carefully."
+        },
+        {
+          "q": "Is Skibidi Toilet FPS Shooting Survival scary or mature?",
+          "a": "No mature content is listed for this game. It is a shooting survival game with a quirky skibidi toilet theme."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-huggy-wuggy-fight-skibidi-toilet",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/prkhv6agzimcsupflnloixm4a7sr8jnh/",
+    "embedUrl": "https://html5.gamemonetize.co/prkhv6agzimcsupflnloixm4a7sr8jnh/",
+    "slug": "huggy-wuggy-fight-skibidi-toilet",
+    "name": "Huggy Wuggy Fight Skibidi Toilet",
+    "mainKeyword": "skibidi",
+    "category": "action",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Fighting",
+      "3D",
+      "Skibidi"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/huggy-wuggy-fight-skibidi-toilet-ecf27629.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/huggy-wuggy-fight-skibidi-toilet-ecf27629.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-21"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-21",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-21",
+    "publishedAt": "2026-12-21T03:23:10.120Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Move through a 3D play area, grab rifles placed by cameramen, and avoid the skibidi toilets.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Huggy Wuggy Fight Skibidi Toilet free in your browser. Move in 3D, collect rifles placed by cameramen, and avoid skibidi toilets as you go.",
+      "about": "Huggy Wuggy Fight Skibidi Toilet is a 3D arcade action game built around a simple chase-and-collect goal. You move through a 3D play area as Huggy Wuggy while skibidi toilets create danger around you. Cameramen have placed rifles around the map, and your job is to grab them while staying out of reach. The game uses a fighting theme, but the key task is clear: keep moving, watch your camera angle, and avoid being caught.\nA round is about scanning the area, steering toward the next rifle, and changing course when a skibidi toilet gets too close. WASD controls movement, the mouse turns the camera, and Space makes you jump, so you need to move and look at the same time. The challenge comes from finding safe routes instead of running straight into danger. You can play it free in the browser, and it is quick to start and retry.",
+      "highlights": [
+        "3D arcade action with a fighting theme",
+        "Collect rifles placed around the map by cameramen",
+        "Avoid skibidi toilets while you move",
+        "WASD movement with mouse camera control",
+        "Space key jump for quick movement"
+      ],
+      "goodFor": "This game is good for players who like fast 3D action with simple goals. It also fits anyone who enjoys collecting items while avoiding a constant threat.",
+      "howToPlay": "Move around the 3D area and look for the rifles placed by cameramen. Grab the rifles while keeping distance from skibidi toilets, using the camera to choose safe routes. Stay alive and collect the rifles to complete the goal.",
+      "touchHint": "Use WASD, mouse, and Space on a keyboard",
+      "keys": [
+        "WASD: Move",
+        "Mouse: Move camera",
+        "Space: Jump"
+      ],
+      "tips": [
+        "Keep turning the camera so you can spot skibidi toilets before they get close.",
+        "Go for the nearest rifle first to avoid crossing too much dangerous ground.",
+        "If a skibidi toilet blocks your path, turn away and take a wider route instead of forcing it.",
+        "Search the area in sections so you do not run past rifles without noticing them."
+      ],
+      "faq": [
+        {
+          "q": "Is Huggy Wuggy Fight Skibidi Toilet free to play?",
+          "a": "Yes. You can play Huggy Wuggy Fight Skibidi Toilet free in your browser."
+        },
+        {
+          "q": "Can I play Huggy Wuggy Fight Skibidi Toilet on a phone or computer?",
+          "a": "The listed controls are for a computer: WASD, mouse, and Space. A keyboard and mouse are the best fit for the controls provided."
+        },
+        {
+          "q": "What is the goal in Huggy Wuggy Fight Skibidi Toilet?",
+          "a": "Your goal is to collect the rifles placed by cameramen while avoiding skibidi toilets in the 3D area."
+        },
+        {
+          "q": "What are the controls?",
+          "a": "Use WASD to move, move the mouse to control the camera, and press Space to jump."
+        },
+        {
+          "q": "Is Huggy Wuggy Fight Skibidi Toilet a fighting game?",
+          "a": "It has a fighting theme and 3D action. The main play is about moving, collecting rifles, and avoiding skibidi toilets."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

@@ -21,6 +21,11 @@
       "slug": "super-spy-mario-vs-skibidi-toilet",
       "at": "2026-12-10"
     },
+    "47718": {
+      "status": "imported",
+      "slug": "huggy-wuggy-fight-skibidi-toilet",
+      "at": "2026-12-21"
+    },
     "47860": {
       "status": "imported",
       "slug": "skibidi-toilet-moto-bike-racing-2",
@@ -40,6 +45,11 @@
       "status": "imported",
       "slug": "nooby-and-obby-2-player",
       "at": "2026-11-03"
+    },
+    "48890": {
+      "status": "imported",
+      "slug": "skibidi-toilet-fps-shooting-survival",
+      "at": "2026-12-21"
     },
     "50683": {
       "status": "imported",
@@ -1680,6 +1690,16 @@
       "status": "imported",
       "slug": "skibidi-toilet-vs-cameraman-sniper",
       "at": "2026-12-20"
+    },
+    "https://html5.gamemonetize.co/eoeo4gswxn1whp6mkold64qn6dunff5w/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-fps-shooting-survival",
+      "at": "2026-12-21"
+    },
+    "https://html5.gamemonetize.co/prkhv6agzimcsupflnloixm4a7sr8jnh/": {
+      "status": "imported",
+      "slug": "huggy-wuggy-fight-skibidi-toilet",
+      "at": "2026-12-21"
     }
   }
 }
