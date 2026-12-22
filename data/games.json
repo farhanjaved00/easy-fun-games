@@ -25389,5 +25389,221 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-skibidi-toilet-moto-bike-racing",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/n1ge69ixkkk1ovl8cp8gvsm1b6sdxltv/",
+    "embedUrl": "https://html5.gamemonetize.co/n1ge69ixkkk1ovl8cp8gvsm1b6sdxltv/",
+    "slug": "skibidi-toilet-moto-bike-racing",
+    "name": "Skibidi Toilet Moto Bike Racing",
+    "mainKeyword": "skibidi",
+    "category": "racing",
+    "mature": false,
+    "tags": [
+      "Racing",
+      "Motorcycle",
+      "Cartoon",
+      "Skibidi"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-toilet-moto-bike-racing-c3e4e6ce.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-toilet-moto-bike-racing-c3e4e6ce.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-22"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-22",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-22",
+    "publishedAt": "2026-12-22T03:21:36.945Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Ride a Skibidi toilet drag bike racer and use simple keyboard controls to keep the wild vehicle moving through the race.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi Toilet Moto Bike Racing free in your browser and steer a drag toilet racer with Arrow keys or WASD in a cartoon WebGL racing setup.",
+      "about": "Skibidi Toilet Moto Bike Racing is a casual racing game with a strange cartoon setup: a Skibidi Toilet rides a drag-style toilet vehicle. The game is built around bike racing, motorcycle movement, and racing modifications made for players who like drag bike themes. Instead of a normal bike, you control a reckless toilet racer, with several toilet types available to ride and a large collection of drag toilet racers as the main draw.\nA round is all about moving the vehicle with simple keyboard controls and keeping the ride under control. The funny vehicle idea makes it stand out, while the racing focus keeps the action easy to understand. It can be tricky because the racer is described as reckless, so clean movement matters. You can play Skibidi Toilet Moto Bike Racing free in the browser, with no extra setup needed on this page.",
+      "highlights": [
+        "Skibidi Toilet drag bike racing theme",
+        "Several toilet racer types to ride",
+        "Large collection of drag toilet racers",
+        "Keyboard controls: Arrow keys or WASD",
+        "Cartoon WebGL racing style"
+      ],
+      "goodFor": "Good for players who want a casual, silly racing game with a drag bike feel. It also fits anyone who likes simple keyboard movement and cartoon vehicle themes.",
+      "howToPlay": "Use the Arrow keys or WASD to move the toilet racer. Ride one of the available toilet racer types and keep the reckless vehicle under control as you race. Focus on smooth movement, since no extra scoring rules are listed.",
+      "touchHint": "Use Arrow keys or WASD on a keyboard",
+      "keys": [
+        "Arrow keys: Move",
+        "WASD: Move"
+      ],
+      "tips": [
+        "Use short key taps instead of holding a direction too long, since the vehicle is meant to feel reckless.",
+        "Try both Arrow keys and WASD, then stick with the layout that gives you steadier control.",
+        "Test the different toilet racer types for variety before settling into longer runs.",
+        "Keep your focus on clean movement; the game is built around simple control rather than complex inputs."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi Toilet Moto Bike Racing free to play?",
+          "a": "Yes. You can play Skibidi Toilet Moto Bike Racing free in your browser on this page."
+        },
+        {
+          "q": "Can I play Skibidi Toilet Moto Bike Racing on a phone or computer?",
+          "a": "The listed controls are Arrow keys or WASD, so the game is best played on a computer with a keyboard."
+        },
+        {
+          "q": "What are the controls for Skibidi Toilet Moto Bike Racing?",
+          "a": "Use the Arrow keys or WASD to move the toilet racer."
+        },
+        {
+          "q": "What is the goal in Skibidi Toilet Moto Bike Racing?",
+          "a": "The goal is to control a drag-style Skibidi Toilet racer and keep it moving through the racing action. The game focuses on movement and vehicle control."
+        },
+        {
+          "q": "Does Skibidi Toilet Moto Bike Racing have different vehicles?",
+          "a": "Yes. The game includes several toilet types to ride and a large collection of drag toilet racers."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-python-snake-kill-skibidi-toilet-backrooms",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/loag23k0i3z173m0jpd6vy0l87oi42v6/",
+    "embedUrl": "https://html5.gamemonetize.co/loag23k0i3z173m0jpd6vy0l87oi42v6/",
+    "slug": "python-snake-kill-skibidi-toilet-backrooms",
+    "name": "Python Snake Kill Skibidi Toilet Backrooms",
+    "mainKeyword": "skibidi",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Adventure",
+      "Physics",
+      "Simulation",
+      "Skibidi"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/python-snake-kill-skibidi-toilet-backrooms-4a0f9e18.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/python-snake-kill-skibidi-toilet-backrooms-4a0f9e18.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-22"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-22",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-22",
+    "publishedAt": "2026-12-22T03:22:50.893Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Play as a python snake, fight skibidi toilets in the backrooms, and clear them all to escape.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Python Snake Kill Skibidi Toilet Backrooms free and control a python snake in the backrooms, defeating every toilet before you can escape safely.",
+      "about": "Python Snake Kill Skibidi Toilet Backrooms is an adventure physics game where you control a python snake trapped in the backrooms. The goal is to fight every skibidi toilet in the space so the snake can escape. It keeps the idea clear and odd: one long snake, a strange backroom setting, and enemies that must all be defeated. Movement and head control matter because the python does not behave like a simple hero character.\nEach round is about steering the snake into position, lifting the head when needed, and finishing the fight before leaving. The physics can make turns, attacks, and body placement feel loose, so timing the head-up move is part of the challenge. Space gives a quick head lift, while M lets you toggle that head-up behavior. It plays free in the browser with keyboard controls. Take time to line up the snake before pushing into the next enemy.",
+      "highlights": [
+        "Play as a python snake in the backrooms",
+        "Fight every skibidi toilet before escaping",
+        "Physics-based snake movement and action",
+        "Use head-up controls during combat"
+      ],
+      "goodFor": "This game is good for players who like strange adventure games with physics movement. It fits players who enjoy simple goals, odd enemies, and keyboard-based action.",
+      "howToPlay": "Move the python snake through the backrooms and fight each skibidi toilet you find. Use the head-up controls to adjust your attack angle, and defeat all enemies before you try to escape.",
+      "touchHint": "Use WASD or Arrow keys on keyboard",
+      "keys": [
+        "WASD or Arrow keys: Move",
+        "Space: Head up",
+        "M: Toggle head up"
+      ],
+      "tips": [
+        "Clear every skibidi toilet before looking for the escape route.",
+        "Use Space when you need to lift the snake’s head for a better hit.",
+        "Press M if you want head-up control to stay toggled instead of holding it.",
+        "Keep repositioning the snake so the body does not get in the way of your attack."
+      ],
+      "faq": [
+        {
+          "q": "Is Python Snake Kill Skibidi Toilet Backrooms free to play?",
+          "a": "Yes. You can play Python Snake Kill Skibidi Toilet Backrooms free in your browser."
+        },
+        {
+          "q": "Can I play Python Snake Kill Skibidi Toilet Backrooms on a phone or computer?",
+          "a": "The listed controls are keyboard controls, so it is best played on a computer or with a keyboard. Use WASD or the Arrow keys to move."
+        },
+        {
+          "q": "What is the goal of Python Snake Kill Skibidi Toilet Backrooms?",
+          "a": "You play as a python snake in the backrooms. Defeat all skibidi toilets before you can escape."
+        },
+        {
+          "q": "What are the controls?",
+          "a": "Move with WASD or the Arrow keys. Press Space to lift the head, and press M to toggle the head-up control."
+        },
+        {
+          "q": "What makes the game tricky?",
+          "a": "The challenge comes from controlling a long python snake while fighting. The physics movement can make lining up clean attacks harder than it first looks."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

@@ -21,6 +21,11 @@
       "slug": "super-spy-mario-vs-skibidi-toilet",
       "at": "2026-12-10"
     },
+    "47591": {
+      "status": "imported",
+      "slug": "skibidi-toilet-moto-bike-racing",
+      "at": "2026-12-22"
+    },
     "47718": {
       "status": "imported",
       "slug": "huggy-wuggy-fight-skibidi-toilet",
@@ -60,6 +65,11 @@
       "status": "imported",
       "slug": "skibidi-toilet-parkour-run-2024",
       "at": "2026-11-10"
+    },
+    "52170": {
+      "status": "imported",
+      "slug": "python-snake-kill-skibidi-toilet-backrooms",
+      "at": "2026-12-22"
     },
     "52257": {
       "status": "imported",
@@ -1700,6 +1710,16 @@
       "status": "imported",
       "slug": "huggy-wuggy-fight-skibidi-toilet",
       "at": "2026-12-21"
+    },
+    "https://html5.gamemonetize.co/n1ge69ixkkk1ovl8cp8gvsm1b6sdxltv/": {
+      "status": "imported",
+      "slug": "skibidi-toilet-moto-bike-racing",
+      "at": "2026-12-22"
+    },
+    "https://html5.gamemonetize.co/loag23k0i3z173m0jpd6vy0l87oi42v6/": {
+      "status": "imported",
+      "slug": "python-snake-kill-skibidi-toilet-backrooms",
+      "at": "2026-12-22"
     }
   }
 }
