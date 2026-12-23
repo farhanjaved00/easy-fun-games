@@ -1,6 +1,11 @@
 {
   "source": "GameMonetize_Sorted_By_Traffic_Opportunity.csv",
   "games": {
+    "8748": {
+      "status": "imported",
+      "slug": "fun-race-3d-baldi-s-basics",
+      "at": "2026-12-23"
+    },
     "24071": {
       "status": "imported",
       "slug": "idle-zoo-tycoon-3d-animal-park-game",
@@ -55,6 +60,11 @@
       "status": "imported",
       "slug": "skibidi-toilet-fps-shooting-survival",
       "at": "2026-12-21"
+    },
+    "48956": {
+      "status": "imported",
+      "slug": "grimace-shake-escape-skibidi-and-cameraman",
+      "at": "2026-12-23"
     },
     "50683": {
       "status": "imported",
@@ -1720,6 +1730,16 @@
       "status": "imported",
       "slug": "python-snake-kill-skibidi-toilet-backrooms",
       "at": "2026-12-22"
+    },
+    "https://html5.gamemonetize.co/czx277alw1r9ff0nxtjqp5wujdyi88kz/": {
+      "status": "imported",
+      "slug": "grimace-shake-escape-skibidi-and-cameraman",
+      "at": "2026-12-23"
+    },
+    "https://html5.gamemonetize.co/oqqlayu4oo25otfodhbfs2i4ncpurc3f/": {
+      "status": "imported",
+      "slug": "fun-race-3d-baldi-s-basics",
+      "at": "2026-12-23"
     }
   }
 }

@@ -25605,5 +25605,226 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-grimace-shake-escape-skibidi-and-cameraman",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/czx277alw1r9ff0nxtjqp5wujdyi88kz/",
+    "embedUrl": "https://html5.gamemonetize.co/czx277alw1r9ff0nxtjqp5wujdyi88kz/",
+    "slug": "grimace-shake-escape-skibidi-and-cameraman",
+    "name": "Grimace Shake Escape Skibidi and Cameraman",
+    "mainKeyword": "skibidi",
+    "category": "adventure",
+    "mature": true,
+    "tags": [
+      "Action",
+      "3D",
+      "Adventure",
+      "Horror"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/grimace-shake-escape-skibidi-and-cameraman-eb33afd7.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/grimace-shake-escape-skibidi-and-cameraman-eb33afd7.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-23"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-23",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-23",
+    "publishedAt": "2026-12-23T03:22:04.686Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Search a scary hospital for hidden items, avoid skibidi-style enemies, and unlock the main door to escape.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Grimace Shake Escape Skibidi and Cameraman free in your browser. Search a scary hospital for hidden items and open the main door to escape.",
+      "about": "Grimace Shake Escape Skibidi and Cameraman is a 3D horror adventure set inside a scary hospital. You wake up with no memory and need to get out alive. The main goal is to find the right items, use them to open the main door, and escape. The hospital is full of hiding spots and storage places, including drawers, safes, closets, and small cupboards. Dangerous enemies roam different areas, including one in the sewer and one around the hospital grounds.\nEach round is about quiet searching and careful movement. Open containers, check small spaces, decide what to carry, and use hiding places when danger gets close. Noise matters: if you get careless, an enemy can find you and knock you out. The flare gun gives you a way to shoot, but escaping still depends on finding items and solving the door route. It plays free in the browser, with keyboard and mouse controls. Because it has horror themes and tense enemies, it is better for players who want a scary escape challenge.",
+      "highlights": [
+        "3D escape adventure in a scary hospital",
+        "Search drawers, safes, closets, and cupboards",
+        "Avoid enemies in the sewer and on the hospital grounds",
+        "Use items to unlock the main door",
+        "Keyboard and mouse controls with flare gun shooting"
+      ],
+      "goodFor": "Good for players who like scary escape adventures, careful searching, and tense hide-and-survive moments. It is not a calm game, because enemies can chase and knock you out.",
+      "howToPlay": "Move through the hospital, search storage spots, and collect items that help open the main door. Stay quiet and avoid enemies while you explore. Hide when needed, leave the hiding place with Q, and use the flare gun with the mouse when necessary.",
+      "touchHint": "Keyboard and mouse recommended",
+      "keys": [
+        "WASD: Move",
+        "E: Use items and interact",
+        "G: Drop held item",
+        "C: Sit or stand up",
+        "Q: Leave a hiding place",
+        "Left mouse button: Shoot the flare gun"
+      ],
+      "tips": [
+        "Check small containers as well as large ones; items can be hidden in closets and cupboards.",
+        "Move carefully when enemies are near, because noise can bring them to you.",
+        "Use E on drawers, safes, and other objects before leaving a room.",
+        "Drop an item with G if you need to manage what you are carrying."
+      ],
+      "faq": [
+        {
+          "q": "Is Grimace Shake Escape Skibidi and Cameraman free to play?",
+          "a": "Yes. You can play it free in your browser."
+        },
+        {
+          "q": "Can I play Grimace Shake Escape Skibidi and Cameraman on a phone or computer?",
+          "a": "The game uses keyboard and mouse controls, so a computer is recommended for the intended control setup."
+        },
+        {
+          "q": "What is the goal of Grimace Shake Escape Skibidi and Cameraman?",
+          "a": "You need to search the hospital for items, use them to open the main door, and escape without getting caught."
+        },
+        {
+          "q": "What are the controls?",
+          "a": "Use WASD to move, E to use items, G to drop an item, C to sit or stand, Q to leave a hiding place, and the left mouse button to shoot the flare gun. TAB pauses the game."
+        },
+        {
+          "q": "How do enemies work in this game?",
+          "a": "Enemies move through areas such as the sewer and hospital grounds. If you make too much noise or fail to avoid them, they can find you and knock you out."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-fun-race-3d-baldi-s-basics",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/oqqlayu4oo25otfodhbfs2i4ncpurc3f/",
+    "embedUrl": "https://html5.gamemonetize.co/oqqlayu4oo25otfodhbfs2i4ncpurc3f/",
+    "slug": "fun-race-3d-baldi-s-basics",
+    "name": "Fun Race 3D - baldi's basics",
+    "mainKeyword": "baldi",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Race",
+      "Run",
+      "Parkour"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/fun-race-3d-baldi-s-basics-10502bbb.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/fun-race-3d-baldi-s-basics-10502bbb.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-23"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-23",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-23",
+    "publishedAt": "2026-12-23T03:23:16.099Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Hold to run and stop at the right moments as you race through parkour levels and try to reach the end.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Fun Race 3D - baldi's basics free and hold to run, release to stop through hundreds of parkour levels, racing others and unlocking characters.",
+      "about": "Fun Race 3D - baldi's basics is a simple arcade running game built around parkour races. Your goal is to reach the end of each course while racing against others. The game uses one main action: hold to run, then release to stop. As you clear levels, you can reach new stages and unlock new characters. With hundreds of unique levels, each course gives you a fresh layout to figure out.\nA round is all about timing. Holding down makes your runner move, but letting go at the right moment can be just as important as running fast. Other racers push the pace, so you need to choose when to move and when to wait. The fun comes from reading each level, staying calm, and making clean runs through new parkour challenges. You can play it free in your browser with no download needed.",
+      "highlights": [
+        "Hundreds of unique parkour levels",
+        "Race against other runners",
+        "Hold to run, release to stop",
+        "Unlock new characters as you progress",
+        "Fast arcade rounds with simple controls"
+      ],
+      "goodFor": "This game is good for players who like quick arcade races with easy controls. It is also a nice pick if you enjoy timing-based parkour levels that change often.",
+      "howToPlay": "Hold to make your runner move forward, then release to stop. Time your runs so you can get through each parkour level and reach the end before the other racers. Keep clearing levels to progress and unlock new characters.",
+      "touchHint": "Hold to run, release to stop",
+      "keys": [
+        "Hold: Run",
+        "Release: Stop"
+      ],
+      "tips": [
+        "Do not hold the control the whole time; release when you need a safe pause.",
+        "Watch how the other racers move to learn when a section is safe to cross.",
+        "Treat each level as a new pattern, because every course is different.",
+        "When the path is clear, keep moving so the other racers do not get ahead."
+      ],
+      "faq": [
+        {
+          "q": "Is Fun Race 3D - baldi's basics free to play?",
+          "a": "Yes. You can play Fun Race 3D - baldi's basics free in your browser."
+        },
+        {
+          "q": "Can I play Fun Race 3D - baldi's basics on a phone or computer?",
+          "a": "Yes. The game uses a simple hold-and-release control, which fits touch screens and browser play on a computer."
+        },
+        {
+          "q": "What is the goal of Fun Race 3D - baldi's basics?",
+          "a": "Your goal is to race through parkour levels and reach the end. You run against other racers, so timing and speed both matter."
+        },
+        {
+          "q": "What are the controls?",
+          "a": "Hold to run and release to stop. That is the main control for the whole game."
+        },
+        {
+          "q": "How many levels are in Fun Race 3D - baldi's basics?",
+          "a": "The game has hundreds of unique levels. Each level is made to feel different from the last."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
