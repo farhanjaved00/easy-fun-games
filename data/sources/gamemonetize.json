@@ -771,6 +771,16 @@
       "slug": "brainrot-world-hole-io",
       "at": "2026-10-26"
     },
+    "75424": {
+      "status": "imported",
+      "slug": "obby-tsunami-1-speed",
+      "at": "2026-12-24"
+    },
+    "75431": {
+      "status": "imported",
+      "slug": "tung-sahur-tycoon-obby",
+      "at": "2026-12-24"
+    },
     "75432": {
       "status": "imported",
       "slug": "obby-climb-up-and-slide-down-on-minecarts",
@@ -1740,6 +1750,16 @@
       "status": "imported",
       "slug": "fun-race-3d-baldi-s-basics",
       "at": "2026-12-23"
+    },
+    "https://html5.gamemonetize.co/1uz0abnrl91gljfhg0okss7rs7q3olva/": {
+      "status": "imported",
+      "slug": "obby-tsunami-1-speed",
+      "at": "2026-12-24"
+    },
+    "https://html5.gamemonetize.co/1nczdtzx4skiljsoch95spcd7hdpyq6h/": {
+      "status": "imported",
+      "slug": "tung-sahur-tycoon-obby",
+      "at": "2026-12-24"
     }
   }
 }

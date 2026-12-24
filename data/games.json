@@ -25826,5 +25826,224 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-tsunami-1-speed",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/1uz0abnrl91gljfhg0okss7rs7q3olva/",
+    "embedUrl": "https://html5.gamemonetize.co/1uz0abnrl91gljfhg0okss7rs7q3olva/",
+    "slug": "obby-tsunami-1-speed",
+    "name": "Obby: Tsunami +1 speed",
+    "mainKeyword": "obby",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Adventure",
+      "Obby",
+      "Jump",
+      "Mobile"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-tsunami-1-speed-e249d59f.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-tsunami-1-speed-e249d59f.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-24"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-24",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-24",
+    "publishedAt": "2026-12-24T03:21:41.055Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Run an obby through city streets and fantasy worlds, gaining speed before a giant tsunami catches you.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby: Tsunami +1 speed free in your browser. Run from a giant tsunami, jump past obstacles, boost speed, and collect bonus pets in varied worlds.",
+      "about": "Obby: Tsunami +1 speed is a running obby set around a city in danger. A huge tsunami is speeding forward and sweeping through everything, so your job is to outrun it and reach the finish line. You build up speed, improve your hero’s abilities, and push through obstacle-filled worlds before the wave closes in. The game moves from modern city streets to more fantastic locations, with each area adding new challenges and visual effects.\nEach run is about staying ahead of the wave while handling jumps, turns, and obstacles. The faster you get, the better your chance of breaking away and winning. Pets add another layer because they can give bonuses such as acceleration, extra speed, and auto-boosts. It is fun because the danger is always behind you, but you still have to control the camera, time your jumps, and keep your route clean. You can play it free in the browser on a computer or phone.",
+      "highlights": [
+        "Run from a giant tsunami that keeps gaining speed",
+        "Increase your speed and improve your hero’s abilities",
+        "Explore city streets and fantasy-style worlds",
+        "Collect pets with acceleration and speed bonuses",
+        "Play on computer or mobile with simple controls"
+      ],
+      "goodFor": "Great for players who like fast obby runs, chase pressure, and jump timing. It also fits anyone who enjoys upgrading speed and using bonuses to stay ahead.",
+      "howToPlay": "Move through the obby and reach the finish line before the tsunami catches you. Jump over obstacles, control the camera, and keep building speed to pull ahead. Collect pets when you can, because their bonuses can help with acceleration, extra speed, and auto-boosts.",
+      "touchHint": "Use on-screen controls; drag to move the camera",
+      "keys": [
+        "WASD: Move",
+        "Mouse: Control camera",
+        "Space: Jump",
+        "Drag: Control camera on mobile"
+      ],
+      "tips": [
+        "Keep the camera aimed forward so you can see jumps and obstacles early.",
+        "Focus on staying ahead first; the tsunami gains speed and punishes slow routes.",
+        "Use speed upgrades and ability improvements to build a bigger lead.",
+        "Pick up pets for bonuses like acceleration, extra speed, and auto-boosts."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby: Tsunami +1 speed free to play?",
+          "a": "Yes. You can play Obby: Tsunami +1 speed for free in your browser."
+        },
+        {
+          "q": "Can I play Obby: Tsunami +1 speed on a phone or computer?",
+          "a": "Yes. On computer, use WASD to move, the mouse to control the camera, and Space to jump. On mobile, use the game interface and drag anywhere on the screen to control the camera."
+        },
+        {
+          "q": "What is the goal in Obby: Tsunami +1 speed?",
+          "a": "Your goal is to reach the finish line before the giant tsunami catches you. The more speed you gain, the better your chance to break away from the wave."
+        },
+        {
+          "q": "How do pets help in Obby: Tsunami +1 speed?",
+          "a": "Pets can give useful bonuses. These include acceleration, extra speed, and auto-boosts that help you stay ahead."
+        },
+        {
+          "q": "Are there different worlds in Obby: Tsunami +1 speed?",
+          "a": "Yes. The game includes worlds such as modern city streets and fantasy-style locations, each with new obstacles, challenges, and visual effects."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-tung-sahur-tycoon-obby",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/1nczdtzx4skiljsoch95spcd7hdpyq6h/",
+    "embedUrl": "https://html5.gamemonetize.co/1nczdtzx4skiljsoch95spcd7hdpyq6h/",
+    "slug": "tung-sahur-tycoon-obby",
+    "name": "Tung Sahur Tycoon + Obby",
+    "mainKeyword": "obby",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Obby",
+      "Parkour",
+      "Tycoon",
+      "Brainrot"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/tung-sahur-tycoon-obby-e74e6a17.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/tung-sahur-tycoon-obby-e74e6a17.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-24"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-24",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-24",
+    "publishedAt": "2026-12-24T03:22:49.819Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Run 3D obby courses, earn rewards, spin for bonuses, and upgrade your Tung Sahur tycoon.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Tung Sahur Tycoon + Obby free in your browser and run colorful 3D parkour courses, earn rewards, spin the wheel, and upgrade your tycoon.",
+      "about": "Tung Sahur Tycoon + Obby is a colorful 3D parkour game with tycoon growth built into each run. You move through obby obstacle courses, jump across gaps, and work toward building a stronger Tung Sahur empire. The game mixes quick movement challenges with reward systems, so progress is not only about finishing courses. You can earn rewards, use the spin wheel, collect playtime bonuses, and put those gains into tycoon upgrades.\nEach round is about running, jumping, and staying in control while the obstacles test your timing. The parkour side keeps the action fast, while the tycoon side gives you a reason to keep improving after each course attempt. The tricky part is balancing speed with safe jumps, because rushing can make simple platforms harder. Tung Sahur Tycoon + Obby plays free in the browser, so you can start a run and work on upgrades without a download.",
+      "highlights": [
+        "Colorful 3D obby parkour challenges",
+        "Tycoon upgrades that grow your empire",
+        "Rewards earned by completing obstacle courses",
+        "Spin wheel and playtime bonuses",
+        "Keyboard movement with WASD and Space"
+      ],
+      "goodFor": "This game is good for players who like fast obby jumps plus steady tycoon progress. It also fits quick sessions because each run can earn rewards toward upgrades.",
+      "howToPlay": "Move through the 3D obstacle courses and jump at the right time to get past platforms and gaps. Complete obby challenges to earn rewards, then use bonuses and upgrades to grow your tycoon stronger.",
+      "touchHint": "Use WASD and Space on keyboard",
+      "keys": [
+        "WASD: Move",
+        "Space: Jump"
+      ],
+      "tips": [
+        "Do not hold forward blindly; slow down before narrow or tricky jumps.",
+        "Use Space a little before an edge so your jump starts in time.",
+        "Collect playtime bonuses when they appear to add more progress between runs.",
+        "Put earned rewards into tycoon upgrades so later runs build your empire faster."
+      ],
+      "faq": [
+        {
+          "q": "Is Tung Sahur Tycoon + Obby free to play?",
+          "a": "Yes. Tung Sahur Tycoon + Obby plays free in the browser."
+        },
+        {
+          "q": "Can I play Tung Sahur Tycoon + Obby on a phone or computer?",
+          "a": "The listed controls are keyboard controls, so a computer or keyboard setup is the clearest way to play. Use WASD to move and Space to jump."
+        },
+        {
+          "q": "What is the goal in Tung Sahur Tycoon + Obby?",
+          "a": "The goal is to complete 3D obby obstacle courses, earn rewards, and use those rewards to upgrade your tycoon empire."
+        },
+        {
+          "q": "What controls does Tung Sahur Tycoon + Obby use?",
+          "a": "Use WASD to move and Space to jump. Timing your jumps is the key part of clearing the parkour sections."
+        },
+        {
+          "q": "What rewards can I earn in Tung Sahur Tycoon + Obby?",
+          "a": "You can earn rewards from obstacle courses, spin the wheel, and collect playtime bonuses. These rewards help you upgrade your tycoon."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
