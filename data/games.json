@@ -26045,5 +26045,223 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-tralalero-tralala-tycoon-obby",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/qqofegg2n6coarlzox230tse8ijqfv4l/",
+    "embedUrl": "https://html5.gamemonetize.co/qqofegg2n6coarlzox230tse8ijqfv4l/",
+    "slug": "tralalero-tralala-tycoon-obby",
+    "name": "tralalero tralala Tycoon + Obby",
+    "mainKeyword": "obby",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "3D",
+      "Obstacle",
+      "Tycoon",
+      "Parkour"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/tralalero-tralala-tycoon-obby-b71cb16f.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/tralalero-tralala-tycoon-obby-b71cb16f.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-25"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-25",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-25",
+    "publishedAt": "2026-12-25T03:22:01.391Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Run 3D obby courses, earn rewards, spin the wheel, and upgrade your tycoon after each parkour run.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play tralalero tralala Tycoon + Obby free in your browser. Clear colorful 3D obstacle courses, earn rewards, spin the wheel, and upgrade your tycoon.",
+      "about": "tralalero tralala Tycoon + Obby is a colorful 3D arcade game that mixes obstacle-course parkour with tycoon progress. Your goal is to run, jump, and clear fast obby challenges so you can earn rewards and build up your empire. The game centers on short skill runs, simple movement, and steady growth. You can also use playtime bonuses and spin the wheel as you work on upgrades.\nEach round asks you to move through 3D obstacle sections and time your jumps with care. The tricky part is keeping your movement steady while the course pushes you to react quickly. Finish challenges to collect rewards, then use that progress to improve your tycoon and grow stronger for later runs. The loop is easy to follow: clear a course, take your rewards, upgrade, and try again with better progress. It plays free in the browser, with keyboard controls that are easy to understand: move with WASD and jump with Space.",
+      "highlights": [
+        "Colorful 3D obby parkour challenges",
+        "Tycoon upgrades that grow your empire",
+        "Rewards earned by completing obstacle courses",
+        "Wheel spins and playtime bonuses",
+        "Simple WASD movement with Space to jump"
+      ],
+      "goodFor": "This game is a good fit for players who like short obstacle runs with steady upgrade progress. It is also fun if you enjoy timing jumps and using rewards to build something bigger.",
+      "howToPlay": "Move through the 3D obby course and jump over each obstacle without losing your run. Finish challenges to earn rewards, then use those rewards, wheel spins, and playtime bonuses to upgrade your tycoon.",
+      "touchHint": "Use WASD and Space on a keyboard",
+      "keys": [
+        "WASD: Move",
+        "Space: Jump"
+      ],
+      "tips": [
+        "Line up your character before each jump so you are not turning in midair.",
+        "Use short, controlled movements on narrow obstacles instead of holding a direction too long.",
+        "Claim playtime bonuses when they are available to speed up tycoon progress.",
+        "Put earned rewards into tycoon upgrades so each run helps you grow stronger."
+      ],
+      "faq": [
+        {
+          "q": "Is tralalero tralala Tycoon + Obby free to play?",
+          "a": "Yes. You can play tralalero tralala Tycoon + Obby for free in your browser."
+        },
+        {
+          "q": "Can I play tralalero tralala Tycoon + Obby on a phone or computer?",
+          "a": "The listed controls are keyboard controls: WASD to move and Space to jump. A computer keyboard is the supported control setup given for this game."
+        },
+        {
+          "q": "What is the goal in tralalero tralala Tycoon + Obby?",
+          "a": "The goal is to complete 3D obstacle courses, earn rewards, and use them to upgrade your tycoon. You grow your empire by improving your tycoon after runs."
+        },
+        {
+          "q": "What controls does tralalero tralala Tycoon + Obby use?",
+          "a": "Use WASD to move your character and press Space to jump. These controls are used for running and clearing the obby obstacles."
+        },
+        {
+          "q": "What can you collect or use in the game?",
+          "a": "You can earn rewards from obstacle courses, collect playtime bonuses, and spin the wheel. These help you upgrade your tycoon and make progress."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-prison-escape-speed",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/5v60c88pl81kvr27x3xp89qhpelm6va2/",
+    "embedUrl": "https://html5.gamemonetize.co/5v60c88pl81kvr27x3xp89qhpelm6va2/",
+    "slug": "obby-prison-escape-speed",
+    "name": "Obby Prison Escape Speed",
+    "mainKeyword": "obby",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Obby",
+      "Escape",
+      "Action",
+      "Prison"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-prison-escape-speed-9aae7ce0.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-prison-escape-speed-9aae7ce0.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-25"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-25",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-25",
+    "publishedAt": "2026-12-25T03:23:16.929Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Run, jump, and escape a trap-filled prison obby while dodging guards, bubbles, floors, and sharks.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Prison Escape Speed free in your browser. Run fast prison obby stages with guards, bubbles, disappearing floors, and sharks to dodge.",
+      "about": "Obby Prison Escape Speed is a fast obstacle-course adventure set inside a wild prison escape. Your goal is to get through a chain of bright obby stages while staying ahead of danger. You will run from guards, avoid a wave of bubbles, leap over floors that vanish, and keep away from sharks. Each stage asks for quick movement, sharp jumps, steady camera control, and good timing.\nA run is all about speed and attention. You move through one challenge after another, learning where traps appear and reacting before they stop you. The game gets harder as you go, so clean movement matters more with each stage. You can try to beat the course, race your own record, or compare your speed with friends. Short attempts make it easy to retry a mistake and push a little farther. Obby Prison Escape Speed plays free in your browser, with controls for both computer and mobile play.",
+      "highlights": [
+        "Bright prison escape obby stages",
+        "Guards, bubbles, disappearing floors, and sharks",
+        "Challenges get harder as you progress",
+        "Speed and reflexes are key to reaching the end",
+        "Playable on computer and mobile"
+      ],
+      "goodFor": "Good for players who like fast obby courses, escape challenges, and quick reaction tests. It also fits anyone who enjoys chasing a better personal time.",
+      "howToPlay": "Move through each obstacle stage and try to reach the end of the prison escape. Run, jump, and adjust the camera so you can spot traps before they catch you. Keep going through harder challenges and aim for a faster, cleaner run.",
+      "touchHint": "Use on-screen controls; drag to control the camera",
+      "keys": [
+        "WASD: Move",
+        "Mouse: Control camera",
+        "Space: Jump"
+      ],
+      "tips": [
+        "Keep the camera pointed slightly ahead so you can see disappearing floors and hazards early.",
+        "Do not rush blind jumps; line up your path before pressing jump on tricky platforms.",
+        "When guards, bubbles, or sharks appear, focus on staying moving instead of stopping to look around.",
+        "Replay hard sections to learn the timing, then try to improve your personal record."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Prison Escape Speed free to play?",
+          "a": "Yes. Obby Prison Escape Speed is free to play in your browser."
+        },
+        {
+          "q": "Can I play Obby Prison Escape Speed on a phone or computer?",
+          "a": "Yes. On computer, use WASD, the mouse, and Space. On mobile, use the game interface and drag on the screen to control the camera."
+        },
+        {
+          "q": "What is the goal in Obby Prison Escape Speed?",
+          "a": "The goal is to escape through a series of obby stages and reach the end. You need to avoid hazards such as guards, bubbles, disappearing floors, and sharks."
+        },
+        {
+          "q": "Does Obby Prison Escape Speed get harder?",
+          "a": "Yes. Each new stage becomes trickier and tests your speed, reflexes, and attention more."
+        },
+        {
+          "q": "What controls do I use on PC?",
+          "a": "Use WASD to move, move the mouse to control the camera, and press Space to jump."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

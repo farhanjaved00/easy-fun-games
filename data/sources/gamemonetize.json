@@ -706,6 +706,11 @@
       "slug": "halloween-sprunki-coloring-book",
       "at": "2026-12-04"
     },
+    "72147": {
+      "status": "imported",
+      "slug": "obby-prison-escape-speed",
+      "at": "2026-12-25"
+    },
     "72228": {
       "status": "imported",
       "slug": "brainrot-mini-challenge",
@@ -755,6 +760,11 @@
       "status": "imported",
       "slug": "easy-coloring-sprunki-time",
       "at": "2026-12-12"
+    },
+    "75329": {
+      "status": "imported",
+      "slug": "tralalero-tralala-tycoon-obby",
+      "at": "2026-12-25"
     },
     "75413": {
       "status": "imported",
@@ -1760,6 +1770,16 @@
       "status": "imported",
       "slug": "tung-sahur-tycoon-obby",
       "at": "2026-12-24"
+    },
+    "https://html5.gamemonetize.co/qqofegg2n6coarlzox230tse8ijqfv4l/": {
+      "status": "imported",
+      "slug": "tralalero-tralala-tycoon-obby",
+      "at": "2026-12-25"
+    },
+    "https://html5.gamemonetize.co/5v60c88pl81kvr27x3xp89qhpelm6va2/": {
+      "status": "imported",
+      "slug": "obby-prison-escape-speed",
+      "at": "2026-12-25"
     }
   }
 }
