@@ -541,6 +541,11 @@
       "slug": "italian-brainrot-tung-tung-sahur-anomaly",
       "at": "2026-10-21"
     },
+    "67114": {
+      "status": "imported",
+      "slug": "tung-tung-sahur",
+      "at": "2026-12-26"
+    },
     "67163": {
       "status": "imported",
       "slug": "bank-boom-tung-tung-sahur",
@@ -660,6 +665,11 @@
       "status": "imported",
       "slug": "brainrot-hidden-stars",
       "at": "2026-11-14"
+    },
+    "70690": {
+      "status": "imported",
+      "slug": "obby-training-by-car",
+      "at": "2026-12-26"
     },
     "70807": {
       "status": "imported",
@@ -1780,6 +1790,16 @@
       "status": "imported",
       "slug": "obby-prison-escape-speed",
       "at": "2026-12-25"
+    },
+    "https://html5.gamemonetize.co/on6r436vavy94l6g7lf5y8iyn0v24s1y/": {
+      "status": "imported",
+      "slug": "obby-training-by-car",
+      "at": "2026-12-26"
+    },
+    "https://html5.gamemonetize.co/vwbavd1dr61w3y7h0ha3f5hsphef00vu/": {
+      "status": "imported",
+      "slug": "tung-tung-sahur",
+      "at": "2026-12-26"
     }
   }
 }

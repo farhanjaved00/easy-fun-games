@@ -26263,5 +26263,221 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-training-by-car",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/on6r436vavy94l6g7lf5y8iyn0v24s1y/",
+    "embedUrl": "https://html5.gamemonetize.co/on6r436vavy94l6g7lf5y8iyn0v24s1y/",
+    "slug": "obby-training-by-car",
+    "name": "Obby: Training by Car",
+    "mainKeyword": "obby",
+    "category": "racing",
+    "mature": false,
+    "tags": [
+      "Racing",
+      "Car",
+      "Car Tuning",
+      "Cars"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-training-by-car-de125890.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-training-by-car-de125890.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-26"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-26",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-26",
+    "publishedAt": "2026-12-26T03:21:54.306Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Drive an obby car, collect energy, buy faster rides, unlock trails, and reach new locations.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby: Training by Car free in your browser. Collect energy, upgrade cars, unlock trails with effects, and race in competitions across locations.",
+      "about": "Obby: Training by Car is a racing game about building speed through short driving runs. You control a car, collect energy, and try to travel as far as you can. Energy helps make your car faster, while new cars give you more to work toward. As you improve, you can unlock trails with special effects, gather pets that add bonuses, and open new locations through the revive system.\nEach round is a loop of driving, farming energy, upgrading, and pushing farther on the next run. The fun comes from watching your car get quicker and choosing what to unlock next, but it can be tricky to balance distance, energy farming, and upgrades. Trails add visual effects, and pets support your build with bonuses. New locations give you another reason to keep improving. Leaderboards and competitions let you compare your progress against other players. You can play it free in your browser.",
+      "highlights": [
+        "Collect energy to make your car faster",
+        "Buy new cars as you progress",
+        "Unlock trails with special effects",
+        "Pets give useful bonuses",
+        "Leaderboards and competitions against other players"
+      ],
+      "goodFor": "Great for players who like casual racing with upgrades, car collecting, and steady progress. It also fits anyone who enjoys chasing longer runs and comparing scores with others.",
+      "howToPlay": "Drive your car, collect energy, and push as far as you can. Use the energy and progress you earn to get faster, buy cars, unlock trails, collect pets, and reach new locations.",
+      "touchHint": "Use touch controls to drive and jump",
+      "keys": [
+        "WASD: Move",
+        "Spacebar: Jump"
+      ],
+      "tips": [
+        "Farm energy often, because more speed helps you reach farther distances.",
+        "Buy new cars when you can so each run has better growth potential.",
+        "Unlock trails and pets to add effects and bonuses to your setup.",
+        "Use the revive system to open new locations and keep building strength."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby: Training by Car free to play?",
+          "a": "Yes. You can play Obby: Training by Car for free in your browser."
+        },
+        {
+          "q": "Can I play Obby: Training by Car on a phone or computer?",
+          "a": "Yes. The game supports mobile play, and it also works on a computer in the browser. On computer, use WASD to move and Spacebar to jump."
+        },
+        {
+          "q": "What is the goal in Obby: Training by Car?",
+          "a": "The goal is to drive as far as possible while collecting energy. You use your progress to get faster, unlock cars, open trails, collect pets, and reach new locations."
+        },
+        {
+          "q": "How do I make my car faster?",
+          "a": "Collect and farm energy during runs. Energy helps increase your car’s speed so you can push farther."
+        },
+        {
+          "q": "What do trails and pets do?",
+          "a": "Trails add special effects to your car. Pets give bonuses that help your progress."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-tung-tung-sahur",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/vwbavd1dr61w3y7h0ha3f5hsphef00vu/",
+    "embedUrl": "https://html5.gamemonetize.co/vwbavd1dr61w3y7h0ha3f5hsphef00vu/",
+    "slug": "tung-tung-sahur",
+    "name": "Tung Tung Sahur",
+    "mainKeyword": "tung tung",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Clicker",
+      "Italian Brainrot",
+      "Slingshot",
+      "Zombies"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/tung-tung-sahur-91baeb73.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/tung-tung-sahur-91baeb73.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-26"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-26",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-26",
+    "publishedAt": "2026-12-26T03:23:10.950Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Launch Tung Tung through zombie-filled stages, dodge traps, and rescue the kidnapped Brainrot crew.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Tung Tung Sahur free in your browser. Launch Tung Tung through levels, smash jealous zombies, dodge traps, and rescue the Brainrot crew.",
+      "about": "Tung Tung Sahur is a fast arcade slingshot game set during Sahur time. The Italian Brainrot crew has been taken by jealous zombies, and Tung Tung has to get them back. Your goal is to launch Tung Tung through each stage, smash the zombies in the way, avoid dangerous traps, and reach the kidnapped friends so they can be freed. The setup is silly and direct, with a rescue mission built around one big launch.\nEach round uses a simple mouse click or tap, so the game is easy to start and quick to replay. The tricky part is what happens after the launch: zombies can block your path, traps can punish careless timing, and the rescue target keeps you moving forward. It works well for short browser sessions because you can focus on one clean attempt at a time. Tung Tung Sahur plays free in the browser for players who want easy controls with fast arcade action.",
+      "highlights": [
+        "Launch Tung Tung with one click or tap",
+        "Rescue the kidnapped Italian Brainrot crew",
+        "Smash jealous zombies in each level",
+        "Watch out for traps during Sahur time"
+      ],
+      "goodFor": "Good for players who like quick arcade rounds with simple controls. It also fits anyone who enjoys brainrot humor, zombie smashing, and rescue challenges.",
+      "howToPlay": "Click or tap to launch Tung Tung into the level. Smash zombies, stay away from traps, and free the kidnapped crew to clear the stage.",
+      "touchHint": "Tap the screen to launch and play",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Check for traps before you launch so Tung Tung does not go straight into danger.",
+        "Try to clear zombies that block the rescue path before focusing on the friends.",
+        "Use the one-click or tap control carefully, because a rushed launch can waste a chance.",
+        "Keep the rescue goal in mind: smashing zombies helps, but freeing the crew is the point."
+      ],
+      "faq": [
+        {
+          "q": "Is Tung Tung Sahur free to play?",
+          "a": "Yes. Tung Tung Sahur is free to play in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Tung Tung Sahur on a phone or computer?",
+          "a": "Yes. Use a mouse click on a computer, or tap the screen on a phone or tablet."
+        },
+        {
+          "q": "What is the goal in Tung Tung Sahur?",
+          "a": "Launch Tung Tung through each level to save the kidnapped Italian Brainrot crew. You need to smash zombies and avoid traps along the way."
+        },
+        {
+          "q": "What enemies are in Tung Tung Sahur?",
+          "a": "Jealous zombies have kidnapped the crew. They stand in your way during the rescue."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "The controls are simple: mouse click or tap to play. Use that action to launch Tung Tung into the stage."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
