@@ -26479,5 +26479,221 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-noob-prison-escape-obby",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/5x2qpdxndev6a12knc0yo2ea8e8fbkpk/",
+    "embedUrl": "https://html5.gamemonetize.co/5x2qpdxndev6a12knc0yo2ea8e8fbkpk/",
+    "slug": "noob-prison-escape-obby",
+    "name": "Noob Prison Escape Obby",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Obby",
+      "2 Player",
+      "Pixel",
+      "Adventure"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/noob-prison-escape-obby-fc8ef1e7.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/noob-prison-escape-obby-fc8ef1e7.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-27"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-27",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-27",
+    "publishedAt": "2026-12-27T03:21:45.968Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Help Obby collect iron bars, make a key, free Bacon, and escape prison while dodging the police.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Noob Prison Escape Obby free in your browser. Collect 3 iron bars, make a key, rescue Bacon, and avoid the police officer on prison patrol.",
+      "about": "Noob Prison Escape Obby is a pixel-style rescue adventure about getting Bacon out of prison. Obby does not go in alone: Noob helps by arranging a helicopter for the escape. Inside the prison, Obby must search for three iron bars. Once all three are collected, they are used to make a key. That key opens the prison bars so Bacon can be freed and the escape can continue.\nA round is built around moving carefully, collecting the right items, and avoiding danger. You need to guide Obby through the prison area, watch out for obstacles, and stay away from Steve, the police officer on patrol. If Steve catches Obby and Bacon, the escape fails before they can reach the helicopter. The challenge is simple to understand, but it can get tense because you must collect everything without getting caught. It plays free in the browser, with keyboard controls on computer and mobile support for playing on a phone.",
+      "highlights": [
+        "Collect 3 iron bars to make a key",
+        "Unlock the prison bars and rescue Bacon",
+        "Avoid Steve, the police officer on patrol",
+        "Pixel-style 2D obby adventure",
+        "Playable on mobile devices"
+      ],
+      "goodFor": "This game is a good fit for players who like simple obby challenges, rescue missions, and avoiding patrols. It works well for quick play sessions with clear goals.",
+      "howToPlay": "Move through the prison and collect all three iron bars. After the key is made, use it to unlock the prison bars and escape with Bacon. Avoid obstacles and do not let the police officer catch you.",
+      "touchHint": "Use the touch controls to move",
+      "keys": [
+        "WASD: Move"
+      ],
+      "tips": [
+        "Collect all 3 iron bars before trying to unlock the prison bars.",
+        "Keep space between you and Steve so you have time to react.",
+        "Move around obstacles carefully instead of rushing into tight spots.",
+        "After you have the key, focus on reaching the locked bars safely."
+      ],
+      "faq": [
+        {
+          "q": "Is Noob Prison Escape Obby free to play?",
+          "a": "Yes. You can play Noob Prison Escape Obby for free in your browser."
+        },
+        {
+          "q": "Can I play Noob Prison Escape Obby on a phone or computer?",
+          "a": "Yes. The game has mobile support, and you can also play on a computer. On computer, use the WASD keys to move."
+        },
+        {
+          "q": "What is the goal in Noob Prison Escape Obby?",
+          "a": "Your goal is to help Obby rescue Bacon from prison. Collect three iron bars, make a key, unlock the bars, and escape."
+        },
+        {
+          "q": "What controls does Noob Prison Escape Obby use?",
+          "a": "Use the WASD keys to move on a computer. On mobile, use the touch controls."
+        },
+        {
+          "q": "What happens if the police officer catches you?",
+          "a": "If Steve catches Obby and Bacon, they cannot escape. Stay away from him while collecting the iron bars and reaching the exit."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-obby-papa-pizzas-escape",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/r3f64hwuv06hh5tcp57jxxadyn50x28o/",
+    "embedUrl": "https://html5.gamemonetize.co/r3f64hwuv06hh5tcp57jxxadyn50x28o/",
+    "slug": "obby-papa-pizzas-escape",
+    "name": "Obby Papa Pizzas Escape",
+    "mainKeyword": "obby",
+    "category": "2-player",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Adventure",
+      "Mobile"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-papa-pizzas-escape-8d2b7c45.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-papa-pizzas-escape-8d2b7c45.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-27"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-27",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-27",
+    "publishedAt": "2026-12-27T03:22:43.923Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 58,
+    "description": "Help Obby and Bacon collect every pizza, dodge obstacles, and reach the red door before Chef Papa catches them.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Papa Pizzas Escape free in your browser. Collect all pizzas, dodge obstacles, and reach the red door before Chef Papa catches you.",
+      "about": "Obby Papa Pizzas Escape is a 2D obby adventure set inside a dangerous pizza place. Obby and Bacon are trying to get out together while Chef Papa Pizza, also called the pizza maker, chases them. The goal is clear: collect all the pizzas, avoid getting caught, and make it to the red door. Bacon can help by throwing his sword at the pizza maker when the timing is right. It is built around teamwork, quick movement, and careful escape from a place full of danger.\nEach run is about movement, timing, and staying calm around obstacles. You guide the characters through the pizza place, pick up every pizza, and look for the red door that leads to escape. The tricky part is that hazards are everywhere, and the angry pizza maker can end the run if they catch you. Use the movement keys to keep going, watch the path ahead, and throw Bacon’s sword only when it can help. Obby Papa Pizzas Escape plays free in the browser and also has mobile controls.",
+      "highlights": [
+        "2D obby adventure inside a pizza place",
+        "Play with a friend as Obby and Bacon",
+        "Collect all pizzas before reaching the red door",
+        "Avoid the angry pizza maker or you lose",
+        "Bacon can throw a sword with the P key"
+      ],
+      "goodFor": "This game is good for players who like 2-player escape challenges with simple controls. It also fits anyone who enjoys obstacle courses with a clear collect-and-escape goal.",
+      "howToPlay": "Move through the pizza place, collect every pizza, and guide Obby and Bacon to the red door. Avoid obstacles and do not let the pizza maker catch you. Use Bacon’s sword throw at the right time to stop the pizza maker long enough to escape.",
+      "touchHint": "Use the on-screen mobile controls",
+      "keys": [
+        "WASD: Move",
+        "Arrow keys: Move",
+        "P: Throw Bacon's sword"
+      ],
+      "tips": [
+        "Collect every pizza before you focus on the red door.",
+        "Keep distance from the pizza maker, because getting caught means you lose.",
+        "Use Bacon’s sword throw when the pizza maker is close enough to be a threat.",
+        "Move carefully through obstacle areas instead of rushing into danger."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Papa Pizzas Escape free to play?",
+          "a": "Yes. You can play Obby Papa Pizzas Escape for free in your browser."
+        },
+        {
+          "q": "Can I play Obby Papa Pizzas Escape on a phone or computer?",
+          "a": "Yes. The game is playable on mobile with mobile controls, and you can also play on a computer with the keyboard."
+        },
+        {
+          "q": "What is the goal in Obby Papa Pizzas Escape?",
+          "a": "Collect all the pizzas and reach the red door. You must also avoid being caught by Chef Papa Pizza, the angry pizza maker."
+        },
+        {
+          "q": "What are the controls for Obby Papa Pizzas Escape?",
+          "a": "Use WASD or the Arrow keys to move. Press P to make Bacon throw his sword."
+        },
+        {
+          "q": "Can you play Obby Papa Pizzas Escape with a friend?",
+          "a": "Yes. The adventure is made for Obby and Bacon to escape together with your friend."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

@@ -126,6 +126,16 @@
       "slug": "skyblock-parkour-easy-obby",
       "at": "2026-12-12"
     },
+    "56101": {
+      "status": "imported",
+      "slug": "obby-papa-pizzas-escape",
+      "at": "2026-12-27"
+    },
+    "56255": {
+      "status": "imported",
+      "slug": "noob-prison-escape-obby",
+      "at": "2026-12-27"
+    },
     "57199": {
       "status": "imported",
       "slug": "skateboard-obby-2-player",
@@ -1800,6 +1810,16 @@
       "status": "imported",
       "slug": "tung-tung-sahur",
       "at": "2026-12-26"
+    },
+    "https://html5.gamemonetize.co/5x2qpdxndev6a12knc0yo2ea8e8fbkpk/": {
+      "status": "imported",
+      "slug": "noob-prison-escape-obby",
+      "at": "2026-12-27"
+    },
+    "https://html5.gamemonetize.co/r3f64hwuv06hh5tcp57jxxadyn50x28o/": {
+      "status": "imported",
+      "slug": "obby-papa-pizzas-escape",
+      "at": "2026-12-27"
     }
   }
 }
