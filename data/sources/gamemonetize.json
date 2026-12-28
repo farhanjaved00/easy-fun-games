@@ -66,10 +66,20 @@
       "slug": "grimace-shake-escape-skibidi-and-cameraman",
       "at": "2026-12-23"
     },
+    "49020": {
+      "status": "imported",
+      "slug": "skibidi-vs-grimace-climber-race",
+      "at": "2026-12-28"
+    },
     "50683": {
       "status": "imported",
       "slug": "cube-arena-2048-merge-numbers",
       "at": "2026-11-30"
+    },
+    "51317": {
+      "status": "imported",
+      "slug": "cameraman-vs-skibidi-monster-fun-battle",
+      "at": "2026-12-28"
     },
     "51807": {
       "status": "imported",
@@ -1820,6 +1830,16 @@
       "status": "imported",
       "slug": "obby-papa-pizzas-escape",
       "at": "2026-12-27"
+    },
+    "https://html5.gamemonetize.co/idro0bv73k70uwwenrs2mkjua5cjbci8/": {
+      "status": "imported",
+      "slug": "cameraman-vs-skibidi-monster-fun-battle",
+      "at": "2026-12-28"
+    },
+    "https://html5.gamemonetize.co/ea9pxc7sygkekcm4vwludyadcaweojhx/": {
+      "status": "imported",
+      "slug": "skibidi-vs-grimace-climber-race",
+      "at": "2026-12-28"
     }
   }
 }

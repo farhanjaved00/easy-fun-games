@@ -26695,5 +26695,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-cameraman-vs-skibidi-monster-fun-battle",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/idro0bv73k70uwwenrs2mkjua5cjbci8/",
+    "embedUrl": "https://html5.gamemonetize.co/idro0bv73k70uwwenrs2mkjua5cjbci8/",
+    "slug": "cameraman-vs-skibidi-monster-fun-battle",
+    "name": "Cameraman vs Skibidi Monster : Fun Battle",
+    "mainKeyword": "skibidi",
+    "category": "shooter",
+    "mature": false,
+    "tags": [
+      "Shooting",
+      "Battle",
+      "Mouse",
+      "Physics"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/cameraman-vs-skibidi-monster-fun-battle-95b3f720.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/cameraman-vs-skibidi-monster-fun-battle-95b3f720.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-28"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-28",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-28",
+    "publishedAt": "2026-12-28T03:22:05.906Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Aim carefully, bounce shots, and use traps to beat skibidi monsters and bosses as a cameraman.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Cameraman vs Skibidi Monster : Fun Battle free and aim ricochet shots, saws, spikes, and concrete blocks to beat skibidi bosses with smart traps.",
+      "about": "Cameraman vs Skibidi Monster : Fun Battle is a physics shooter about cameramen fighting skibidi monsters. You face groups of skibidi toilets and tougher boss battles, using aimed shots instead of simple button mashing. The game also includes a wide range of cameramen, so players can shape the battle style they like. Each fight is built around smart shooting, timing, and using the scene around you.\nA round is about lining up your aim, releasing at the right moment, and looking for ways to make each shot count. Bullets can ricochet, so a good angle can hit targets that are not directly in front of you. Secret traps add another layer, including circular saws, spikes, and concrete blocks that can help turn a fight. It is fun because every shot can be planned, and it plays free in the browser.",
+      "highlights": [
+        "Fight hordes of skibidi toilets",
+        "Take on challenging bosses",
+        "Hold to aim, release to shoot",
+        "Use ricochets for tricky shots",
+        "Trigger saws, spikes, and concrete blocks"
+      ],
+      "goodFor": "Good for players who like shooters with simple controls and a bit of planning. It also fits players who enjoy physics shots, ricochets, and trap-based battles.",
+      "howToPlay": "Hold the left mouse button to aim your shot, then release to fire. Defeat the skibidi monsters and bosses by aiming well, bouncing bullets when useful, and using traps in the level.",
+      "touchHint": "Use a mouse to hold, aim, and release",
+      "keys": [
+        "Left mouse button: Hold to aim, release to shoot"
+      ],
+      "tips": [
+        "Line up your shot before you release, especially when enemies are placed at odd angles.",
+        "Look for ricochet paths instead of only aiming straight at the closest monster.",
+        "Use circular saws, spikes, and concrete blocks when they can reach more than one target.",
+        "Take extra time on boss battles, since careless shots are easier to waste."
+      ],
+      "faq": [
+        {
+          "q": "Is Cameraman vs Skibidi Monster : Fun Battle free to play?",
+          "a": "Yes. You can play it free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Cameraman vs Skibidi Monster : Fun Battle on a phone or computer?",
+          "a": "The listed control is mouse-based, so a computer with a mouse is the clearest way to play. Phone controls are not listed."
+        },
+        {
+          "q": "What is the goal in Cameraman vs Skibidi Monster : Fun Battle?",
+          "a": "Your goal is to defeat hordes of skibidi toilets and challenging bosses as a cameraman."
+        },
+        {
+          "q": "How do the controls work?",
+          "a": "Hold the left mouse button to aim. Release the button to shoot."
+        },
+        {
+          "q": "What makes the battles strategic?",
+          "a": "Shots can ricochet, and the levels include traps such as circular saws, spikes, and concrete blocks. Using those well can help you win fights more efficiently."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-skibidi-vs-grimace-climber-race",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/ea9pxc7sygkekcm4vwludyadcaweojhx/",
+    "embedUrl": "https://html5.gamemonetize.co/ea9pxc7sygkekcm4vwludyadcaweojhx/",
+    "slug": "skibidi-vs-grimace-climber-race",
+    "name": "Skibidi vs Grimace Climber Race",
+    "mainKeyword": "skibidi",
+    "category": "racing",
+    "mature": false,
+    "tags": [
+      "Action",
+      "Race",
+      "Climbing",
+      "Grimace"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/skibidi-vs-grimace-climber-race-b2b0ba2e.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/skibidi-vs-grimace-climber-race-b2b0ba2e.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-28"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-28",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-28",
+    "publishedAt": "2026-12-28T03:23:12.673Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Race up cliffs as Skibidi faces Grimace, using clicks or taps to handle the climb and reach the top.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Skibidi vs Grimace Climber Race free in your browser and race up steep cliffs and dangerous peaks with simple mouse clicks or screen taps.",
+      "about": "Skibidi vs Grimace Climber Race is a climbing race about two bold competitors trying to beat each other to the top. Skibidi is shown as quick and agile, while Grimace brings strength and determination. The race takes place across steep cliffs and dangerous peaks, where natural obstacles make the climb tense from start to finish. The goal is simple: keep moving upward and see which racer can handle the climb better.\nEach round is built around a direct showdown. You use a mouse click or a tap to play, so the action is easy to start on a computer, phone, or tablet. The fun comes from the race itself: speed matters, but the climb also asks you to stay focused as the competitors face rough terrain. Skibidi vs Grimace Climber Race plays free in the browser, with no extra setup needed.",
+      "highlights": [
+        "Head-to-head climbing race between Skibidi and Grimace",
+        "Cliffs, peaks, and natural obstacles shape the challenge",
+        "Simple mouse click or tap controls",
+        "Playable on computer, phone, and tablet",
+        "Free browser play with quick access"
+      ],
+      "goodFor": "This game is good for players who like short action races with simple controls. It also fits anyone who enjoys climbing challenges built around quick taps or clicks.",
+      "howToPlay": "Click with the mouse or tap the screen to play. Keep the climber moving through the race and try to handle the cliffs and peaks better than the rival. The goal is to win the climb by reaching the top first.",
+      "touchHint": "Tap the screen to play",
+      "keys": [
+        "Mouse: Click to play",
+        "Touchscreen: Tap to play"
+      ],
+      "tips": [
+        "Use steady clicks or taps instead of rushing every input.",
+        "Keep your eyes on the climb, not just the rival racer.",
+        "Expect the cliffs and peaks to make the race harder as you go upward.",
+        "On a phone or tablet, hold the device still so your taps stay accurate."
+      ],
+      "faq": [
+        {
+          "q": "Is Skibidi vs Grimace Climber Race free to play?",
+          "a": "Yes. You can play Skibidi vs Grimace Climber Race free in your browser."
+        },
+        {
+          "q": "Can I play Skibidi vs Grimace Climber Race on a phone or computer?",
+          "a": "Yes. The game supports mouse clicks on a computer and taps on phones or tablets."
+        },
+        {
+          "q": "What is the goal in Skibidi vs Grimace Climber Race?",
+          "a": "The goal is to take part in a climbing race across cliffs and peaks. Try to beat the rival climber to the top."
+        },
+        {
+          "q": "What are the controls for Skibidi vs Grimace Climber Race?",
+          "a": "Use a mouse click or tap the screen to play. The controls are made to be simple and quick to learn."
+        },
+        {
+          "q": "Who are the racers in Skibidi vs Grimace Climber Race?",
+          "a": "The race is between Skibidi and Grimace. Skibidi is presented as agile, while Grimace is focused on strength and determination."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
