@@ -181,6 +181,11 @@
       "slug": "sprunki-incredibox-only-up",
       "at": "2026-11-18"
     },
+    "59594": {
+      "status": "imported",
+      "slug": "sprunki-incredibox",
+      "at": "2026-12-29"
+    },
     "59840": {
       "status": "imported",
       "slug": "sprunki-escape-3d",
@@ -255,6 +260,11 @@
       "status": "imported",
       "slug": "sprunki-music-scary-beat-box",
       "at": "2026-11-03"
+    },
+    "60514": {
+      "status": "imported",
+      "slug": "sprunki-incredibox-differences",
+      "at": "2026-12-29"
     },
     "60538": {
       "status": "imported",
@@ -1840,6 +1850,16 @@
       "status": "imported",
       "slug": "skibidi-vs-grimace-climber-race",
       "at": "2026-12-28"
+    },
+    "https://html5.gamemonetize.co/xrsube9lt82eajgwfhoncszreqevb5ad/": {
+      "status": "imported",
+      "slug": "sprunki-incredibox-differences",
+      "at": "2026-12-29"
+    },
+    "https://html5.gamemonetize.co/ii4v4rtezg088dchuangrjuklv5jxbo9/": {
+      "status": "imported",
+      "slug": "sprunki-incredibox",
+      "at": "2026-12-29"
     }
   }
 }

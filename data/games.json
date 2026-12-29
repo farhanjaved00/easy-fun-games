@@ -26912,5 +26912,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-sprunki-incredibox-differences",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/xrsube9lt82eajgwfhoncszreqevb5ad/",
+    "embedUrl": "https://html5.gamemonetize.co/xrsube9lt82eajgwfhoncszreqevb5ad/",
+    "slug": "sprunki-incredibox-differences",
+    "name": "Sprunki Incredibox Differences",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Difference",
+      "Kids",
+      "Music"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-incredibox-differences-a6c28d31.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-incredibox-differences-a6c28d31.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-29"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-29",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-29",
+    "publishedAt": "2026-12-29T03:21:49.483Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Spot 10 changes between paired Sprunki pictures before the timer runs out and three mistakes end the level.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Incredibox Differences free in your browser and find 10 changes in each timed level while avoiding more than three mistakes to win.",
+      "about": "Sprunki Incredibox Differences is a picture puzzle game about finding small changes between two similar images. Each level shows two Sprunki-themed pictures side by side. Your goal is to look closely and mark every detail that does not match. There are 20 levels to clear, and each level has 10 differences to find. The pictures use a music-themed style, so you may need to compare characters, shapes, colors, and background details carefully.\nA round is simple to start but easy to rush. You use the mouse or tap the screen to point out a difference, while a one-minute timer keeps the pressure on. Wrong picks matter too: make more than three mistakes and you fail. The fun comes from careful looking, quick choices, and staying calm when only a few hidden differences are left. Since every level asks for 10 finds, it rewards steady scanning more than random clicking. You can play it free in your browser.",
+      "highlights": [
+        "20 picture puzzle levels",
+        "10 differences to find in each level",
+        "One-minute timer adds pressure",
+        "More than three mistakes means failure",
+        "Play with a mouse or by tapping"
+      ],
+      "goodFor": "Good for players who enjoy quick spot-the-difference puzzles with a timer. It also suits kids and casual players who like colorful music-themed images.",
+      "howToPlay": "Compare the two pictures and click or tap every detail that is different. Find all 10 differences before time runs out. Avoid random guesses, because more than three wrong selections will make you fail.",
+      "touchHint": "Tap each difference you spot",
+      "keys": [
+        "Mouse: Click differences",
+        "Tap: Select differences"
+      ],
+      "tips": [
+        "Scan one section at a time instead of looking everywhere at once.",
+        "Check small details near edges, characters, and background objects.",
+        "Do not guess quickly; more than three wrong picks ends the attempt.",
+        "If you get stuck, compare the same area in both pictures from top to bottom."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Incredibox Differences free to play?",
+          "a": "Yes. You can play Sprunki Incredibox Differences for free in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Incredibox Differences on a phone or computer?",
+          "a": "Yes. On a computer, use your mouse to click differences. On a phone or tablet, tap the screen."
+        },
+        {
+          "q": "What is the goal of Sprunki Incredibox Differences?",
+          "a": "The goal is to find all 10 differences between two similar pictures in each level before the timer runs out."
+        },
+        {
+          "q": "How many levels are in Sprunki Incredibox Differences?",
+          "a": "The game has 20 levels. Each level has 10 differences to spot."
+        },
+        {
+          "q": "What happens if I click the wrong spot?",
+          "a": "Wrong selections count as mistakes. If you make more than three mistakes, you fail the level."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-incredibox",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/ii4v4rtezg088dchuangrjuklv5jxbo9/",
+    "embedUrl": "https://html5.gamemonetize.co/ii4v4rtezg088dchuangrjuklv5jxbo9/",
+    "slug": "sprunki-incredibox",
+    "name": "Sprunki Incredibox",
+    "mainKeyword": "sprunki",
+    "category": "rhythm",
+    "mature": false,
+    "tags": [
+      "Kids",
+      "Music",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-incredibox-33341bd6.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-incredibox-33341bd6.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-29"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-29",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-29",
+    "publishedAt": "2026-12-29T03:23:04.580Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Create a Sprunki music group by dragging icons onto nine singers to change their looks and actions.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Incredibox free in your browser. Drag icons onto nine Sprunki singers, change their looks, and build a funny music group for kids.",
+      "about": "Sprunki Incredibox is a simple music-themed creator about funny creatures forming their own group. You work with nine Sprunki singers, shown as black-and-white silhouettes on the play field. At the bottom of the screen, a row of icons gives you choices for each character. Your goal is to help every Sprunki get a unique image so the group feels complete. The screen is easy to read, so you can focus on picking icons and seeing how each singer changes.\nA play session is built around clicking, tapping, and dragging. Pick an icon from the bottom panel, move it onto a Sprunki silhouette, and watch that character change or perform an action. The fun comes from trying different icons and deciding how each singer should look in the orchestra. It is easy to understand, but creative enough to keep testing new choices. You can take your time, change one singer after another, and build a full group of funny creatures. Sprunki Incredibox plays free in the browser, with mouse or touch controls.",
+      "highlights": [
+        "Nine Sprunki singers to customize",
+        "Drag icons onto black-and-white silhouettes",
+        "Build a funny creature music group",
+        "Mouse click or tap controls",
+        "Free browser play"
+      ],
+      "goodFor": "Good for players who like easy music-themed creative games with simple controls. It also suits kids who enjoy customizing funny characters one by one.",
+      "howToPlay": "Choose an icon from the panel at the bottom of the screen. Drag it onto a Sprunki silhouette to change that singer or trigger an action. Keep placing icons until each Sprunki has a unique image for the group.",
+      "touchHint": "Tap and drag icons onto Sprunki silhouettes",
+      "keys": [
+        "Mouse: Click or drag to play",
+        "Touch: Tap or drag to play"
+      ],
+      "tips": [
+        "Start with empty silhouettes so you can see each new change clearly.",
+        "Use the bottom panel as your toolbox and try one icon at a time.",
+        "Test different icons on the same Sprunki to compare the actions and looks.",
+        "Work across all nine singers so the whole group gets a unique style."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Incredibox free to play?",
+          "a": "Yes. You can play Sprunki Incredibox for free in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Incredibox on a phone or computer?",
+          "a": "Yes. On a computer, use the mouse to click or drag. On a phone or tablet, tap and drag the icons."
+        },
+        {
+          "q": "What is the goal in Sprunki Incredibox?",
+          "a": "Your goal is to help the funny Sprunki creatures form a musical group. Give each singer a unique image by using the icons on the panel."
+        },
+        {
+          "q": "How many singers are in Sprunki Incredibox?",
+          "a": "There are nine Sprunki singers to work with. Each one starts as a black-and-white silhouette."
+        },
+        {
+          "q": "How do I change a Sprunki character?",
+          "a": "Pick an icon from the bottom of the play field and drag it onto a silhouette. That icon changes the character or makes it perform an action."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
