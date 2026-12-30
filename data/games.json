@@ -27129,5 +27129,223 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-sprunki-incredibox-memory",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/fnp0ngnsuu5x0bh4lnve42hwx4vc3wcm/",
+    "embedUrl": "https://html5.gamemonetize.co/fnp0ngnsuu5x0bh4lnve42hwx4vc3wcm/",
+    "slug": "sprunki-incredibox-memory",
+    "name": "Sprunki Incredibox Memory",
+    "mainKeyword": "sprunki",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Puzzle",
+      "Memory",
+      "Music",
+      "Kids"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-incredibox-memory-adb789ca.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-incredibox-memory-adb789ca.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-30"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-30",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-30",
+    "publishedAt": "2026-12-30T03:21:42.520Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Memorize Sprunki cards, then flip them to find matching pairs before your step limit runs out.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki Incredibox Memory free in your browser. Memorize Sprunki cards, flip hidden tiles, and match each pair before the step limit runs out.",
+      "about": "Sprunki Incredibox Memory is a simple memory puzzle built around Sprunki character cards. At the start, the cards appear face up on the playing field for a few seconds, giving you a short chance to study where each character is placed. Every Sprunki has one matching double. Your goal is to remember the layout, then uncover the correct pairs after the cards flip to a shared hidden side. The setting is a clean card grid, so the focus stays on spotting and remembering each Sprunki image.\nEach round is about careful recall, not speed alone. Click or tap two cards to check for a pair, and keep going until all matching Sprunks are found. The tricky part is the limited number of steps shown at the top, so random guessing can end the run fast. Because every card back looks the same after the turn, your first look at the board is very important. It is easy to understand, works well for quick sessions, and plays free in the browser.",
+      "highlights": [
+        "Sprunki character cards with matching doubles",
+        "Short preview before the cards turn over",
+        "Limited step count shown at the top",
+        "Mouse click or tap controls",
+        "Memory puzzle made for quick play"
+      ],
+      "goodFor": "Great for players who enjoy memory puzzles with simple rules and a clear goal. It is also a good fit if you like short, focused rounds that reward careful looking.",
+      "howToPlay": "Watch the Sprunki cards while they are visible and try to remember where each matching character is placed. After the cards turn over, click or tap two cards at a time to find pairs. Match all doubles before you use up the limited number of steps.",
+      "touchHint": "Tap cards to flip and match pairs",
+      "keys": [
+        "Mouse: Click cards",
+        "Tap: Select cards"
+      ],
+      "tips": [
+        "Use the first few seconds to scan the whole board before clicking anything.",
+        "Pick one area of the grid and remember nearby pairs together.",
+        "Check the step limit at the top before you start guessing.",
+        "Avoid random flips; each wrong try uses steps you may need later."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki Incredibox Memory free to play?",
+          "a": "Yes. Sprunki Incredibox Memory plays free in your browser."
+        },
+        {
+          "q": "Can I play Sprunki Incredibox Memory on a phone or computer?",
+          "a": "Yes. Use a mouse click on a computer, or tap the cards on a phone or tablet."
+        },
+        {
+          "q": "What is the goal in Sprunki Incredibox Memory?",
+          "a": "The goal is to find every matching pair of Sprunki cards. Each character has one double hidden on the board."
+        },
+        {
+          "q": "How do the cards work?",
+          "a": "The cards are shown for a few seconds at the start. Then they turn over, and you must remember their locations to match the pairs."
+        },
+        {
+          "q": "What does the step limit mean?",
+          "a": "You have a limited number of moves. The limit is shown at the top, so careful choices matter."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-tung-tung-sahur-trap-maze",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/dxalg236am3cfiqy9z7bh15zgs9v1c2o/",
+    "embedUrl": "https://html5.gamemonetize.co/dxalg236am3cfiqy9z7bh15zgs9v1c2o/",
+    "slug": "tung-tung-sahur-trap-maze",
+    "name": "Tung Tung Sahur Trap Maze",
+    "mainKeyword": "tung tung",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "Anime",
+      "Maze",
+      "3D"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/tung-tung-sahur-trap-maze-d6c39c5b.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/tung-tung-sahur-trap-maze-d6c39c5b.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-30"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-30",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-30",
+    "publishedAt": "2026-12-30T03:22:48.810Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Escape 3D trap mazes, find keys, and avoid Tung Tung Sahur before he catches you in this arcade chase.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Tung Tung Sahur Trap Maze free and escape 3D trap mazes, find keys, dodge traps, and avoid the dangerous Sahur chase in your browser now.",
+      "about": "Tung Tung Sahur Trap Maze is an arcade escape game set inside twisting 3D mazes. Your goal is to get away from Tung Tung Sahur, a funny but dangerous character who can end your run if you meet him. The mazes are filled with traps, puzzles, and sudden turns, so every path can hide a risk. To survive, you need to move fast, find the keys, and search for the way out.\nEach attempt is a tense chase through narrow maze paths. You look for keys while trying not to run into Tung Tung Sahur, and the traps make simple routes harder than they first appear. The game is easy to start because it uses only mouse clicks or taps, but the maze layout, puzzles, and chase pressure keep you alert. You can play Tung Tung Sahur Trap Maze free in your browser.",
+      "highlights": [
+        "3D mazes with an intense chase",
+        "Find keys to help you escape",
+        "Traps, puzzles, and unexpected turns",
+        "Simple mouse click or tap controls",
+        "Funny but dangerous Tung Tung Sahur character"
+      ],
+      "goodFor": "Good for players who like quick arcade escapes with maze puzzles and chase pressure. It fits anyone who wants simple controls but still wants to stay alert.",
+      "howToPlay": "Use mouse clicks or taps to play and guide your escape through the maze. Find the keys, avoid traps, and do not run into Tung Tung Sahur. Clear the maze by finding a safe way out.",
+      "touchHint": "Tap the screen to play",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Search for keys before rushing toward the way out.",
+        "Be careful at turns, since the maze can hide traps or dead ends.",
+        "Keep distance from Tung Tung Sahur instead of taking risky shortcuts near him.",
+        "Slow down near puzzle areas so you do not click or tap into a trap."
+      ],
+      "faq": [
+        {
+          "q": "Is Tung Tung Sahur Trap Maze free to play?",
+          "a": "Yes. You can play Tung Tung Sahur Trap Maze free in your browser."
+        },
+        {
+          "q": "Can I play Tung Tung Sahur Trap Maze on a phone or computer?",
+          "a": "Yes. The controls use mouse clicks on a computer and taps on a phone or tablet."
+        },
+        {
+          "q": "What is the goal in Tung Tung Sahur Trap Maze?",
+          "a": "Your goal is to escape the 3D maze. You need to find keys, avoid traps, and stay away from Tung Tung Sahur."
+        },
+        {
+          "q": "Does Tung Tung Sahur Trap Maze have levels?",
+          "a": "Yes. The game includes levels with puzzles, traps, and maze paths to escape."
+        },
+        {
+          "q": "Who is chasing you in Tung Tung Sahur Trap Maze?",
+          "a": "Tung Tung Sahur is the funny but dangerous character in the maze. Avoid meeting him if you want to survive the escape."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
