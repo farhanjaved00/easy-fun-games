@@ -27347,5 +27347,224 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-obby-grow-with-every-step",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/ka8j21lmya1dzuvvpmbly8tn8sei6w1x/",
+    "embedUrl": "https://html5.gamemonetize.co/ka8j21lmya1dzuvvpmbly8tn8sei6w1x/",
+    "slug": "obby-grow-with-every-step",
+    "name": "Obby Grow with every step",
+    "mainKeyword": "obby",
+    "category": "adventure",
+    "mature": false,
+    "tags": [
+      "Obby",
+      "Parkour",
+      "Growing",
+      "Adventure"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/obby-grow-with-every-step-b7ba5cc7.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/obby-grow-with-every-step-b7ba5cc7.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-31"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-31",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-31",
+    "publishedAt": "2026-12-31T03:21:36.095Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Run through an obby where every step makes you taller, then jump gaps, climb platforms, and avoid traps.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Obby Grow with every step free in your browser. Run to grow taller, jump gaps, climb high platforms, avoid traps, and solve parkour puzzles.",
+      "about": "Obby Grow with every step is a bright 1-player adventure built around parkour, obstacles, and growth. Your character becomes taller as you run, so each step can change what you are able to reach. The goal is to keep moving through obby levels, jump over gaps, climb high platforms, avoid traps, and use your growing height to get farther. The game also mixes simple puzzles into the course, so timing and movement matter.\nA run is about building height while staying accurate. Longer movement can help you grow, but the course gets trickier when jumps, traps, and tall platforms demand clean camera control. On PC, use WASD to move, the mouse to look around, and Space to jump. On mobile, use the on-screen controls and drag on the screen for the camera. It plays free in the browser, making it easy to retry, learn the layout, and push farther after each mistake.",
+      "highlights": [
+        "Your character grows taller with every step",
+        "Parkour levels with gaps, traps, and high platforms",
+        "Simple puzzles mixed into the obstacle course",
+        "PC and mobile controls are supported",
+        "Bright graphics and quick 1-player play"
+      ],
+      "goodFor": "This game is good for players who like obby courses, parkour jumps, and reaction-based challenges. It also fits anyone who enjoys simple controls with a growing character that changes how each obstacle feels.",
+      "howToPlay": "Move through the course to make your character grow taller with each step. Jump gaps, climb high platforms, avoid traps, and solve simple obstacle puzzles to keep going. Your aim is to get as far as you can by staying precise as the challenges become harder.",
+      "touchHint": "Use on-screen controls; drag to move the camera",
+      "keys": [
+        "WASD: Move",
+        "Mouse: Control camera",
+        "Space: Jump"
+      ],
+      "tips": [
+        "Keep the camera aimed toward the next platform before you jump.",
+        "Use your growing height to reach higher platforms instead of rushing past them.",
+        "Slow down near traps so you can line up your movement and jump cleanly.",
+        "Build height by running, then use that extra size to handle tougher obstacles."
+      ],
+      "faq": [
+        {
+          "q": "Is Obby Grow with every step free to play?",
+          "a": "Yes. Obby Grow with every step plays free in your browser."
+        },
+        {
+          "q": "Can I play Obby Grow with every step on a phone or computer?",
+          "a": "Yes. On a computer, use WASD, the mouse, and Space. On mobile, use the on-screen controls and drag on the screen to control the camera."
+        },
+        {
+          "q": "What is the goal in Obby Grow with every step?",
+          "a": "The goal is to move through obby levels, grow taller with every step, and get as far as you can while avoiding traps and clearing obstacles."
+        },
+        {
+          "q": "How do I control the character?",
+          "a": "Use WASD to move, the mouse to control the camera, and Space to jump on PC. Mobile players use the on-screen controls and drag to look around."
+        },
+        {
+          "q": "What makes the game harder as I play?",
+          "a": "As your character grows, the course asks for better timing, cleaner jumps, and careful camera control around gaps, traps, high platforms, and puzzles."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-sprunki-2players-billiard",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/0nicig3jnuqflwy1a9aygenvxoa9whfi/",
+    "embedUrl": "https://html5.gamemonetize.co/0nicig3jnuqflwy1a9aygenvxoa9whfi/",
+    "slug": "sprunki-2players-billiard",
+    "name": "Sprunki 2Players Billiard",
+    "mainKeyword": "sprunki",
+    "category": "arcade",
+    "mature": false,
+    "tags": [
+      "Arcade",
+      "2 Player",
+      "Billiard",
+      "Sprunki"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/sprunki-2players-billiard-64955461.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/sprunki-2players-billiard-64955461.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2026-12-31"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2026-12-31",
+      "allowedEmbed": true
+    },
+    "addedAt": "2026-12-31",
+    "publishedAt": "2026-12-31T03:22:45.308Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Aim, shoot, and pocket billiard balls with smooth physics as you challenge a friend online in Sprunki.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Sprunki 2Players Billiard free in your browser, aim precise shots, pocket balls, and enjoy smooth billiard physics with table designs and themes.",
+      "about": "Sprunki 2Players Billiard is an arcade billiard game about clean aiming and smart pocketing. The table is the focus: line up shots, send balls across the felt, and try to sink them with careful control. The game uses smooth physics and realistic ball movement, so angles matter. It also includes different table designs and themed looks, giving each match a fresh setting while keeping the goal simple.\nA play session is built around choosing your shot, aiming precisely, and watching how the balls react after contact. The fun comes from planning more than one move ahead, because one shot can change the layout for the next one. You can challenge friends online, making each turn feel like a small test of timing and strategy. Sprunki 2Players Billiard plays free in the browser, and the controls are simple: use a mouse click or tap to play.",
+      "highlights": [
+        "Aim and shoot to pocket billiard balls",
+        "Smooth physics with realistic ball movement",
+        "2-player challenges with friends online",
+        "Different table designs and themed looks",
+        "Simple mouse click or tap controls"
+      ],
+      "goodFor": "Good for players who enjoy billiards, careful aiming, and quick 2-player challenges. It is also a nice pick if you like simple controls with shots that still need planning.",
+      "howToPlay": "Click or tap to play, then aim your shot and try to pocket the balls. Watch how the balls move after contact so you can plan your next shot. In friend challenges, use precise angles and smart shot choices to stay ahead.",
+      "touchHint": "Tap to play",
+      "keys": [
+        "Mouse click: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Line up each shot before you click or tap so the angle is clear.",
+        "Use the table angles, since the ball movement follows smooth physics.",
+        "Look for shots that pocket a ball and leave the table in a better position.",
+        "In a friend challenge, choose clean pocket chances instead of risky angles."
+      ],
+      "faq": [
+        {
+          "q": "Is Sprunki 2Players Billiard free to play?",
+          "a": "Yes. Sprunki 2Players Billiard is free to play in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Sprunki 2Players Billiard on a phone or computer?",
+          "a": "Yes. The controls use mouse click or tap, so you can play on a computer or on a touch screen."
+        },
+        {
+          "q": "What is the goal in Sprunki 2Players Billiard?",
+          "a": "The goal is to aim, shoot, and pocket billiard balls. Careful angles and precise shots help you make better plays."
+        },
+        {
+          "q": "Can I play Sprunki 2Players Billiard with a friend?",
+          "a": "Yes. It is a 2-player billiard game where you can challenge friends online."
+        },
+        {
+          "q": "Are there different tables in Sprunki 2Players Billiard?",
+          "a": "Yes. The game includes different table designs and unique themed looks."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]

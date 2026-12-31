@@ -376,6 +376,11 @@
       "slug": "when-sprunki-meet-squid-game",
       "at": "2026-10-27"
     },
+    "61768": {
+      "status": "imported",
+      "slug": "sprunki-2players-billiard",
+      "at": "2026-12-31"
+    },
     "61804": {
       "status": "imported",
       "slug": "ratomilton-meets-sprunki-adventure",
@@ -735,6 +740,11 @@
       "status": "imported",
       "slug": "tung-tung-sahur-funny-face",
       "at": "2026-11-08"
+    },
+    "71734": {
+      "status": "imported",
+      "slug": "obby-grow-with-every-step",
+      "at": "2026-12-31"
     },
     "71759": {
       "status": "imported",
@@ -1880,6 +1890,16 @@
       "status": "imported",
       "slug": "tung-tung-sahur-trap-maze",
       "at": "2026-12-30"
+    },
+    "https://html5.gamemonetize.co/ka8j21lmya1dzuvvpmbly8tn8sei6w1x/": {
+      "status": "imported",
+      "slug": "obby-grow-with-every-step",
+      "at": "2026-12-31"
+    },
+    "https://html5.gamemonetize.co/0nicig3jnuqflwy1a9aygenvxoa9whfi/": {
+      "status": "imported",
+      "slug": "sprunki-2players-billiard",
+      "at": "2026-12-31"
     }
   }
 }
