@@ -27566,5 +27566,222 @@
       ],
       "model": "gpt-5.5"
     }
+  },
+  {
+    "id": "gm-idle-miner-tycoon-mine-money-clicker-management",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/05bfuojgaft6zuwsju9eo7a6zb2kyfly/",
+    "embedUrl": "https://html5.gamemonetize.co/05bfuojgaft6zuwsju9eo7a6zb2kyfly/",
+    "slug": "idle-miner-tycoon-mine-money-clicker-management",
+    "name": "Idle Miner Tycoon: Mine & Money Clicker Management",
+    "mainKeyword": "tycoon",
+    "category": "puzzle",
+    "mature": false,
+    "tags": [
+      "Mine",
+      "Gold",
+      "Puzzle",
+      "Skill"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/idle-miner-tycoon-mine-money-clicker-management-96a8d92e.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/idle-miner-tycoon-mine-money-clicker-management-96a8d92e.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2027-01-01"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2027-01-01",
+      "allowedEmbed": true
+    },
+    "addedAt": "2027-01-01",
+    "publishedAt": "2027-01-01T03:21:53.013Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Dig for gold, diamonds, nuggets, and jewels while avoiding rocks, pigs, and gunpowder barrels.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Idle Miner Tycoon: Mine & Money Clicker Management free and dig for gold, diamonds, nuggets, and jewels while avoiding rocks, pigs, and barrels.",
+      "about": "Idle Miner Tycoon: Mine & Money Clicker Management is a mining puzzle game about hunting treasure. You travel through treasure-filled lands and dig for gold, diamonds, nuggets, and jewels. The goal is to collect all nuggets and jewels in the level while staying away from dangerous objects. Rocks, pigs, and barrels with gunpowder get in your way, so careful timing matters. The game uses cute retro-style graphics, fantasy music, and supports 26 languages.\nEach round is simple to start: click with the mouse or tap the screen, then try to grab valuable items as quickly as you can. Gold and diamonds help you gain points faster, but the hazards force you to think before you dig. Daily rewards add a reason to come back, and gold bars can be used to continue after losing. It is a free browser game, so you can play right away on a computer or phone.",
+      "highlights": [
+        "Collect nuggets and jewels in each level",
+        "Dig gold and diamonds to gain points faster",
+        "Avoid rocks, pigs, and gunpowder barrels",
+        "Daily rewards and gold bars for continues",
+        "Supports 26 languages"
+      ],
+      "goodFor": "Good for players who like simple mining puzzles, treasure collecting, and quick reflex challenges. It is easy to understand but still asks you to choose safe targets.",
+      "howToPlay": "Use the mouse or tap the screen to dig and collect treasure. Clear the level by collecting all nuggets and jewels, and aim for gold and diamonds to gain points faster. Avoid rocks, pigs, and gunpowder barrels so your run does not get stopped.",
+      "touchHint": "Tap the screen to dig and collect",
+      "keys": [
+        "Mouse: Play",
+        "Tap: Play"
+      ],
+      "tips": [
+        "Go for gold and diamonds when they are safe, since they help you gain points faster.",
+        "Do not rush near rocks, pigs, or gunpowder barrels; missing a safe target is better than hitting a hazard.",
+        "Focus on nuggets and jewels because they are needed to complete the level.",
+        "Use gold bars to continue only when the level is worth saving, not after every mistake."
+      ],
+      "faq": [
+        {
+          "q": "Is Idle Miner Tycoon: Mine & Money Clicker Management free to play?",
+          "a": "Yes. You can play it for free in your browser."
+        },
+        {
+          "q": "Can I play Idle Miner Tycoon: Mine & Money Clicker Management on a phone or computer?",
+          "a": "Yes. Use your mouse on a computer, or tap the screen on a phone or tablet."
+        },
+        {
+          "q": "What is the goal of the game?",
+          "a": "Collect all nuggets and jewels in the level. Gold and diamonds also help you gain points faster."
+        },
+        {
+          "q": "What should I avoid while digging?",
+          "a": "Avoid rocks, pigs, and barrels with gunpowder. They are hazards that make collecting treasure harder."
+        },
+        {
+          "q": "Does the game have rewards or continues?",
+          "a": "Yes. The game includes daily rewards, and gold bars can be used to continue after you lose."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
+  },
+  {
+    "id": "gm-idle-miner-tycoon-mine-manager-and-management",
+    "source": "gamemonetize",
+    "sourceUrl": "https://html5.gamemonetize.co/n7eqj2zsikjg1pomx28m6qe8b0hd4ofs/",
+    "embedUrl": "https://html5.gamemonetize.co/n7eqj2zsikjg1pomx28m6qe8b0hd4ofs/",
+    "slug": "idle-miner-tycoon-mine-manager-and-management",
+    "name": "Idle Miner Tycoon: Mine Manager and Management",
+    "mainKeyword": "tycoon",
+    "category": "idle",
+    "mature": false,
+    "tags": [
+      "Tycoon",
+      "Simulation",
+      "Idle",
+      "Mining"
+    ],
+    "developer": "",
+    "orientation": "landscape",
+    "input": [
+      "mouse",
+      "keyboard",
+      "touch"
+    ],
+    "thumb": {
+      "url": "/thumbs/idle-miner-tycoon-mine-manager-and-management-4199466c.webp",
+      "width": 512,
+      "height": 512,
+      "source": "ai",
+      "model": "gpt-image-2",
+      "small": {
+        "url": "/thumbs/sm/idle-miner-tycoon-mine-manager-and-management-4199466c.webp",
+        "width": 320,
+        "height": 320
+      },
+      "madeAt": "2027-01-01"
+    },
+    "emoji": "🎮",
+    "colors": [
+      "#6C4DFF",
+      "#FF3F6C"
+    ],
+    "licence": {
+      "partner": "gamemonetize",
+      "checkedAt": "2027-01-01",
+      "allowedEmbed": true
+    },
+    "addedAt": "2027-01-01",
+    "publishedAt": "2027-01-01T03:23:00.275Z",
+    "status": "published",
+    "featured": false,
+    "popularity": 57,
+    "description": "Run a gold mine, hire managers, upgrade your factory, and invest cash to grow an idle mining empire.",
+    "quality": {
+      "score": 80,
+      "checks": {
+        "partnerCatalog": true,
+        "embeddableTag": false,
+        "originalText": true,
+        "reviewed": "ai"
+      }
+    },
+    "content": {
+      "metaDescription": "Play Idle Miner Tycoon: Mine Manager and Management free in your browser. Hire managers, automate a gold mine, and invest cash in key upgrades.",
+      "about": "Idle Miner Tycoon: Mine Manager and Management is an idle tycoon simulation about building a gold mining business. You start as a mine manager and work toward a bigger mining empire by earning cash, investing it, and improving the mine. The goal is to grow your gold resources and turn the mine into a more productive factory. Managers are important because they can automate the workflow, so the business keeps moving without endless tapping.\nEach round is about watching the mining process, spotting what needs improvement, and spending income where it helps most. You can hire and pay managers, upgrade the factory, improve mining buildings, and try to make the timing of the whole workflow smoother. The tricky part is choosing where to invest so cash keeps coming in faster. It plays free in the browser and uses mouse-only controls, making it easy to start and simple to manage while your mine grows.",
+      "highlights": [
+        "Idle tycoon simulation set in a gold mine",
+        "Hire managers to automate the mine workflow",
+        "Upgrade the factory and mining buildings",
+        "Invest income to increase productivity",
+        "Mouse-only controls"
+      ],
+      "goodFor": "This game is good for players who like idle management, tycoon growth, and steady upgrades. It fits anyone who enjoys planning investments instead of relying on constant clicking.",
+      "howToPlay": "Use the mouse to manage your mine, choose upgrades, and hire managers. Earn cash from the mining business, then reinvest it into managers, factory upgrades, and mining buildings. Keep improving the workflow so the mine produces more over time.",
+      "touchHint": "Use the mouse to manage upgrades and managers",
+      "keys": [
+        "Mouse: Select, manage, and upgrade"
+      ],
+      "tips": [
+        "Hire managers early so the workflow can run with less manual attention.",
+        "Reinvest earned cash instead of letting it sit, since upgrades drive growth.",
+        "Upgrade both the factory and mining buildings to keep production balanced.",
+        "Watch the timing of the mining process and improve the slowest part first."
+      ],
+      "faq": [
+        {
+          "q": "Is Idle Miner Tycoon: Mine Manager and Management free to play?",
+          "a": "Yes. You can play it free in your browser on EasyGameFun."
+        },
+        {
+          "q": "Can I play Idle Miner Tycoon: Mine Manager and Management on a phone or computer?",
+          "a": "The controls are mouse only, so it is best suited for a computer with a mouse or trackpad. If your device supports mouse-style pointing, use that to manage the mine."
+        },
+        {
+          "q": "What is the goal of Idle Miner Tycoon: Mine Manager and Management?",
+          "a": "The goal is to grow a gold mining business by earning money, investing it, hiring managers, and upgrading your factory and mining buildings."
+        },
+        {
+          "q": "Is this just a clicker game?",
+          "a": "No. The game focuses on idle management and workflow automation, so you do not need endless tapping to make progress."
+        },
+        {
+          "q": "What do managers do in the game?",
+          "a": "Managers help automate the factory workflow. Using them well is part of the strategy for earning more cash and improving productivity."
+        }
+      ],
+      "model": "gpt-5.5"
+    }
   }
 ]
